@@ -5,14 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>更新日志 — 法脉</title>
   <meta name="description" content="法脉（LawPulse）更新日志：每个版本新增了什么、修了什么，用普通话写给每一位用户。" />
-  <link rel="canonical" href="https://lttxzmj.github.io/lawpulse-site/changelog.html" />
+  <link rel="canonical" href="https://lawpulse.leisuremaking.cn/changelog.html" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="法脉 LawPulse" />
   <meta property="og:locale" content="zh_CN" />
-  <meta property="og:url" content="https://lttxzmj.github.io/lawpulse-site/changelog.html" />
+  <meta property="og:url" content="https://lawpulse.leisuremaking.cn/changelog.html" />
   <meta property="og:title" content="更新日志 — 法脉" />
   <meta property="og:description" content="法脉（LawPulse）每个版本新增了什么、修了什么，用普通话写给每一位用户。" />
-  <meta property="og:image" content="https://lttxzmj.github.io/lawpulse-site/assets/og.png" />
+  <meta property="og:image" content="https://lawpulse.leisuremaking.cn/assets/og.png" />
   <link rel="icon" href="assets/icon.png" />
   <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#fbfbfa" />
@@ -95,18 +95,54 @@
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="index.html">法脉<span>LawPulse</span></a>
-      <nav class="site-nav"><a href="index.html">首页</a><a href="changelog.html" class="current">更新日志</a><a href="privacy.html">隐私政策</a><a href="terms.html">用户协议</a><a href="windows.html">Windows 安装</a></nav>
+      <nav class="site-nav"><a href="index.html">首页</a><a href="laws/index.html">法规库</a><a href="cases/index.html">案例库</a><a href="blog/index.html">实务教程</a><a href="changelog.html" class="current">更新日志</a><a href="privacy.html">隐私政策</a><a href="terms.html">用户协议</a><a href="windows.html">Windows 安装</a></nav>
       <a class="nav-cta" href="index.html">下载法脉</a>
     </div>
   </header>
 
   <main class="doc">
     <h1>更新日志</h1>
-    <p class="updated">最后更新：2026-11-15</p>
+    <p class="updated">最后更新：2026-12-10</p>
     <p class="lede">
       每个版本新增了什么、修了什么，都在这一页，用普通话写——不说行话。
       升级方式：在应用的「设置 → 更新」里下载新版安装包，覆盖安装即可，笔记与数据不受影响。
     </p>
+
+    <h2>0.11.2（2026-12-10）· 订阅能买了，订阅里的 AI 额度也能用了</h2>
+    <ul>
+      <li><strong>公测 12 月 31 日结束</strong>：届时 AI 与在线法规更新转为订阅，
+        公测用户享首发价；法律库、检索、笔记、案件夹永久免费。
+        「设置 → AI 与订阅」里可以看到倒计时。</li>
+      <li><strong>应用里可以直接买订阅</strong>：在「设置 → AI 与订阅」选月付或年付，
+        点「购买」会在法脉里直接打开支付宝付款页，付完自动到账，
+        不用再等激活码、也不用手动填。</li>
+      <li><strong>订阅自带的 AI 额度现在真的能用了</strong>：之前买了订阅也用不上，
+        因为额度服务还没接通。这一版接通了——订阅用户不用自己去申请模型密钥，
+        材料在你本机换成化名之后，经法脉的额度服务转给模型厂商；转发不落盘、
+        不留副本，只记点数和时间。当前接的是 DeepSeek，以后增加厂商会在
+        <a href="privacy.html">隐私政策</a>和这里写明。想继续用自己的密钥，
+        「高级」里照旧，不受影响。</li>
+      <li><strong>加量包改成订阅用户专用</strong>：它的点数是记在激活码上的，
+        没有订阅就没有地方入账。以前不分身份都能买，买完才发现兑不了；
+        现在没订阅时按钮是灰的，并写明「先订阅再补额度」。</li>
+      <li><strong>一个输入框收两种码</strong>：在网页上买加量包给的是兑换码，
+        粘进「设置 → AI 与订阅」的同一个框就行，不用自己分辨手里是哪一种。</li>
+      <li><strong>中途关窗不丢单</strong>：订单号在打开付款页之前就记在你的电脑上，
+        付款过程里关掉窗口、重装或换电脑，都能在「购买记录」里把这一单取回。</li>
+      <li><strong>网页上也能买</strong>：打开 <a href="https://lawpulse.leisuremaking.cn/pay">lawpulse.leisuremaking.cn/pay</a> 选方案付款，
+        没装法脉也能先买。</li>
+      <li><strong>匿名使用统计开始真正发送</strong>：在这一版之前，采集到的记录
+        只躺在你的电脑上，一条也没发出去过（统计服务的地址还没接通）。
+        现在接通了。它只记功能名和时间，不含任何材料内容，可以在
+        「设置 → 隐私与安全」关掉；关掉会连本机还没发出的记录一起删除。</li>
+      <li><strong>法律库更新</strong>：刑法整合了修正案（十二）的条文；律师法、
+        监狱法换成 2026 年修订版；不同来源文本有出入的，按官方存档原件
+        逐条核对后择定。现行 1512 部、共 56221 条。</li>
+      <li><strong>修掉的付款问题</strong>（真实付过一笔钱才暴露出来的）：
+        付完款回到法脉认不出是哪一单，只看到一张通用的购买页；取货失败时
+        界面一声不响地反复重试，你只能对着转圈干等；同一次购买有可能下出两张单；
+        已经关闭的订单还在说「付完会自动到账」，而那笔付款永远不会到。</li>
+    </ul>
 
     <h2>0.11.1（2026-11-24）· 助手回到工作台首屏</h2>
     <ul>

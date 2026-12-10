@@ -1,7 +1,7 @@
 # 让 AI 助手直接查到现行法条：给律师的 MCP 入门
 
-- 来源：https://lttxzmj.github.io/lawpulse-site/blog/mcp-connect-ai-to-law.html
-- 章节：进阶（法脉律师 AI 手册，完整阅读路线见 https://lttxzmj.github.io/lawpulse-site/blog/index.html）
+- 来源：https://lawpulse.leisuremaking.cn/blog/mcp-connect-ai-to-law.html
+- 章节：进阶（法脉律师 AI 手册，完整阅读路线见 https://lawpulse.leisuremaking.cn/blog/index.html）
 - 发布：2026-11-07
 - 本文属法脉实务教程，内容与 HTML 版逐字一致；讲工具与方法，不构成对具体事项的法律意见。
 
@@ -49,4 +49,4 @@ MCP 适合已经在用 Claude、Cursor 这类客户端的人。如果只是想�
 
 ---
 
-教程配套工具：法脉（https://lttxzmj.github.io/lawpulse-site/?from=blog），AI 法条引用自动回内置法库核对，法律库永久免费。
+教程配套工具：法脉（https://lawpulse.leisuremaking.cn/?from=blog），AI 法条引用自动回内置法库核对，法律库永久免费。

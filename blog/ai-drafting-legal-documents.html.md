@@ -1,7 +1,7 @@
 # 用 AI 起草法律文书：骨架交给它，事实留给你
 
-- 来源：https://lttxzmj.github.io/lawpulse-site/blog/ai-drafting-legal-documents.html
-- 章节：实务（法脉律师 AI 手册，完整阅读路线见 https://lttxzmj.github.io/lawpulse-site/blog/index.html）
+- 来源：https://lawpulse.leisuremaking.cn/blog/ai-drafting-legal-documents.html
+- 章节：实务（法脉律师 AI 手册，完整阅读路线见 https://lawpulse.leisuremaking.cn/blog/index.html）
 - 发布：2026-11-10
 - 本文属法脉实务教程，内容与 HTML 版逐字一致；讲工具与方法，不构成对具体事项的法律意见。
 
@@ -59,4 +59,4 @@ AI 给的每条法条引用过[核查三步](./ai-citation-check.html)；每个�
 
 ---
 
-教程配套工具：法脉（https://lttxzmj.github.io/lawpulse-site/?from=blog），AI 法条引用自动回内置法库核对，法律库永久免费。
+教程配套工具：法脉（https://lawpulse.leisuremaking.cn/?from=blog），AI 法条引用自动回内置法库核对，法律库永久免费。

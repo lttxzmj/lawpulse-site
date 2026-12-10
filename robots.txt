@@ -34,4 +34,4 @@ User-agent: Bytespider
 Allow: /
 
 # 换域名时同步改这一行
-Sitemap: https://lttxzmj.github.io/lawpulse-site/sitemap.xml
+Sitemap: https://lawpulse.leisuremaking.cn/sitemap.xml

@@ -1,7 +1,7 @@
 # 新法生效后，手头案件怎么快速排查
 
-- 来源：https://lttxzmj.github.io/lawpulse-site/blog/new-law-case-impact-check.html
-- 章节：实务（法脉律师 AI 手册，完整阅读路线见 https://lttxzmj.github.io/lawpulse-site/blog/index.html）
+- 来源：https://lawpulse.leisuremaking.cn/blog/new-law-case-impact-check.html
+- 章节：实务（法脉律师 AI 手册，完整阅读路线见 https://lawpulse.leisuremaking.cn/blog/index.html）
 - 发布：2026-11-10
 - 本文属法脉实务教程，内容与 HTML 版逐字一致；讲工具与方法，不构成对具体事项的法律意见。
 
@@ -12,7 +12,7 @@
 两个零成本的信息源：
 
 - 国家法律法规数据库（flk.npc.gov.cn）：官方权威，按公布日期检索；
-- [法规动态页](https://lttxzmj.github.io/lawpulse-site/laws/updates.html)：我们用语料数据自动生成的清单，分「即将施行／近期施行／近期公布」三节，每部带施行日期和全文直达，随数据更新自动刷新。
+- [法规动态页](https://lawpulse.leisuremaking.cn/laws/updates.html)：我们用语料数据自动生成的清单，分「即将施行／近期施行／近期公布」三节，每部带施行日期和全文直达，随数据更新自动刷新。
 
 养成的习惯只有一个：每月初花五分钟扫一眼「即将施行」，看有没有落在你执业领域里的。
 
@@ -56,4 +56,4 @@
 
 ---
 
-教程配套工具：法脉（https://lttxzmj.github.io/lawpulse-site/?from=blog），AI 法条引用自动回内置法库核对，法律库永久免费。
+教程配套工具：法脉（https://lawpulse.leisuremaking.cn/?from=blog），AI 法条引用自动回内置法库核对，法律库永久免费。

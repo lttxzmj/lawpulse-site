@@ -2,13 +2,36 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>法脉 LawPulse 更新</title>
   <id>tag:lttxzmj.github.io,2026:lawpulse-feed</id>
-  <link href="https://lttxzmj.github.io/lawpulse-site/feed.xml" rel="self" />
-  <link href="https://lttxzmj.github.io/lawpulse-site/" />
-  <updated>2026-11-24T00:00:00Z</updated>
+  <link href="https://lawpulse.leisuremaking.cn/feed.xml" rel="self" />
+  <link href="https://lawpulse.leisuremaking.cn/" />
+  <updated>2026-12-10T00:00:00Z</updated>
+  <entry>
+    <title>法脉 v0.11.2 发布</title>
+    <id>tag:lttxzmj.github.io,2026:lawpulse-0.11.2</id>
+    <link href="https://lawpulse.leisuremaking.cn/" />
+    <updated>2026-12-10T00:00:00Z</updated>
+    <content type="text">- 公测 2026 年 12 月 31 日结束，公测用户享订阅首发价；法律库、检索、笔记、
+  案件夹永久免费。「设置 → AI 与订阅」现在就能买：选月付或年付，付完自动到账；
+  付款中关窗不影响，「购买记录」随时取回。
+- 订阅自带的 AI 额度现在真的能用了：之前买了也用不上，因为额度服务还没接通。
+  订阅用户不必自己申请模型密钥，「设置 → AI 与订阅」里就能看到额度；材料在你
+  本机换成化名之后才转给模型厂商，转发不落盘、不留副本。想继续用自己的密钥，
+  同一页的「高级」里照旧。
+- 加量包改成订阅用户专用：点数是记在激活码上的，没订阅就没地方入账。以前谁都
+  能买、买完才发现兑不了，现在「设置 → AI 与订阅」里会在买之前就说清楚；
+  在网页上买加量包得到的兑换码，粘进同一页的输入框即可。
+- 匿名使用统计开始真正发送：这之前采集到的记录只躺在你电脑上，一条也没发出去过。
+  它只记功能名和时间、不含任何材料内容，可以在「设置 → 隐私与安全」关掉，
+  关掉会连本机还没发出的记录一起删除。
+- 法规与案例库更新：刑法整合了修正案（十二）；律师法、监狱法换成 2026 年修订版。
+  现行 1512 部、共 56221 条。同版还修掉了一批付款问题：付完款回到法脉认不出是
+  哪一单、取货失败时界面一声不响地干转、同一次购买可能下出两张单、已经关闭的
+  订单还在等一笔永远不会到的付款。</content>
+  </entry>
   <entry>
     <title>法脉 v0.11.1 发布</title>
     <id>tag:lttxzmj.github.io,2026:lawpulse-0.11.1</id>
-    <link href="https://lttxzmj.github.io/lawpulse-site/" />
+    <link href="https://lawpulse.leisuremaking.cn/" />
     <updated>2026-11-24T00:00:00Z</updated>
     <content type="text">- 工作台第一屏现在就有「办案助手」：以前连上模型后首页只剩三个工具入口，
   助手只能靠顶栏那枚图标或 ⌘J 找到；现在它常驻在工作台顶部，点一下就开。
@@ -18,7 +41,7 @@
   <entry>
     <title>法脉 v0.11.0 发布</title>
     <id>tag:lttxzmj.github.io,2026:lawpulse-0.11.0</id>
-    <link href="https://lttxzmj.github.io/lawpulse-site/" />
+    <link href="https://lawpulse.leisuremaking.cn/" />
     <updated>2026-11-15T00:00:00Z</updated>
     <content type="text">- 新增「总助手」：顶栏图标或 ⌘J 随时呼出，交给它一件事，它先亮出计划再动手；
   查法条、算期限、存笔记每一步都先给你看完整内容，你点确认才落盘，不同意就什么都不改。
@@ -39,70 +62,70 @@
   <entry>
     <title>用 AI 起草法律文书：骨架交给它，事实留给你</title>
     <id>tag:lttxzmj.github.io,2026:lawpulse-blog-ai-drafting-legal-documents</id>
-    <link href="https://lttxzmj.github.io/lawpulse-site/blog/ai-drafting-legal-documents.html" />
+    <link href="https://lawpulse.leisuremaking.cn/blog/ai-drafting-legal-documents.html" />
     <updated>2026-11-10T00:00:00Z</updated>
     <content type="text">AI 起草最大的风险不是写得差，是编得太自然：日期、金额、案情细节它都会替你补上。四步工作流划清分工：结构与说理交给 AI，事实与依据由你把守，附可直接改的提示词。</content>
   </entry>
   <entry>
     <title>新法生效后，手头案件怎么快速排查</title>
     <id>tag:lttxzmj.github.io,2026:lawpulse-blog-new-law-case-impact-check</id>
-    <link href="https://lttxzmj.github.io/lawpulse-site/blog/new-law-case-impact-check.html" />
+    <link href="https://lawpulse.leisuremaking.cn/blog/new-law-case-impact-check.html" />
     <updated>2026-11-10T00:00:00Z</updated>
     <content type="text">法律修订最伤人的时刻：文书里引的还是旧条文。一套一小时内能走完的排查流程——查生效、做对照、扫手头案件的引用清单，AI 负责初筛、你负责定论，附新旧对照提示词。</content>
   </entry>
   <entry>
     <title>数字员工来了：WorkBuddy、Manus、扣子这类 AI 智能体，律师能用来干什么</title>
     <id>tag:lttxzmj.github.io,2026:lawpulse-blog-ai-agent-workbench-for-lawyers</id>
-    <link href="https://lttxzmj.github.io/lawpulse-site/blog/ai-agent-workbench-for-lawyers.html" />
+    <link href="https://lawpulse.leisuremaking.cn/blog/ai-agent-workbench-for-lawyers.html" />
     <updated>2026-11-09T00:00:00Z</updated>
     <content type="text">2026 年的 AI 智能体工作台不只回答问题，还能动手交付文件：整理卷宗、出表格、做演示文稿。盘点 WorkBuddy、Manus、扣子、Claude Cowork 等五款，哪些任务能交、哪些不能，授权文件夹前先想清楚什么。</content>
   </entry>
   <entry>
     <title>让 AI 助手直接查到现行法条：给律师的 MCP 入门</title>
     <id>tag:lttxzmj.github.io,2026:lawpulse-blog-mcp-connect-ai-to-law</id>
-    <link href="https://lttxzmj.github.io/lawpulse-site/blog/mcp-connect-ai-to-law.html" />
+    <link href="https://lawpulse.leisuremaking.cn/blog/mcp-connect-ai-to-law.html" />
     <updated>2026-11-07T00:00:00Z</updated>
     <content type="text">MCP 让 Claude、Cursor 这类 AI 助手接上真实的法律数据库：回答前先检索条文原文，而不是凭记忆背。一次配置十分钟，附现成的中国法律 MCP 服务器。</content>
   </entry>
   <entry>
     <title>问答之外：律师能把 AI 用在哪八类任务上</title>
     <id>tag:lttxzmj.github.io,2026:lawpulse-blog-ai-task-map-for-lawyers</id>
-    <link href="https://lttxzmj.github.io/lawpulse-site/blog/ai-task-map-for-lawyers.html" />
+    <link href="https://lawpulse.leisuremaking.cn/blog/ai-task-map-for-lawyers.html" />
     <updated>2026-11-06T00:00:00Z</updated>
     <content type="text">多数律师对 AI 的用法停在「问它问题」。这篇按任务盘点 AI 在法律工作里的八个用处：各自成熟到什么程度、用什么形态的工具、风险点在哪。</content>
   </entry>
   <entry>
     <title>每天都在用 AI，不等于用好了 AI</title>
     <id>tag:lttxzmj.github.io,2026:lawpulse-blog-ai-daily-use-vs-leverage</id>
-    <link href="https://lttxzmj.github.io/lawpulse-site/blog/ai-daily-use-vs-leverage.html" />
+    <link href="https://lawpulse.leisuremaking.cn/blog/ai-daily-use-vs-leverage.html" />
     <updated>2026-11-06T00:00:00Z</updated>
     <content type="text">汤森路透 2026 年调查里，四分之三的专业人士每周多次用 AI，九成却觉得没发挥出价值。差距不在用不用，在有没有进工作流。附三个自查问题。</content>
   </entry>
   <entry>
     <title>律师第一次配 AI：免费额度怎么领、密钥怎么管</title>
     <id>tag:lttxzmj.github.io,2026:lawpulse-blog-ai-setup-free-quota</id>
-    <link href="https://lttxzmj.github.io/lawpulse-site/blog/ai-setup-free-quota.html" />
+    <link href="https://lawpulse.leisuremaking.cn/blog/ai-setup-free-quota.html" />
     <updated>2026-11-06T00:00:00Z</updated>
     <content type="text">从没配过模型密钥也能照做：阿里云百炼的新人免费额度不充值就能用，DeepSeek 按量充值也只要几元钱。附密钥安全三条规矩与常见报错对照。</content>
   </entry>
   <entry>
     <title>用 AI 做合同初审：一套可直接套用的工作流</title>
     <id>tag:lttxzmj.github.io,2026:lawpulse-blog-ai-contract-review-workflow</id>
-    <link href="https://lttxzmj.github.io/lawpulse-site/blog/ai-contract-review-workflow.html" />
+    <link href="https://lawpulse.leisuremaking.cn/blog/ai-contract-review-workflow.html" />
     <updated>2026-11-06T00:00:00Z</updated>
     <content type="text">给执业律师的 AI 合同初审流程：喂材料前怎么处理当事人信息、提示词怎么写、AI 给的法律依据怎么核，以及哪些环节不能交给 AI。</content>
   </entry>
   <entry>
     <title>AI 给的法条引用怎么核实：三步筛出编造的条文</title>
     <id>tag:lttxzmj.github.io,2026:lawpulse-blog-ai-citation-check</id>
-    <link href="https://lttxzmj.github.io/lawpulse-site/blog/ai-citation-check.html" />
+    <link href="https://lawpulse.leisuremaking.cn/blog/ai-citation-check.html" />
     <updated>2026-11-06T00:00:00Z</updated>
     <content type="text">AI 回答法律问题时，法律名称、条文序号和内容都可能编得很像真的。三步核查：先确认现行文本，再对条文序号，最后逐字对内容。</content>
   </entry>
   <entry>
     <title>法脉 v0.10.0 发布</title>
     <id>tag:lttxzmj.github.io,2026:lawpulse-0.10.0</id>
-    <link href="https://lttxzmj.github.io/lawpulse-site/" />
+    <link href="https://lawpulse.leisuremaking.cn/" />
     <updated>2026-11-03T00:00:00Z</updated>
     <content type="text">- 地方性法规按省上架：云端目录新增「地方性法规」，首批收上海 234 部现行件，
   其他省份陆续开放。选哪个省才拉哪个省的清单，上架到案头后离线可用；
@@ -124,7 +147,7 @@
   <entry>
     <title>法脉 v0.9.2 发布</title>
     <id>tag:lttxzmj.github.io,2026:lawpulse-0.9.2</id>
-    <link href="https://lttxzmj.github.io/lawpulse-site/" />
+    <link href="https://lawpulse.leisuremaking.cn/" />
     <updated>2026-10-23T00:00:00Z</updated>
     <content type="text">- 侧栏的「有新版本」入口从一枚无名小圆点改为带文字的整行提示，一眼可见;
   反馈入口文案改为「提个建议或报个问题」，不再被窄栏截断。
@@ -139,7 +162,7 @@
   <entry>
     <title>法脉 v0.9.1 发布</title>
     <id>tag:lttxzmj.github.io,2026:lawpulse-0.9.1</id>
-    <link href="https://lttxzmj.github.io/lawpulse-site/" />
+    <link href="https://lawpulse.leisuremaking.cn/" />
     <updated>2026-10-22T00:00:00Z</updated>
     <content type="text">- 法律库与云端目录的搜索框在最小窗口下会被筛选胶囊挤到只剩一个图标，
   占位文字完全看不见；现在搜索框宽度有底线，放不下时胶囊组整组换行。
@@ -153,7 +176,7 @@
   <entry>
     <title>法脉 v0.9.0 发布</title>
     <id>tag:lttxzmj.github.io,2026:lawpulse-0.9.0</id>
-    <link href="https://lttxzmj.github.io/lawpulse-site/" />
+    <link href="https://lawpulse.leisuremaking.cn/" />
     <updated>2026-10-22T00:00:00Z</updated>
     <content type="text">- 法规库从 520 部扩到 **1513 部现行**（5.6 万条），全国性法规已是现行全集，
   并逐类与国家法律法规数据库对账至零差额：法律 303、行政法规 605、
@@ -276,7 +299,7 @@
   <entry>
     <title>法脉 v0.8.1 发布</title>
     <id>tag:lttxzmj.github.io,2026:lawpulse-0.8.1</id>
-    <link href="https://lttxzmj.github.io/lawpulse-site/" />
+    <link href="https://lawpulse.leisuremaking.cn/" />
     <updated>2026-10-21T00:00:00Z</updated>
     <content type="text">- 仅 Windows 安装包：修复 0.8.0 安装后双击图标没反应、窗口始终不出现的问题。
   macOS 版不受影响，未发此版本。</content>
@@ -284,7 +307,7 @@
   <entry>
     <title>法脉 v0.8.0 发布</title>
     <id>tag:lttxzmj.github.io,2026:lawpulse-0.8.0</id>
-    <link href="https://lttxzmj.github.io/lawpulse-site/" />
+    <link href="https://lawpulse.leisuremaking.cn/" />
     <updated>2026-10-15T00:00:00Z</updated>
     <content type="text">- 笔记页改为左列表、右详情的双栏布局：点一条笔记就地阅读与编辑，
   不再跳走；详情里直接显示关联法条的条号与原文摘录，点「在原文中打开」
@@ -303,7 +326,7 @@
   <entry>
     <title>法脉 v0.7.0 发布</title>
     <id>tag:lttxzmj.github.io,2026:lawpulse-0.7.0</id>
-    <link href="https://lttxzmj.github.io/lawpulse-site/" />
+    <link href="https://lawpulse.leisuremaking.cn/" />
     <updated>2026-10-13T00:00:00Z</updated>
     <content type="text">- 发送前脱敏（默认开启）：使用云端 AI 时，身份证号、手机号、银行卡号、
   统一社会信用代码，以及合同当事人的姓名与公司名（含常见简称），会先在你的
@@ -325,21 +348,5 @@
   首次启动导入内置法律库需要几秒钟，此前再双击图标会多开一份撞坏数据库；
   现在重复打开只会把已开着的法脉带到前台，首次导入也改为原子写入，
   中途断电或强制关机不会再留下损坏的数据库。</content>
-  </entry>
-  <entry>
-    <title>法脉 v0.6.4 发布</title>
-    <id>tag:lttxzmj.github.io,2026:lawpulse-0.6.4</id>
-    <link href="https://lttxzmj.github.io/lawpulse-site/" />
-    <updated>2026-10-10T00:00:00Z</updated>
-    <content type="text">- 法律库从 412 部扩充到 520 部：补齐全部现行法律（含 2026-08-28 新公布的
-  医疗保障法、耕地保护和质量提升法等四部）；新增行政法规门类 32 件
-  （工伤保险、劳动合同法实施条例、交强险、诉讼费用交纳办法等）；
-  司法解释扩至 175 件，补齐行诉法解释、刑诉法解释与诈骗、盗窃、毒品、
-  贪污贿赂等全套罪名量刑标准解释。
-- 刑法更新为现行整合文本（2020 修正，含刑法修正案十一）：此前版本为 2009 旧文本，
-  缺失危险驾驶、催收非法债务等近十五年修正内容；「第X条之N」条文现已正确收录。
-- 案例与法条的关联更准：裁判文书里嵌套书名号、简称引用现在也能正确链到法条，
-  案例↔法条双向关联整体增加约二成。
-- 尚未生效的新法现在会明确标注「尚未生效」及生效日期，不会与现行文本混淆。</content>
   </entry>
 </feed>

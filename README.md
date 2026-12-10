@@ -1,6 +1,6 @@
 # 法脉落地页
 
-[法脉](https://lttxzmj.github.io/lawpulse-site/)（LawPulse）是一款面向中国执业律师的
+[法脉](https://lawpulse.leisuremaking.cn/)（LawPulse）是一款面向中国执业律师的
 本地优先桌面法律研究工具（macOS / Windows）：内置 1513 部法律、司法解释与
 行政法规，共 56182 条，断网可全文检索；AI 合同审查与法库问答给出的每条依据
 都会回本地法库校验，可点回原文。无账号，AI 采用自带密钥（BYOK）模式。
@@ -29,7 +29,7 @@
 ## 不要直接改这里
 
 页面源文件在法脉主仓库的 `docs/` 目录，本仓库的内容由主仓库的
-`npm run publish:site` 覆盖式同步。直接在这里提交的改动，下次发布就会被覆盖掉。
+`bun run publish:site` 覆盖式同步。直接在这里提交的改动，下次发布就会被覆盖掉。
 
 ## 下载
 
