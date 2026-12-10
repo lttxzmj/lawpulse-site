@@ -8,7 +8,8 @@
   .wrap { max-width: 860px; margin: 0 auto; padding: 24px 20px 60px; }
   header.site { border-bottom: 1px solid #e2e5e9; background: #fff; }
   header.site .wrap { display: flex; align-items: baseline; gap: 12px; padding: 14px 20px; }
-  header.site .brand { font-family: "Songti SC", "STSong", serif; font-weight: 700; font-size: 19px; letter-spacing: -.5px; color: #2b384b; letter-spacing: -0.03em; }
+  header.site .brand { font-family: "Songti SC", "STSong", serif; font-weight: 700; font-size: 19px; letter-spacing: -.5px; color: #2b384b; letter-spacing: -0.03em; display: inline-flex; align-items: center; gap: 8px; }
+  header.site .brand-mark { width: 22px; height: 22px; border-radius: 7px; flex-shrink: 0; }
   header.site .crumb { font-size: 13px; color: #5f6d80; }
   h1 { font-size: 24px; margin: 18px 0 4px; letter-spacing: -0.03em; }
   .meta { font-size: 13px; color: #5f6d80; margin-bottom: 20px; }
