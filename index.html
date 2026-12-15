@@ -508,6 +508,7 @@ footer{border-top:1px solid var(--line);margin-top:44px}
         <a href="laws/index.html">法规库</a>
         <a href="cases/index.html">案例库</a>
         <a href="blog/index.html">实务教程</a>
+        <a href="https://lawpulse.leisuremaking.cn/app">网页版</a>
       </nav>
       <a class="primary nav-download" href="https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/download/LawPulse-0.11.2-arm64.dmg" data-download>下载法脉</a>
       <button type="button" class="menu-button" aria-label="展开导航" aria-controls="home-navigation" aria-expanded="false">菜单</button>
@@ -595,8 +596,8 @@ footer{border-top:1px solid var(--line);margin-top:44px}
       <div class="page">
         <div class="sec-title">
           <span class="eyebrow">三个入口，按手头的设备选</span>
-          <h2>Mac、Windows 装客户端；不想装，网页直接查。</h2>
-          <p>客户端是完整工作台：AI 审合同写文书、离线法库、笔记与案件夹。网页版免安装，可查全部法规与案例，也能先买订阅。</p>
+          <h2>Mac、Windows 下载即用；网页版免安装，登录后同步。</h2>
+          <p>客户端下载即用、不需要账号，法库在本机、断网可查；网页版免安装，与客户端共用一个账号和一份 AI 额度。</p>
         </div>
         <div class="entry-grid">
           <article class="entry-card featured" data-entry="mac">
@@ -619,11 +620,14 @@ footer{border-top:1px solid var(--line);margin-top:44px}
           </article>
           <article class="entry-card">
             <div class="entry-head"><h3>网页版</h3><span class="entry-tag">免安装</span></div>
-            <p class="entry-meta">浏览器直接打开 · 无需注册 · 手机也能看</p>
-            <p>在线查 1512 部现行法规与 723 件最高法案例，逐条锚点可直接引用；订阅与加量包也可在网页购买。</p>
+            <p class="entry-meta">浏览器直接打开 · 装不了软件的电脑也能用</p>
+            <p>同一套 AI 审合同、写文书与案件夹，与 Mac、Windows 共用一个账号和一份 AI 额度；材料存在服务器上，换台电脑接着用。</p>
             <div class="entry-actions">
-              <a class="secondary entry-btn" href="laws/index.html">打开网页法规库</a>
-              <span class="entry-foot"><a href="cases/index.html">指导案例</a> · <a href="gazette/index.html">公报案例</a> · <a href="blog/index.html">实务教程</a> · <a href="https://lawpulse.leisuremaking.cn/pay">网页订阅</a><br />网页版只读法规与案例，AI、笔记与案件夹在客户端里。</span>
+              <a class="secondary entry-btn" href="laws/index.html">先查网页法规库</a>
+              <span class="entry-foot">
+                免注册直接查：<a href="cases/index.html">指导案例</a> · <a href="gazette/index.html">公报案例</a> · <a href="blog/index.html">实务教程</a>。<br />
+                <a href="https://lawpulse.leisuremaking.cn/app">网页版工作台</a>需要账号；账号注册正在开放中，在此之前请用 Mac 或 Windows 客户端（不需要账号）。
+              </span>
             </div>
           </article>
         </div>
@@ -932,7 +936,7 @@ footer{border-top:1px solid var(--line);margin-top:44px}
             </details>
             <details>
               <summary>材料会发给谁？法脉服务器会保存我的合同吗？</summary>
-              <div><p>合同、笔记与案件夹存在你的电脑里，法脉服务器不保存材料内容。使用订阅额度时，材料在本机完成化名后经不落盘、不留副本的通道转发给所选模型厂商；使用自有密钥时，请求由你的电脑直连模型厂商。</p></div>
+              <div><p>看你用哪一端。<strong>客户端</strong>：合同、笔记与案件夹存在你的电脑里，法脉服务器不保存这些内容。<strong>网页版</strong>：浏览器里没有本地库，材料按账号存在法脉服务器上（明文、分库隔离，别的账号读不到），所以它要求先登录；保密要求极高的材料建议用客户端。两端的 AI 都一样：使用订阅额度时，材料在化名后经不落盘、不留副本的通道转发给所选模型厂商；使用自有密钥时由你的电脑直连。<a href="privacy.html">完整口径见隐私政策第四节</a>。</p></div>
             </details>
             <details id="privacy-limits">
               <summary>本机化名有哪些边界？图片印章怎么处理？</summary>
@@ -999,6 +1003,7 @@ footer{border-top:1px solid var(--line);margin-top:44px}
       <a href="cases/index.html">指导案例</a>
       <a href="gazette/index.html">公报案例</a>
       <a href="blog/index.html">实务教程</a>
+      <a href="https://lawpulse.leisuremaking.cn/app">网页版工作台</a>
       <a href="https://lawpulse.leisuremaking.cn/pay">网页订阅</a>
       <a href="changelog.html">更新日志</a>
       <a href="privacy.html">隐私政策</a>
@@ -1097,7 +1102,7 @@ footer{border-top:1px solid var(--line);margin-top:44px}
             "name": "材料会发给谁？法脉服务器会保存我的合同吗？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "合同、笔记与案件夹存在你的电脑里，法脉服务器不保存材料内容。使用订阅额度时，材料在本机完成化名后经不落盘、不留副本的通道转发给所选模型厂商；使用自有密钥时，请求由你电脑直连模型厂商。"
+              "text": "看你用哪一端。客户端：合同、笔记与案件夹存在你的电脑里，法脉服务器不保存这些内容。网页版：材料按账号存在法脉服务器上（明文、分库隔离，别的账号读不到），因此要求先登录；保密要求极高的材料建议用客户端。两端的 AI 一样：使用订阅额度时材料化名后经不落盘、不留副本的通道转发给模型厂商，使用自有密钥时由你的电脑直连。"
             }
           },
           {
