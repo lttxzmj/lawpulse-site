@@ -1021,6 +1021,19 @@ footer{border-top:1px solid var(--line);margin-top:44px}
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "Organization",
+        "@id": "https://lawpulse.leisuremaking.cn/#org",
+        "name": "法脉 LawPulse",
+        "alternateName": "LawPulse",
+        "url": "https://lawpulse.leisuremaking.cn/",
+        "logo": "https://lawpulse.leisuremaking.cn/assets/icon.png",
+        "sameAs": [
+          "https://github.com/lttxzmj",
+          "https://github.com/lttxzmj/chinese-law-corpus",
+          "https://github.com/lttxzmj/chinese-law-mcp"
+        ]
+      },
+      {
         "@type": "SoftwareApplication",
         "name": "法脉 LawPulse",
         "alternateName": "LawPulse",
@@ -1033,6 +1046,7 @@ footer{border-top:1px solid var(--line);margin-top:44px}
         "downloadUrl": "https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/download/LawPulse-0.11.2-arm64.dmg",
         "url": "https://lawpulse.leisuremaking.cn/",
         "image": "https://lawpulse.leisuremaking.cn/assets/icon.png",
+        "publisher": { "@id": "https://lawpulse.leisuremaking.cn/#org" },
         "description": "给执业律师的 AI 助手（macOS / Windows）：审合同、写文书、查法条，交回能直接改的成稿；内置 1512 部现行法律、行政法规与司法解释，共 56221 条，断网可全文检索；引用回法库核过，敏感信息发前先在本机化名；免注册下载即用。",
         "featureList": [
           "内置 1512 部现行法律、行政法规与司法解释，共 56221 条，取自国家法律法规数据库官方文本",
