@@ -6,6 +6,17 @@
   <link href="https://lawpulse.leisuremaking.cn/" />
   <updated>2026-12-28T00:00:00Z</updated>
   <entry>
+    <title>法脉 v0.13.1 发布</title>
+    <id>tag:lttxzmj.github.io,2026:lawpulse-0.13.1</id>
+    <link href="https://lawpulse.leisuremaking.cn/" />
+    <updated>2026-12-28T00:00:00Z</updated>
+    <content type="text">- **0.13.0 工作台因计点方式变更无法发送时**，本次未扣点。请先备份再更新，Windows 新版为公开测试版。也可以从官网打开网页版，用同一账号登录，重新添加本机材料。
+- **合同审查按整份计点**。在工作台确认发送前可看到最高点数和可用余额。普通合同审查最多 8 点，规划、核验和自动修正不另收费。
+- **未交付不扣点**。工作台中途停止或仍需重核时释放预留额度。打开来源、回看和重新导出均免费。
+- **材料和正文分开调宽**。在工作台拖动分栏，材料列表和成果正文各自记住宽度。审查立场直接显示在输入框里。
+- **审查报告保留引用**。工作台采用合同审查稿后，点「导出 Word」即可带上来源编号和清单。需要无编号版本时打开任务菜单。</content>
+  </entry>
+  <entry>
     <title>法脉 v0.13.0 发布</title>
     <id>tag:lttxzmj.github.io,2026:lawpulse-0.13.0</id>
     <link href="https://lawpulse.leisuremaking.cn/" />
@@ -324,13 +335,5 @@
 - DeepSeek 的型号列表改成现行的 deepseek-flash / deepseek-v4-pro：
   旧名已下线，选「推理」其实一直拿到的是 flash，而且旧名下的长文本
   预检会失效。</content>
-  </entry>
-  <entry>
-    <title>法脉 v0.8.1 发布</title>
-    <id>tag:lttxzmj.github.io,2026:lawpulse-0.8.1</id>
-    <link href="https://lawpulse.leisuremaking.cn/" />
-    <updated>2026-10-21T00:00:00Z</updated>
-    <content type="text">- 仅 Windows 安装包：修复 0.8.0 安装后双击图标没反应、窗口始终不出现的问题。
-  macOS 版不受影响，未发此版本。</content>
   </entry>
 </feed>

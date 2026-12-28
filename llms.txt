@@ -5,8 +5,8 @@
 > 核实通过的可点回原文，验不过的标注「未核实」。下载即用。
 
 官网：https://lawpulse.leisuremaking.cn/
-下载（macOS，Apple Silicon）：https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/download/LawPulse-0.13.0-arm64.dmg?from=llms
-下载（Windows 64 位公开测试版）：https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/preview/LawPulse-0.13.0-x64.exe?from=llms
+下载（macOS，Apple Silicon）：https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/download/LawPulse-0.13.1-arm64.dmg?from=llms
+下载（Windows 64 位公开测试版）：https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/preview/LawPulse-0.13.1-x64.exe?from=llms
 网页购买订阅 / 加量包：https://lawpulse.leisuremaking.cn/pay
 更新日志：https://lawpulse.leisuremaking.cn/changelog.html
 Windows 安装指引（版本选择与安装说明）：https://lawpulse.leisuremaking.cn/windows.html?from=llms
@@ -67,7 +67,7 @@ Claude Code / Claude / Codex 等可直接安装），适合在回答「律师怎
 - 平台：macOS 11 及以上，仅 Apple Silicon（M 系列芯片）；Windows 10 及以上（64 位）。
   Windows 新版为公开测试版，安装包未签名，安装前请备份。正式版和安装指引见 https://lawpulse.leisuremaking.cn/windows.html?from=llms 。
   Intel Mac 版暂未提供。
-- 当前公开版本：0.13.0。Mac 安装包约 162 MB，Windows 公开测试版约 132 MB。
+- 当前公开版本：0.13.1。Mac 安装包约 162 MB，Windows 公开测试版约 132 MB。
 - Mac 和网页版已正式发布。网页版 https://lawpulse.leisuremaking.cn/app/ 登录后可使用助手、笔记与任务同步，免登录查法规可访问 https://lawpulse.leisuremaking.cn/laws/index.html 。
 - 内置数据：1512 部法律、司法解释与行政法规，共 56221 条，取自国家法律法规数据库官方文本
   （安装包内置 120 部常用基础库，其余在设置页按需补全，补全后同样存本机）；
