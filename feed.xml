@@ -6,6 +6,15 @@
   <link href="https://lawpulse.leisuremaking.cn/" />
   <updated>2026-12-28T00:00:00Z</updated>
   <entry>
+    <title>法脉 v0.13.3 发布</title>
+    <id>tag:lttxzmj.github.io,2026:lawpulse-0.13.3</id>
+    <link href="https://lawpulse.leisuremaking.cn/" />
+    <updated>2026-12-28T00:00:00Z</updated>
+    <content type="text">- **保留原约定**。在工作台审查逾期交货或付款违约金时，未要求重新议价的，优先保留原费率与上限约定。要调整时，请写明希望修改的比例或上限。
+- **减少等待**。在工作台用自动模式审查短合同时，修正和核对使用快速模型，仍会核对原条款和引用。
+- **超时可继续**。核对超时时，工作台会保留已有的候选稿。点击「继续核对」即可接着检查，已采用的原稿不受影响。</content>
+  </entry>
+  <entry>
     <title>法脉 v0.13.2 发布</title>
     <id>tag:lttxzmj.github.io,2026:lawpulse-0.13.2</id>
     <link href="https://lawpulse.leisuremaking.cn/" />
@@ -207,19 +216,5 @@
   规范化（错误提示说清原因与下一步，不再有含糊的「操作失败」）。
 - 文书起草没有案件夹时可以就地新建：填个名字点「新建案件夹」即可开始，
   不再被「先去别处建夹」打断；材料可事后在法条页或笔记里陆续加入。</content>
-  </entry>
-  <entry>
-    <title>法脉 v0.9.1 发布</title>
-    <id>tag:lttxzmj.github.io,2026:lawpulse-0.9.1</id>
-    <link href="https://lawpulse.leisuremaking.cn/" />
-    <updated>2026-10-22T00:00:00Z</updated>
-    <content type="text">- 法律库与云端目录的搜索框在最小窗口下会被筛选胶囊挤到只剩一个图标，
-  占位文字完全看不见；现在搜索框宽度有底线，放不下时胶囊组整组换行。
-- 文书解读与文书起草的入口页此前被钉在长文阅读宽度，宽屏下右侧留出
-  成片空白、起草页两个输入框被挤成窄条；现在表单态用工作台宽度，
-  只有真正读长文（解读结果、起草正文）时才收窄便于阅读。
-- 顺手修的小问题：脱敏确认弹窗里「疑似遗漏」的说明不再被按钮挤成窄条；
-  起草页没有案件夹时下拉框写明「还没有案件夹」而不是一片空白；
-  公报案例列表的期号徽章定宽对齐；价格卡在窄窗口不再折出孤字。</content>
   </entry>
 </feed>
