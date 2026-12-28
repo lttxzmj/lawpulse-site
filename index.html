@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>法脉 — AI 律师助手，交付成稿而非要点</title>
-  <meta name="description" content="法脉是给执业律师的 AI 助手（macOS / Windows）：审合同、写文书、查法条，交回来的是导出 Word 就能改的成稿。每条法律依据先回法库核过，合同审查单独标出未核实项；敏感信息发前先在本机化名。内置 1512 部现行法律、行政法规与司法解释，共 56221 条，断网可全文检索。检索、笔记、案件夹永久免费，AI 按月或按年订阅。" />
+  <title>法脉 — AI 律师助手，审合同、查依据、改文稿</title>
+  <meta name="description" content="法脉是给执业律师的 AI 助手（macOS / Windows）：审合同、写文书、查法条，交回来的是导出 Word 就能改的成稿。可点开法条核对，合同审查单独标出未核实项；敏感信息发前先在本机化名。内置 1512 部现行法律、行政法规与司法解释，共 56221 条，断网可全文检索。检索、笔记、案件夹永久免费，AI 按月或按年订阅。" />
   <!-- 正式域名 lawpulse.leisuremaking.cn（2026-12-07 定）；canonical、sitemap、llms.txt、robots 须同域。 -->
   <link rel="canonical" href="https://lawpulse.leisuremaking.cn/" />
   <meta name="google-site-verification" content="wB96wp5VenWiqrwcAg-OPu6FTEfXNenajRWQvyIAO1s" />
@@ -15,14 +15,14 @@
   <meta property="og:site_name" content="法脉 LawPulse" />
   <meta property="og:locale" content="zh_CN" />
   <meta property="og:url" content="https://lawpulse.leisuremaking.cn/" />
-  <meta property="og:title" content="法脉 — AI 律师助手，交付成稿而非要点" />
+  <meta property="og:title" content="法脉 — AI 律师助手，审合同、查依据、改文稿" />
   <meta property="og:description" content="审合同、写文书、查法条，交回带出处的成稿。1512 部现行法律、行政法规与司法解释，共 56221 条离线检索；敏感信息发前先在本机化名。" />
   <meta property="og:image" content="https://lawpulse.leisuremaking.cn/assets/og.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="法脉：AI 律师助手" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="法脉 — AI 律师助手，交付成稿而非要点" />
+  <meta name="twitter:title" content="法脉 — AI 律师助手，审合同、查依据、改文稿" />
   <meta name="twitter:description" content="1512 部现行法律、行政法规与司法解释，共 56221 条离线检索，AI 引用回法库核过，敏感信息发前先在本机化名。" />
   <meta name="twitter:image" content="https://lawpulse.leisuremaking.cn/assets/og.png" />
   <meta name="theme-color" content="#fbfbfa" />
@@ -112,12 +112,13 @@ img{max-width:100%;height:auto}
 .sec-title{max-width:680px;margin-bottom:24px}
 
 /* ---- 1. Hero ---- */
-.hero{padding:44px 0 32px}
+.hero{padding-block:44px 32px}
 .hero-grid{display:grid;grid-template-columns:minmax(0,.96fr) minmax(0,1.08fr);gap:40px;align-items:center}
 .hero-kicker{display:inline-flex;align-items:center;gap:6px;padding:4px 11px;border-radius:999px;background:var(--blue-soft);color:var(--blue);font-size:12px;font-weight:500;margin-bottom:16px}
 .hero h1{font-size:clamp(33px,4vw,44px);line-height:1.26;letter-spacing:-.03em}
 .hero h1 em{font-style:normal;color:var(--blue)}
 .hero-sub{margin-top:16px;font-size:15.5px;line-height:1.78;color:var(--ink-soft);max-width:480px}
+.hero-example{display:inline-block;margin-top:8px;font-size:14px;color:var(--blue)}
 .hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:24px}
 .hero-actions .primary,.hero-actions .secondary{min-height:45px;padding:0 21px}
 .hero-meta{margin-top:13px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;font-size:12px;color:var(--muted)}
@@ -460,7 +461,7 @@ footer{border-top:1px solid var(--line);margin-top:44px}
 }
 @media(max-width:760px){
   .sec{padding:44px 0}
-  .hero{padding:26px 0 24px}
+  .hero{padding-block:26px 24px}
   .page,.footer-inner{padding-left:16px;padding-right:16px}
   .site-header{height:58px}
   .brand{font-size:20px}
@@ -475,7 +476,7 @@ footer{border-top:1px solid var(--line);margin-top:44px}
   .nav nav.open{display:flex}
   .nav nav a{font-size:14px;width:100%;padding:5px 0}
   .sec-head{flex-direction:column;align-items:flex-start;gap:12px;margin-bottom:20px}
-  .hero-actions,.hero-meta{display:none}
+  .hero-actions,.hero-meta,.hero-example{display:none}
   .mobile-action-bar{display:block}
   .fact-line{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 14px;font-size:12.5px}
   .fact-sep{display:none}
@@ -510,7 +511,7 @@ footer{border-top:1px solid var(--line);margin-top:44px}
         <a href="blog/index.html">实务教程</a>
         <a href="https://lawpulse.leisuremaking.cn/app">网页版</a>
       </nav>
-      <a class="primary nav-download" href="https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/download/LawPulse-0.12.0-arm64.dmg" data-download>下载法脉</a>
+      <a class="primary nav-download" href="https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/download/LawPulse-0.13.0-arm64.dmg" data-download>下载法脉</a>
       <button type="button" class="menu-button" aria-label="展开导航" aria-controls="home-navigation" aria-expanded="false">菜单</button>
     </div>
   </header>
@@ -520,27 +521,28 @@ footer{border-top:1px solid var(--line);margin-top:44px}
     <section class="page hero">
       <div class="hero-grid">
         <div>
-          <p class="hero-kicker">AI 律师助手 · macOS 与 Windows 客户端 · 网页免装直查</p>
-          <h1>AI 律师助手，<br />交付<em>成稿</em>而非要点。</h1>
-          <p class="hero-sub">审合同、写文书、查法条，交回来的是导出 Word 就能改的成稿。每条依据回法库核过，敏感信息发前先化名，落笔署名的始终是你。</p>
+          <p class="hero-kicker">AI 律师助手 · Mac、Windows 和网页版</p>
+          <h1>审合同，查依据，<br />导出<em>可编辑的 Word</em>。</h1>
+          <p class="hero-sub">先试问一个合同问题，点开引用核对法条原文。审查自己的合同时，逐条看风险和建议改法，再决定采用哪些修改。</p>
+          <a class="hero-example" href="#workbench">看审查示例 ↓</a>
           <div class="hero-actions">
-            <a class="primary hero-download" href="https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/download/LawPulse-0.12.0-arm64.dmg" data-download><span data-download-label>下载 Mac 版（Apple 芯片）</span></a>
-            <a class="secondary" href="#workbench">在线试审合同 ↓</a>
+            <a class="primary hero-download" href="https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/download/LawPulse-0.13.0-arm64.dmg" data-download><span data-download-label>下载 Mac 版（Apple 芯片）</span></a>
+            <a class="secondary" href="https://lawpulse.leisuremaking.cn/app">打开网页版</a>
           </div>
           <p class="hero-meta">
-            <span data-release-line>v0.12.0 · 约 170 MB · macOS 11 及以上（Apple 芯片）</span>
+            <span data-release-line>v0.13.0 · 约 162 MB · macOS 11 及以上（Apple 芯片）</span>
             <span class="hero-meta-sep">·</span>
-            <a href="https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/download/LawPulse-0.12.0-x64.exe" data-download-win data-alt-download>下载 Windows 版（64 位）</a>
-            <span class="hero-meta-sep">·</span>
-            <a href="windows.html" data-win-guide>Windows 安装指引</a>
+            <a href="https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/preview/LawPulse-0.13.0-x64.exe" data-download-win data-alt-download>下载 Windows 公开测试版</a>
+            <a href="windows.html" data-win-guide>安装指引</a>
           </p>
           <div class="mobile-action-bar">
-            <p>客户端是桌面端应用（Mac 约 170 MB / Windows 约 135 MB）。可复制链接到电脑下载，或直接用网页版查法规与案例。</p>
+            <p>网页版登录后可试问。查法规和案例无需注册。</p>
             <div class="mobile-action-btns">
-              <button type="button" class="primary" data-copy-link>复制电脑端下载链接</button>
-              <a class="secondary" href="laws/index.html">打开网页法规库 →</a>
+              <a class="primary" href="https://lawpulse.leisuremaking.cn/app">打开网页版</a>
+              <button type="button" class="secondary" data-copy-link>复制电脑端下载链接</button>
+              <a class="secondary" href="laws/index.html">免登录查法规</a>
             </div>
-            <p style="margin:8px 0 0;font-size:12px">免装直达：<a href="cases/index.html">指导案例</a> · <a href="gazette/index.html">公报案例</a> · <a href="blog/index.html">实务教程</a> · <a href="#workbench">试审合同</a></p>
+            <p style="margin:8px 0 0;font-size:12px">免装直达：<a href="cases/index.html">指导案例</a> · <a href="gazette/index.html">公报案例</a> · <a href="blog/index.html">实务教程</a> · <a href="#workbench">看审查示例</a></p>
           </div>
         </div>
 
@@ -581,13 +583,13 @@ footer{border-top:1px solid var(--line);margin-top:44px}
       </div>
 
       <div class="fact-line" aria-label="核心说明">
-        <span><strong>基础功能永久免费</strong>，无需注册</span>
+        <span><strong>桌面基础功能永久免费</strong>，无需注册</span>
         <span class="fact-sep">·</span>
-        <span><strong>23 类信息</strong>发前本机化名</span>
+        <span>桌面端<strong>23 类信息</strong>发前化名</span>
         <span class="fact-sep">·</span>
-        <span><strong>1512 部</strong>现行法规离线可查</span>
+        <span><strong>1512 部</strong>现行法规按需下载</span>
         <span class="fact-sep">·</span>
-        <span>新用户<strong>赠送 30 点</strong>，AI 免费用到 12 月 31 日</span>
+        <span>未绑定订阅的账号首次登录可用<strong>30 点体验额度</strong>，14 天有效</span>
       </div>
     </section>
 
@@ -596,37 +598,37 @@ footer{border-top:1px solid var(--line);margin-top:44px}
       <div class="page">
         <div class="sec-title">
           <span class="eyebrow">三个入口，按手头的设备选</span>
-          <h2>Mac、Windows 下载即用；网页版免安装，登录后同步。</h2>
+          <h2>电脑端可离线使用，网页版免安装。</h2>
           <p>客户端下载即用、不需要账号，法库在本机、断网可查；网页版免安装，与客户端共用一个账号和一份 AI 额度。</p>
         </div>
         <div class="entry-grid">
           <article class="entry-card featured" data-entry="mac">
             <div class="entry-head"><h3>Mac 版</h3><span class="entry-tag">客户端</span></div>
-            <p class="entry-meta">v0.12.0 · 约 170 MB · macOS 11 及以上（Apple 芯片）</p>
-            <p>完整工作台：AI 合同审查与文书起草、1512 部法规离线检索、三栏笔记、案件夹与期限提醒。</p>
+            <p class="entry-meta">v0.13.0 · 约 162 MB · macOS 11 及以上（Apple 芯片）</p>
+            <p>审查合同、起草文书、做法条笔记、管理案件和期限。已下载的法规可离线检索。</p>
             <div class="entry-actions">
-              <a class="primary entry-btn" href="https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/download/LawPulse-0.12.0-arm64.dmg" data-download>下载 Mac 版</a>
+              <a class="primary entry-btn" href="https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/download/LawPulse-0.13.0-arm64.dmg" data-download>下载 Mac 版</a>
               <span class="entry-foot">免注册，装完即用；Intel 芯片的 Mac 暂未提供。</span>
             </div>
           </article>
           <article class="entry-card" data-entry="win">
-            <div class="entry-head"><h3>Windows 版</h3><span class="entry-tag">客户端</span></div>
-            <p class="entry-meta">v0.12.0 · 约 135 MB · Windows 10 / 11（64 位）</p>
-            <p>功能与法律库和 Mac 版完全一致：同一套 AI 能力、同一份离线法库、同样的笔记与案件夹。</p>
+            <div class="entry-head"><h3>Windows 版</h3><span class="entry-tag">公开测试</span></div>
+            <p class="entry-meta">v0.13.0 · 约 132 MB · Windows 10 / 11（64 位）</p>
+            <p>可试用新版助手和任务同步。尚未完成原生 Windows 验收，建议先备份资料，日常办案可继续用正式版。</p>
             <div class="entry-actions">
-              <a class="primary entry-btn" href="https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/download/LawPulse-0.12.0-x64.exe" data-download-win>下载 Windows 版</a>
-              <span class="entry-foot">安装包未做代码签名，首次运行按 <a href="windows.html" data-win-guide>安装指引</a> 放行即可。</span>
+              <a class="primary entry-btn" href="https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/preview/LawPulse-0.13.0-x64.exe" data-download-win>下载 Windows 公开测试版</a>
+              <span class="entry-foot">安装包未做代码签名，<a href="windows.html" data-win-guide>安装说明与旧版下载</a>。</span>
             </div>
           </article>
           <article class="entry-card">
             <div class="entry-head"><h3>网页版</h3><span class="entry-tag">免安装</span></div>
             <p class="entry-meta">浏览器直接打开 · 装不了软件的电脑也能用</p>
-            <p>同一套 AI 审合同、写文书与案件夹，与 Mac、Windows 共用一个账号和一份 AI 额度；材料存在服务器上，换台电脑接着用。</p>
+            <p>需要账号，材料按账号存在法脉服务器上。桌面和网页共用 AI 额度，助手对话和成果分别保存。</p>
             <div class="entry-actions">
               <a class="secondary entry-btn" href="laws/index.html">先查网页法规库</a>
               <span class="entry-foot">
                 免注册直接查：<a href="cases/index.html">指导案例</a> · <a href="gazette/index.html">公报案例</a> · <a href="blog/index.html">实务教程</a>。<br />
-                <a href="https://lawpulse.leisuremaking.cn/app">网页版工作台</a>需要账号；账号注册正在开放中，在此之前请用 Mac 或 Windows 客户端（不需要账号）。
+                <a href="https://lawpulse.leisuremaking.cn/app">网页版工作台</a>可用邮箱注册或登录。桌面端不登录也能查法规、记笔记。
               </span>
             </div>
           </article>
@@ -785,7 +787,7 @@ footer{border-top:1px solid var(--line);margin-top:44px}
               <div class="trust-row"><span class="pill pill-ok">金额·日期·案号</span><small>分析所需保留</small></div>
             </div>
             <h3>发前先化名</h3>
-            <p>姓名、身份证号、手机号、公司名、银行账号等 23 类敏感信息先在本机替换为自然化名，报告内自动还原；发送前可开启逐次过目，服务端不保存合同与笔记副本。</p>
+            <p>桌面端可在本机替换姓名、手机号等 23 类信息。发送前可核对替换结果。普通网页笔记和材料按账号保存在服务器上。</p>
             <a class="card-link" href="privacy.html">查看隐私与脱敏边界说明 ↗</a>
           </article>
 
@@ -807,7 +809,7 @@ footer{border-top:1px solid var(--line);margin-top:44px}
 
         <figure class="proof-capture">
           <div class="proof-capture-copy">
-            <strong>真实界面截图（v0.12.0）· 审查报告头部</strong>
+            <strong>真实界面截图（v0.13.0）· 审查报告头部</strong>
             <p>每份合同审查报告顶部写明引用核实数与本机脱敏类别，核查有据可循。</p>
             <div class="theme-toggle" role="group" aria-label="切换截图深浅主题">
               <button type="button" data-shot-theme="light" aria-pressed="true">浅色</button>
@@ -857,7 +859,7 @@ footer{border-top:1px solid var(--line);margin-top:44px}
               <li>本机 23 类敏感信息脱敏、启动自动快照（保留 7 份）、加密备份与季度法规更新</li>
             </ul>
             <div class="plan-spacer">
-              <a class="secondary pricing-download" href="https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/download/LawPulse-0.12.0-arm64.dmg" data-download>免费下载基础版</a>
+              <a class="secondary pricing-download" href="https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/download/LawPulse-0.13.0-arm64.dmg" data-download>免费下载基础版</a>
             </div>
           </article>
 
@@ -890,12 +892,12 @@ footer{border-top:1px solid var(--line);margin-top:44px}
             </div>
 
             <div class="credit-extras">
-              <div><strong>新用户体验</strong><span>赠送 30 点</span></div>
+              <div><strong>新用户体验</strong><span>注册或登录后自动获得 30 点</span></div>
               <div><strong>订阅用户加量包</strong><span>¥19 / 100 点（一年有效）</span></div>
             </div>
 
             <div class="plan-spacer">
-              <a class="primary pricing-download" href="https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/download/LawPulse-0.12.0-arm64.dmg" data-download>下载法脉，开始体验 ↓</a>
+              <a class="primary pricing-download" href="https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/download/LawPulse-0.13.0-arm64.dmg" data-download>下载法脉，开始体验 ↓</a>
               <a class="plan-alt-link" href="https://lawpulse.leisuremaking.cn/pay">已安装或想先购码？前往网页购买订阅 / 加量包 →</a>
             </div>
 
@@ -904,10 +906,10 @@ footer{border-top:1px solid var(--line);margin-top:44px}
               <ul>
                 <li>计点标准：法库问答 1 点、段落改写 1 点、案情检索 / 截图识字 1 点、文书解读 / 卷宗归纳 2 点、文书起草 4 点、合同审查 8 点（超长材料另计，深度档 3 倍）；任务失败未交付不扣点，实扣不高于预估。</li>
                 <li>订阅额度当月有效、不结转；加量包有效期一年，超额后主动购买，不自动扣费。</li>
-                <li>下载后在「设置 → AI 与订阅」内使用支付宝购买，也可在<a href="https://lawpulse.leisuremaking.cn/pay">网页购买页</a>先买再激活，14 天内可全额退款；如已有自有模型密钥，可在「高级」中配置。</li>
+                <li>下载后在「设置 → AI 与订阅」内使用支付宝购买，也可在<a href="https://lawpulse.leisuremaking.cn/pay">网页购买页</a>购买订阅，14 天内可全额退款；如已有自有模型密钥，可在「高级」中配置。</li>
               </ul>
             </details>
-            <small class="subscription-note">2026 年 12 月 31 日前 AI 功能免费开放，到期前至少提前 14 天在应用内通知；现在订阅可锁定首发价，14 天内可全额退款。</small>
+            <small class="subscription-note">2026 年 12 月 31 日前，桌面端免收 AI 功能使用费，使用法脉模型仍会消耗点数。订阅后 14 天内可申请全额退款。</small>
           </article>
         </div>
 
@@ -928,7 +930,7 @@ footer{border-top:1px solid var(--line);margin-top:44px}
           <div class="faq-list">
             <details>
               <summary>AI 免费期、30 点体验和 ¥39 订阅是什么关系？</summary>
-              <div><p>2026 年 12 月 31 日前，AI 功能对所有人免费开放，到期前至少提前 14 天在应用内通知。订阅现已开放（月付 ¥39 或年付 ¥299，每月 200 点，新用户另赠送 30 点体验）：订阅内置额度，不用自己申请和配置密钥；下载后在「设置 → AI 与订阅」内使用支付宝购买（也可前往<a href="https://lawpulse.leisuremaking.cn/pay">网页购买页</a>先买再激活），14 天内可自助全额退款。已有自有密钥的用户仍可在「高级」里自行配置。</p></div>
+              <div><p>2026 年 12 月 31 日前，桌面端免收 AI 功能使用费。免费期结束前至少提前 14 天在应用内通知。法脉模型按点计量，自配服务的费用由服务商收取。订阅现已开放（月付 ¥39 或年付 ¥299，每月 200 点，未绑定订阅的账号首次登录自动获得 30 点体验额度，14 天有效）：订阅内置额度，不用自己申请和配置密钥；下载后在「设置 → AI 与订阅」内使用支付宝购买（也可前往<a href="https://lawpulse.leisuremaking.cn/pay">网页购买页</a>购买订阅），14 天内可自助全额退款。也可在「设置 → AI 与订阅」里选择自配模型，填写服务地址和密钥。</p></div>
             </details>
             <details>
               <summary>开始收费后笔记会被锁住吗？断网能用吗？</summary>
@@ -936,7 +938,7 @@ footer{border-top:1px solid var(--line);margin-top:44px}
             </details>
             <details>
               <summary>材料会发给谁？法脉服务器会保存我的合同吗？</summary>
-              <div><p>看你用哪一端。<strong>客户端</strong>：合同、笔记与案件夹存在你的电脑里，法脉服务器不保存这些内容。<strong>网页版</strong>：浏览器里没有本地库，材料按账号存在法脉服务器上（明文、分库隔离，别的账号读不到），所以它要求先登录；保密要求极高的材料建议用客户端。两端的 AI 都一样：使用订阅额度时，材料在化名后经不落盘、不留副本的通道转发给所选模型厂商；使用自有密钥时由你的电脑直连。<a href="privacy.html">完整口径见隐私政策第四节</a>。</p></div>
+              <div><p><strong>客户端</strong>：合同、笔记与案件夹默认保存在本机。开启笔记同步后，所有未删除的笔记加密同步。案件和材料需单独选择。<strong>网页版</strong>：浏览器里没有本地库，材料按账号存在法脉服务器上（明文、分库隔离，别的账号读不到），所以它要求先登录；保密要求极高的材料建议用客户端。两端的 AI 都一样：使用订阅额度时，材料在化名后经不落盘、不留副本的通道转发给所选模型厂商；使用自有密钥时由你的电脑直连。<a href="privacy.html">完整口径见隐私政策第四节</a>。</p></div>
             </details>
             <details id="privacy-limits">
               <summary>本机化名有哪些边界？图片印章怎么处理？</summary>
@@ -944,18 +946,18 @@ footer{border-top:1px solid var(--line);margin-top:44px}
             </details>
             <details>
               <summary>支持哪些系统？Windows 安装提示「未知发布者」怎么办？</summary>
-              <div><p>Mac 版支持 Apple 芯片（M 系列，macOS 11 及以上），Intel Mac 暂未提供；Windows 版支持 64 位 Windows 10 / 11。Windows 安装包暂未做商业代码签名，若弹出 SmartScreen 提示，点「更多信息 → 仍要运行」即可；<a href="windows.html" data-win-guide>查看图文步骤</a>。</p></div>
+              <div><p>Mac 版支持 Apple 芯片（M 系列，macOS 11 及以上），Intel Mac 暂未提供；Windows 版支持 64 位 Windows 10 / 11。Windows 安装包暂未做商业代码签名，新版为公开测试版，安装前请核对文件来源并备份资料；<a href="windows.html" data-win-guide>查看图文步骤</a>。</p></div>
             </details>
           </div>
         </div>
 
         <div class="updates-wrap" id="updates">
-          <div class="updates-card" data-updates-version="0.12.0">
+          <div class="updates-card" data-updates-version="0.13.0">
             <div class="updates-head">
               <div class="updates-summary-row">
-                <span class="updates-ver">最近更新 · v0.12.0</span>
-                <time datetime="2026-12-17">2026-12-17</time>
-                <span>新用户免费体验点、界面铺满窗口，网页版工作台上线</span>
+                <span class="updates-ver">最近更新 · v0.13.0</span>
+                <time>2026-12-28</time>
+                <span>Mac 和网页版正式发布，Windows 开放公开测试</span>
               </div>
               <div class="updates-links">
                 <a href="changelog.html">完整更新日志 ↗</a>
@@ -965,10 +967,10 @@ footer{border-top:1px solid var(--line);margin-top:44px}
             <details class="updates-more">
               <summary>展开本版 4 条要点</summary>
               <ul>
-                <li><strong>新用户免费体验点</strong>：不用注册模型服务、不用填密钥，在「设置 → AI 与订阅」领 30 点即可直接用 AI 审合同、问法条、起草文书。</li>
-                <li><strong>界面铺满整个窗口</strong>：宽屏不再两侧留白，卡片按窗口宽度自动增减列数，窗口拖窄自动收成一列。</li>
-                <li><strong>网页版工作台上线</strong>：浏览器登录 <a href="https://lawpulse.leisuremaking.cn/app">lawpulse.leisuremaking.cn/app</a> 即可在网页上完成审查、起草与研究，与桌面共用同一份订阅额度。</li>
-                <li><strong>Windows 跟随系统主题</strong>：标题栏、菜单与文件窗口随深浅色切换；深色模式确认按钮看不清等一批界面问题同版修复。</li>
+                <li><strong>打开法脉就能提问</strong>。在助手里写下要求，或点「试问合同问题」。核对引用、采用答复后可导出 Word。桌面端点「本机资料」可查看原有笔记与案件夹。</li>
+                <li><strong>登录后直接试用 AI</strong>。未绑定订阅的账号自动获得 30 点体验额度，每个账号一次，14 天内三端共用。桌面端可直接试问合同问题。</li>
+                <li><strong>跨设备接着改稿</strong>。在任务的更多操作里开启「任务同步」。对话、材料文字和成果会在已开启同步的工作台间更新，原文件留在原处。</li>
+                <li><strong>合同改动逐条选择</strong>。在工作台采用合同审查稿后可勾选改动，分别导出 Word 修订稿和净稿。符合条件的原始 Word 文档还可保留版式。</li>
               </ul>
             </details>
           </div>
@@ -977,13 +979,13 @@ footer{border-top:1px solid var(--line);margin-top:44px}
         <div class="closing-wrap" id="download-end">
           <div class="final-download">
             <div>
-              <span class="eyebrow">法脉 LawPulse · v0.12.0</span>
+              <span class="eyebrow">法脉 LawPulse · v0.13.0</span>
               <h2>下载法脉，交付能直接改的成稿。</h2>
-              <p>无需注册，基础功能永久免费，新用户赠送 30 点 AI 体验，AI 功能免费用到 2026 年 12 月 31 日。</p>
+              <p>无需注册，基础功能永久免费，未绑定订阅的账号首次登录可体验 30 点，14 天有效。</p>
             </div>
             <div class="final-actions">
-              <a class="primary" href="https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/download/LawPulse-0.12.0-arm64.dmg" data-download>下载 Mac 版（Apple 芯片）</a>
-              <a class="secondary" href="https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/download/LawPulse-0.12.0-x64.exe" data-download-win>下载 Windows 版（64 位）</a>
+              <a class="primary" href="https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/download/LawPulse-0.13.0-arm64.dmg" data-download>下载 Mac 版（Apple 芯片）</a>
+              <a class="secondary" href="https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/preview/LawPulse-0.13.0-x64.exe" data-download-win>下载 Windows 公开测试版</a>
             </div>
             <div class="final-hints">
               <span data-win-hint>Windows 版暂未做代码签名，首次运行会提示未知发布者；<a href="windows.html" data-win-guide>查看安装说明</a>。</span>
@@ -1040,10 +1042,10 @@ footer{border-top:1px solid var(--line);margin-top:44px}
         "applicationCategory": "BusinessApplication",
         "applicationSubCategory": "法律检索与合同审查",
         "operatingSystem": "macOS 11.0 或更高版本（Apple Silicon）；Windows 10 或更高版本（64 位）",
-        "softwareVersion": "0.12.0",
+        "softwareVersion": "0.13.0",
         "fileSize": "170 MB",
         "inLanguage": "zh-CN",
-        "downloadUrl": "https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/download/LawPulse-0.12.0-arm64.dmg",
+        "downloadUrl": "https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/download/LawPulse-0.13.0-arm64.dmg",
         "url": "https://lawpulse.leisuremaking.cn/",
         "image": "https://lawpulse.leisuremaking.cn/assets/icon.png",
         "publisher": { "@id": "https://lawpulse.leisuremaking.cn/#org" },
@@ -1100,7 +1102,7 @@ footer{border-top:1px solid var(--line);margin-top:44px}
             "name": "AI 免费期、30 点体验和 39 元订阅是什么关系？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "2026 年 12 月 31 日前 AI 功能免费开放，到期前至少提前 14 天在应用内通知。订阅现已开放购买：月付 39 元或年付 299 元，每月 200 点，新用户另赠送 30 点体验，加量包 19 元/100 点；订阅后额度内置，无需自己配置密钥。下载后在「设置 → AI 与订阅」内使用支付宝购买（也可在 https://lawpulse.leisuremaking.cn/pay 先买再激活），14 天内可自助全额退款；也支持在「高级」中配置自有密钥。"
+              "text": "2026 年 12 月 31 日前，桌面端免收 AI 功能使用费。免费期结束前至少提前 14 天在应用内通知。法脉模型按点计量，自配服务的费用由服务商收取。订阅现已开放购买：月付 39 元或年付 299 元，每月 200 点，未绑定订阅的账号首次登录自动获得 30 点体验额度，14 天有效，加量包 19 元/100 点；订阅后额度内置，无需自己配置密钥。下载后在「设置 → AI 与订阅」内使用支付宝购买（也可在 https://lawpulse.leisuremaking.cn/pay 购买订阅），14 天内可自助全额退款；也支持在「高级」中配置自有密钥。"
             }
           },
           {
@@ -1116,7 +1118,7 @@ footer{border-top:1px solid var(--line);margin-top:44px}
             "name": "材料会发给谁？法脉服务器会保存我的合同吗？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "看你用哪一端。客户端：合同、笔记与案件夹存在你的电脑里，法脉服务器不保存这些内容。网页版：材料按账号存在法脉服务器上（明文、分库隔离，别的账号读不到），因此要求先登录；保密要求极高的材料建议用客户端。两端的 AI 一样：使用订阅额度时材料化名后经不落盘、不留副本的通道转发给模型厂商，使用自有密钥时由你的电脑直连。"
+              "text": "客户端：合同、笔记与案件夹默认保存在本机。开启笔记同步后，所有未删除的笔记加密同步。案件和材料需单独选择。网页版：材料按账号存在法脉服务器上（明文、分库隔离，别的账号读不到），因此要求先登录；保密要求极高的材料建议用客户端。两端的 AI 一样：使用订阅额度时材料化名后经不落盘、不留副本的通道转发给模型厂商，使用自有密钥时由你的电脑直连。"
             }
           },
           {
@@ -1124,7 +1126,7 @@ footer{border-top:1px solid var(--line);margin-top:44px}
             "name": "支持哪些系统？Windows 安装提示未知发布者怎么办？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "macOS 版支持 Apple Silicon（M 系列芯片，macOS 11 及以上），Intel Mac 暂未提供；Windows 版支持 64 位 Windows 10 / 11。Windows 安装包暂未做代码签名，SmartScreen 提示未知发布者时选「更多信息 → 仍要运行」即可，官网另有图解步骤页 https://lawpulse.leisuremaking.cn/windows.html。"
+              "text": "macOS 版支持 Apple Silicon（M 系列芯片，macOS 11 及以上），Intel Mac 暂未提供；Windows 版支持 64 位 Windows 10 / 11。Windows 安装包暂未做代码签名，新版为公开测试版，安装前请备份资料并核对文件来源。"
             }
           }
         ]
@@ -1137,13 +1139,13 @@ footer{border-top:1px solid var(--line);margin-top:44px}
     (function () {
       // 发新版本时由 stamp-landing 盖章：下载链接与版本号自动同步。
       var RELEASE = {
-        version: "0.12.0",
-        macSize: "约 170 MB",
-        winSize: "约 135 MB",
+        version: "0.13.0",
+        macSize: "约 162 MB",
+        winSize: "约 132 MB",
         macReq: "macOS 11 及以上（Apple 芯片）",
         winReq: "Windows 10 / 11（64 位）",
-        url: "https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/download/LawPulse-0.12.0-arm64.dmg",
-        winUrl: "https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/download/LawPulse-0.12.0-x64.exe",
+        url: "https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/download/LawPulse-0.13.0-arm64.dmg",
+        winUrl: "https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/preview/LawPulse-0.13.0-x64.exe",
       };
 
       // 渠道归因：把 URL 中的 ?from= 续传到下载直链与 Windows 指引页（不种 cookie）。
@@ -1159,19 +1161,22 @@ footer{border-top:1px solid var(--line);margin-top:44px}
         node.href = RELEASE.winUrl;
         node.addEventListener("click", function () {
           document.querySelectorAll("[data-win-hint]").forEach(function (hint) {
-            hint.innerHTML = '安装包已开始下载。运行时 Windows 会弹蓝色提示，点<strong>「更多信息 → 仍要运行」</strong>就能装好，<a href="windows.html' + (fromMatch ? "?from=" + channel : "") + '" data-win-guide>看图解步骤</a>。';
+            hint.innerHTML = '正在下载公开测试版。安装前请备份资料，<a href="windows.html' + (fromMatch ? "?from=" + channel : "") + '" data-win-guide>查看安装说明</a>。';
           });
         });
       });
 
+      // 旧版共用更新清单。更新入口只到版本选择页，不能让普通下载按钮直达测试包。
+      var winGuide = "windows.html" + (fromMatch ? "?from=" + channel : "");
       if (isWindows) {
         document.querySelectorAll(".hero-download").forEach(function (node) {
-          node.href = RELEASE.winUrl;
+          node.href = winGuide;
           var label = node.querySelector("[data-download-label]");
-          if (label) { label.textContent = "下载 Windows 版（64 位）"; }
+          if (label) { label.textContent = "选择 Windows 版本"; }
         });
         document.querySelectorAll(".nav-download, .pricing-download").forEach(function (node) {
-          node.href = RELEASE.winUrl;
+          node.href = winGuide;
+          node.textContent = "选择 Windows 版本";
         });
         document.querySelectorAll("[data-alt-download]").forEach(function (node) {
           node.href = RELEASE.url;
@@ -1196,7 +1201,7 @@ footer{border-top:1px solid var(--line);margin-top:44px}
       }
 
       document.querySelectorAll("[data-release-line]").forEach(function (node) {
-        var req = isWindows ? RELEASE.winReq : RELEASE.macReq;
+        var req = isWindows ? "公开测试 · " + RELEASE.winReq : RELEASE.macReq;
         var size = isWindows ? RELEASE.winSize : RELEASE.macSize;
         node.textContent = "v" + RELEASE.version + " · " + size + " · " + req;
       });

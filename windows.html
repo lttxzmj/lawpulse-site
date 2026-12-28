@@ -3,15 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Windows 安装指引：SmartScreen 提示「未知发布者」怎么继续 — 法脉</title>
-  <meta name="description" content="法脉 Windows 版安装指引：首次运行出现「Windows 已保护你的电脑 · 未知发布者」时，点「更多信息」再点「仍要运行」即可；另附解除锁定、杀毒软件放行与安装后首次启动的说明，以及为什么安装包暂未做代码签名。" />
+  <title>Windows 版本选择与安装指引 — 法脉</title>
+  <meta name="description" content="法脉 Windows 版本选择。可继续使用 0.12.0 正式版，或备份资料后自愿试用 0.13.0 公开测试版。" />
   <link rel="canonical" href="https://lawpulse.leisuremaking.cn/windows.html" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="法脉 LawPulse" />
   <meta property="og:locale" content="zh_CN" />
   <meta property="og:url" content="https://lawpulse.leisuremaking.cn/windows.html" />
-  <meta property="og:title" content="Windows 安装指引：SmartScreen 提示「未知发布者」怎么继续 — 法脉" />
-  <meta property="og:description" content="首次运行出现「Windows 已保护你的电脑」时，点「更多信息 → 仍要运行」即可；含图解步骤与杀毒软件放行说明。" />
+  <meta property="og:title" content="Windows 版本选择与安装指引 — 法脉" />
+  <meta property="og:description" content="法脉 Windows 版本选择。可继续使用 0.12.0 正式版，或备份资料后自愿试用 0.13.0 公开测试版。" />
   <meta property="og:image" content="https://lawpulse.leisuremaking.cn/assets/og.png" />
   <link rel="icon" href="assets/icon.png" />
   <meta name="robots" content="index, follow" />
@@ -131,62 +131,28 @@
   </header>
 
   <main class="doc">
-    <h1>Windows 安装指引</h1>
-    <p class="updated">适用于 Windows 10 及以上（64 位）</p>
-    <p class="lede">
-      下载后第一次运行，Windows 很可能弹一个蓝色窗口：「Windows 已保护你的电脑」，
-      发布者写着「未知发布者」。这不是报毒，也不代表文件有问题——它只是说这个安装包
-      还没买代码签名证书。下面三步就能继续，整页看完不到两分钟。
-    </p>
-
+    <h1>选择 Windows 版本</h1>
+    <p class="updated">Windows 10 / 11 · 64 位</p>
+    <p class="lede">日常办案建议继续使用 0.12.0 正式版。如需使用新版助手，可直接打开网页版，无需安装。</p>
     <div class="btn-row">
-      <a class="btn" href="https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/download/LawPulse-0.12.0-x64.exe?from=win-guide" data-download-win>下载 Windows 版</a>
-      <a class="btn secondary" href="index.html">看看法脉是什么</a>
+      <a class="btn" href="https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/download/LawPulse-0.12.0-x64.exe?from=win-guide" data-download-win>下载正式版 0.12.0</a>
+      <a class="btn secondary" href="https://lawpulse.leisuremaking.cn/app/">打开网页版</a>
     </div>
-    <p class="size">约 135 MB · 不需要注册账号 · AI 功能免费用到 12 月 31 日 · <a href="index.html#get">Mac 版与网页版入口</a></p>
-
-    <h2>一、出现「Windows 已保护你的电脑」怎么办</h2>
-    <ol class="steps">
-      <li>在那个蓝色窗口里点左下角的 <kbd>更多信息</kbd>（默认是折叠的，不点看不到下一步）。</li>
-      <li>展开后右下角会多出 <kbd>仍要运行</kbd>，点它。</li>
-      <li>之后就是正常的安装流程，一路下一步即可。装完只有这一次会问，以后打开不再提示。</li>
-    </ol>
-
-    <h2>二、如果没看到「更多信息」</h2>
-    <p>
-      有些系统设置下那个按钮不出现。改用这个办法：在下载好的
-      <kbd>LawPulse-0.12.0-x64.exe</kbd> 上点右键 → <kbd>属性</kbd>，
-      在「常规」标签页的最下面，如果有一行「安全：此文件来自其他计算机…」，
-      勾选它右边的 <kbd>解除锁定</kbd>，点 <kbd>确定</kbd>，再双击安装。
-    </p>
-
-    <h2>三、杀毒软件拦下来了</h2>
-    <p>
-      没有签名的新安装包被安全软件拦截是常见情况。在拦截提示里选择「允许」或
-      「添加信任」即可；若它已经把文件移进隔离区，需要先从隔离区恢复，再重新运行。
-      法脉装好后不联网也能用，你也可以装完先断网试一遍。
-    </p>
-
-    <h2>四、为什么会有这个提示</h2>
-    <p>
-      因为这个 Windows 安装包还没有做代码签名。签名证书是按年付费的，我们想先确认
-      真的有 Windows 用户在用，再决定这笔年费。要说清的是：<strong>Windows 版的功能
-      与法律库和 Mac 版完全一致</strong>，不是功能阉割版，内置数据也是同一份——
-      差别只在这一张证书上。
-    </p>
-    <div class="callout">
-      <p>
-        如果你因为这个提示犹豫要不要装，欢迎直接告诉我们一声（
-        <a href="https://github.com/lttxzmj/lawpulse-feedback/issues" rel="noopener">反馈入口</a>）。
-        有人反馈，这件事才排得上号。
-      </p>
+    <h2>试用 0.13.0 新版助手</h2>
+    <p>公开测试版支持核对引用、导出 Word 和跨设备继续任务。已在兼容环境中验证安装和升级，尚未完成原生 Windows 验收。安装会更新本机应用，请先备份笔记和案件资料。原版可以继续使用，无需升级。</p>
+    <div class="btn-row">
+      <a class="btn secondary" href="https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/preview/LawPulse-0.13.0-x64.exe?from=win-guide" data-download-win>下载 Windows 公开测试版 0.13.0</a>
     </div>
-
-    <h2>五、装完之后</h2>
+    <p class="size">约 132 MB · 未签名 · <a href="index.html#get">Mac 版与网页版入口</a></p>
+    <h2 id="smartscreen">安装前核对文件</h2>
+    <p>Windows 安装包尚未签名，系统可能提示「未知发布者」。请核对下载来源。若提示风险或无法确认来源，请取消安装并使用网页版，无需选择「仍要运行」或关闭安全防护。</p>
+    <p>公开测试版 <kbd>LawPulse-0.13.0-x64.exe</kbd> 的 SHA-256 校验值</p>
+    <p style="overflow-wrap:anywhere">e9e8fdb3bfe50eb586292771e250b01a1eed1294dd4bef637867a3b89889e8de</p>
+    <h2>安装后</h2>
     <ul>
       <li>首次启动会把内置法律库铺开，需要等几秒，之后打开就很快了。</li>
       <li>安装包内自带常用基础库，全国性法规全集与按省上架的地方性法规在应用内按需补全，补全后同样存在本机。</li>
-      <li>全文检索、笔记、案例库断网可用；只有 AI 功能需要联网。</li>
+      <li>全文检索、笔记、案例库断网可用；AI、同步与在线更新需要联网。</li>
       <li>安装位置默认在 <kbd>%LOCALAPPDATA%\Programs\lawpulse</kbd>，卸载走系统「应用和功能」。</li>
     </ul>
 
@@ -223,32 +189,25 @@
   </script>
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "HowTo",
-    "name": "在 Windows 上安装法脉（SmartScreen 提示「未知发布者」时怎么继续）",
-    "description": "法脉 Windows 安装包暂未做代码签名，首次运行会出现 SmartScreen 提示。按以下步骤即可继续安装。",
-    "totalTime": "PT2M",
-    "supply": [{ "@type": "HowToSupply", "name": "Windows 10 及以上（64 位）" }],
-    "step": [
-      {
-        "@type": "HowToStep",
-        "name": "点击「更多信息」",
-        "text": "在「Windows 已保护你的电脑」窗口中点击左下角的「更多信息」，该按钮默认折叠。",
-        "url": "https://lawpulse.leisuremaking.cn/windows.html#smartscreen"
-      },
-      {
-        "@type": "HowToStep",
-        "name": "点击「仍要运行」",
-        "text": "展开后右下角出现「仍要运行」按钮，点击它即可进入正常安装流程。"
-      },
-      {
-        "@type": "HowToStep",
-        "name": "若没有「更多信息」则解除锁定",
-        "text": "右键安装包 → 属性 → 常规标签页底部勾选「解除锁定」→ 确定，然后重新双击安装。"
-      }
-    ]
-  }
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "选择并安装法脉 Windows 版",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "text": "选择正式版或自愿试用公开测试版。"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "备份本机资料，核对文件来源。"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "按系统提示安装，无法确认安全时改用网页版。"
+    }
+  ]
+}
   </script>
   <script type="application/ld+json">
   {

@@ -4,7 +4,18 @@
   <id>tag:lttxzmj.github.io,2026:lawpulse-feed</id>
   <link href="https://lawpulse.leisuremaking.cn/feed.xml" rel="self" />
   <link href="https://lawpulse.leisuremaking.cn/" />
-  <updated>2026-12-17T00:00:00Z</updated>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <entry>
+    <title>法脉 v0.13.0 发布</title>
+    <id>tag:lttxzmj.github.io,2026:lawpulse-0.13.0</id>
+    <link href="https://lawpulse.leisuremaking.cn/" />
+    <updated>2026-12-28T00:00:00Z</updated>
+    <content type="text">- **Mac 和网页版正式发布**。Windows 新版仅供自愿测试，可继续使用原版。在工作台写下要求，或点「试问合同问题」。点引用查看原文，采用答复后可导出 Word。
+- **登录后直接试用 AI**。在「设置 → 账号」注册或登录，未绑定订阅的账号可自动获得 30 点体验额度，每个账号一次，14 天内三端共用。
+- **换设备接着改稿**。先在桌面端设置里开启同步。各端用同一账号登录，在工作台的任务菜单开启「任务同步」，再点「加入同步」。只想发送一次，可选「换设备继续」。
+- **逐条选择合同改动**。在工作台采用合同审查稿后，勾选需要的修改，分别导出 Word 修订稿和净稿。
+- **放大笔记**。在网页或桌面端点「放大笔记」，收起列表、放大正文。点「还原」或按 Esc 回到原来的布局。</content>
+  </entry>
   <entry>
     <title>法脉 v0.12.0 发布</title>
     <id>tag:lttxzmj.github.io,2026:lawpulse-0.12.0</id>
@@ -321,24 +332,5 @@
     <updated>2026-10-21T00:00:00Z</updated>
     <content type="text">- 仅 Windows 安装包：修复 0.8.0 安装后双击图标没反应、窗口始终不出现的问题。
   macOS 版不受影响，未发此版本。</content>
-  </entry>
-  <entry>
-    <title>法脉 v0.8.0 发布</title>
-    <id>tag:lttxzmj.github.io,2026:lawpulse-0.8.0</id>
-    <link href="https://lawpulse.leisuremaking.cn/" />
-    <updated>2026-10-15T00:00:00Z</updated>
-    <content type="text">- 笔记页改为左列表、右详情的双栏布局：点一条笔记就地阅读与编辑，
-  不再跳走；详情里直接显示关联法条的条号与原文摘录，点「在原文中打开」
-  才跳法条页。
-- 写笔记时法条不再被挡住：笔记/关联/案件夹/AI 解读面板改为停靠在正文
-  右侧，边看条文边写；喜欢浮窗的可在面板标题栏一键切换，浮窗不再压暗
-  背景，位置大小都记住你的调整。
-- 笔记编辑器重做：白底书写区、分组工具栏、标题像文档而不像表单；
-  支持 Ctrl/⌘+Enter 快捷保存，草稿自动保留关闭不丢字。
-- 法条阅读栏宽度随窗口自适应，宽屏下不再两侧大片留白；法条下方的笔记
-  卡片显示标题、时间、标签与星标，不必点开就能看全。
-- 界面视觉统一：全应用的圆角、按钮、选中态、引用块收敛为一套规范，
-  去掉了大块实心蓝和生硬的左侧竖条，长时间阅读更舒服。
-- 文案全面精简，去囉嗦留行动信息；修复编辑器引导文字从未显示的问题。</content>
   </entry>
 </feed>

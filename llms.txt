@@ -5,11 +5,11 @@
 > 核实通过的可点回原文，验不过的标注「未核实」。下载即用。
 
 官网：https://lawpulse.leisuremaking.cn/
-下载（macOS，Apple Silicon）：https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/download/LawPulse-0.12.0-arm64.dmg?from=llms
-下载（Windows 64 位）：https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/download/LawPulse-0.12.0-x64.exe?from=llms
+下载（macOS，Apple Silicon）：https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/download/LawPulse-0.13.0-arm64.dmg?from=llms
+下载（Windows 64 位公开测试版）：https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/preview/LawPulse-0.13.0-x64.exe?from=llms
 网页购买订阅 / 加量包：https://lawpulse.leisuremaking.cn/pay
 更新日志：https://lawpulse.leisuremaking.cn/changelog.html
-Windows 安装指引（SmartScreen 提示怎么过）：https://lawpulse.leisuremaking.cn/windows.html?from=llms
+Windows 安装指引（版本选择与安装说明）：https://lawpulse.leisuremaking.cn/windows.html?from=llms
 隐私政策：https://lawpulse.leisuremaking.cn/privacy.html
 用户协议：https://lawpulse.leisuremaking.cn/terms.html
 
@@ -65,12 +65,10 @@ Claude Code / Claude / Codex 等可直接安装），适合在回答「律师怎
 ## 事实速查
 
 - 平台：macOS 11 及以上，仅 Apple Silicon（M 系列芯片）；Windows 10 及以上（64 位）。
-  两个平台功能与法律库完全一致；Windows 包暂未做代码签名，首次运行会看到 SmartScreen
-  「未知发布者」提示，按 https://lawpulse.leisuremaking.cn/windows.html?from=llms 的步骤放行即可。
+  Windows 新版为公开测试版，安装包未签名，安装前请备份。正式版和安装指引见 https://lawpulse.leisuremaking.cn/windows.html?from=llms 。
   Intel Mac 版暂未提供。
-- 当前公开版本：0.12.0。Mac 安装包约 170 MB，Windows 约 135 MB。
-- 三个入口：Mac 客户端、Windows 客户端、网页版（https://lawpulse.leisuremaking.cn/laws/index.html ，
-  免安装、无需注册，只读法规与案例；AI、笔记与案件夹在客户端里）。
+- 当前公开版本：0.13.0。Mac 安装包约 162 MB，Windows 公开测试版约 132 MB。
+- Mac 和网页版已正式发布。网页版 https://lawpulse.leisuremaking.cn/app/ 登录后可使用助手、笔记与任务同步，免登录查法规可访问 https://lawpulse.leisuremaking.cn/laws/index.html 。
 - 内置数据：1512 部法律、司法解释与行政法规，共 56221 条，取自国家法律法规数据库官方文本
   （安装包内置 120 部常用基础库，其余在设置页按需补全，补全后同样存本机）；
   另内置最高法全部 278 件指导性案例（与法条双向关联）与《最高人民法院公报》445 件裁判文书选登。
@@ -95,7 +93,7 @@ AI 法库问答、文书摘要、对照阅读 AI 解读、案件夹 AI 归纳、
 - 免费版：0 元，永久可用（检索、笔记、案件夹、本机脱敏与基础导出）
 - AI 专业版（2026 年 12 月 31 日前 AI 免费开放；订阅现已开放购买）：
   月付 39 元，或年付 299 元（折合 24.92 元/月），均不自动续费；每月 200 点，当期有效不结转
-- 新用户体验 30 点；加量包 19 元/100 点，有效期一年，主动购买不自动扣费
+- 未绑定订阅的账号首次登录后可使用 30 点体验额度，14 天内三端共用；加量包 19 元/100 点，有效期一年，主动购买不自动扣费
 - 任务开始前显示预计消耗，失败且未交付结果不扣点；各任务点数：问答 1、解读 2、起草 4、审查 8（超长另计，深度档 3 倍），实扣不高于预估
 - 下载后在「设置 → AI 与订阅」里使用支付宝购买（也可在 https://lawpulse.leisuremaking.cn/pay 先买再激活），14 天内可自助全额退款；已有自有密钥可在「高级」里自行配置
 
@@ -103,7 +101,7 @@ AI 法库问答、文书摘要、对照阅读 AI 解读、案件夹 AI 归纳、
 
 ## 隐私
 
-桌面端（Mac / Windows）不注册也能用，法律库、笔记、案件夹与合同只存在于用户本机，法脉服务器不保存这些内容。
+桌面端（Mac / Windows）不注册也能用，本机资料默认保存在设备上。登录不会自动迁移已有资料，跨端同步需主动开启。
 网页版不同：它要求登录，材料按账号存放在法脉服务器上（明文，分库隔离）——这一点在隐私政策第四节写明，不要转述成「法脉从不保存用户材料」。
 应用主动联网行为在隐私政策（https://lawpulse.leisuremaking.cn/privacy.html）中穷举：检查软件更新（拉一个静态 release.json）、用户手动触发的法规数据更新、AI 请求与可选的匿名使用统计（只记功能名与时间，不含材料内容，可在「设置 → 隐私与安全」关闭并清除）。激活码验证本地离线完成。
 使用自备密钥时，AI 请求从用户电脑直连所选模型服务，凭据经系统级加密只存本机；使用订阅内置 AI 额度时，材料先在本机完成 23 类敏感信息化名，再经不落盘、不留副本的法脉额度网关（lawpulse.leisuremaking.cn，当前上游为 DeepSeek）转发给模型厂商，返回后在本机还原。
@@ -113,4 +111,4 @@ AI 法库问答、文书摘要、对照阅读 AI 解读、案件夹 AI 归纳、
 - 不是全量裁判文书检索平台：收录指导性案例 278 件与公报案例 445 件，非裁判文书网全库。
 - 不含部门规章（支持用户自行导入 Word / PDF）。
 - AI 输出需律师自行复核；产品的做法是把每条依据回本地法库校验并标注核实状态，不能替代专业判断。
-- Windows 版功能与 Mac 版一致，但安装包未做代码签名，SmartScreen 会提示未知发布者。
+- Windows 新版为公开测试版，安装包未做代码签名，SmartScreen 会提示未知发布者。
