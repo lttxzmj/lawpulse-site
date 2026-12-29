@@ -4,7 +4,16 @@
   <id>tag:lttxzmj.github.io,2026:lawpulse-feed</id>
   <link href="https://lawpulse.leisuremaking.cn/feed.xml" rel="self" />
   <link href="https://lawpulse.leisuremaking.cn/" />
-  <updated>2026-12-28T00:00:00Z</updated>
+  <updated>2026-12-29T00:00:00Z</updated>
+  <entry>
+    <title>法脉 v0.13.5 发布</title>
+    <id>tag:lttxzmj.github.io,2026:lawpulse-0.13.5</id>
+    <link href="https://lawpulse.leisuremaking.cn/" />
+    <updated>2026-12-29T00:00:00Z</updated>
+    <content type="text">- **应用内更新**。0.13.4 及更早的版本需先手动安装一次新版。此后可在「设置」检查更新。Mac 可在应用内下载，确认后重启更新。Windows 公开测试版可在应用内下载并打开安装程序，仍需确认安装。
+- **免登录看示例**。桌面工作台和网页登录页可试改三条采购合同条款，复制建议不扣点。
+- **使用自己的密钥**。在桌面工作台打开输入框下方的模型菜单，点「使用自己的密钥」即可选择服务商。</content>
+  </entry>
   <entry>
     <title>法脉 v0.13.4 发布</title>
     <id>tag:lttxzmj.github.io,2026:lawpulse-0.13.4</id>
@@ -188,27 +197,5 @@
     <link href="https://lawpulse.leisuremaking.cn/blog/ai-citation-check.html" />
     <updated>2026-11-06T00:00:00Z</updated>
     <content type="text">AI 回答法律问题时，法律名称、条文序号和内容都可能编得很像真的。三步核查：先确认现行文本，再对条文序号，最后逐字对内容。</content>
-  </entry>
-  <entry>
-    <title>法脉 v0.10.0 发布</title>
-    <id>tag:lttxzmj.github.io,2026:lawpulse-0.10.0</id>
-    <link href="https://lawpulse.leisuremaking.cn/" />
-    <updated>2026-11-03T00:00:00Z</updated>
-    <content type="text">- 地方性法规按省上架：云端目录新增「地方性法规」，首批收上海 234 部现行件，
-  其他省份陆续开放。选哪个省才拉哪个省的清单，上架到案头后离线可用；
-  省份由你自己挑，法脉不做任何定位、不传任何东西出去。
-- 目录与案头分开说话：云端全集叫「目录」，装在你电脑里的叫「案头」。
-  把目录里的法规「上架」进案头，案头里常用的可以「钉住」。
-- 案头会提醒失效：案头里的法规已废止或已被修改时直接标出来，并写明
-  被哪部新法取代；旧文本保留，查老案仍用得上。
-- 法库问答与法条逐条解释可以「再答一次」：对答案不满意，不用把问题
-  重新打一遍。
-- 法条页收起左侧目录后正文真的会变宽：此前腾出来的空间全进了两侧留白。
-- 确认弹窗支持键盘操作：打开时焦点落在「取消」上，按 Esc 即可关闭。
-- 一批提示语修缮：打不开的文件、损坏的导入数据等场景会说清出了什么事、
-  影响什么、下一步怎么办。
-- 0.9.2 当时未单独发布，它的改动全部包含在本版：侧栏「有新版本」改为带文字
-  的整行提示；问答回答收窄到舒适的阅读宽度；右栏与浮层留白统一；文书起草
-  没有案件夹时可就地新建。</content>
   </entry>
 </feed>
