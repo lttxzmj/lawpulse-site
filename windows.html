@@ -13,148 +13,59 @@
   <meta property="og:title" content="Windows 版本选择与安装指引 — 法脉" />
   <meta property="og:description" content="法脉 Windows 版本选择。可继续使用 0.12.0 正式版，或备份资料后自愿试用 0.13.5 公开测试版。" />
   <meta property="og:image" content="https://lawpulse.leisuremaking.cn/assets/og.png" />
-  <link rel="icon" href="assets/icon.png" />
+  <link rel="icon" href="assets/icon.png?v=5" />
   <meta name="robots" content="index, follow" />
-  <meta name="theme-color" content="#fbfbfa" />
+  <meta name="theme-color" content="#ffffff" />
 
-  <style>
-    /* 设计令牌与 index.html（原型风）同源：暖白底、宋体大标题、藏蓝链接、胶囊按钮。
-       纯浅色，与首页一致；改刻度先改首页，再同步到各子页。 */
-    :root { --bg: #fbfbfa; --surface: #fff; --line: #e3e6ea; --ink: #2b384b; --muted: #5f6d80; --blue: #44608f; }
-
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      background: var(--bg); color: var(--ink);
-      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", "Microsoft YaHei", system-ui, sans-serif;
-      line-height: 1.9; -webkit-font-smoothing: antialiased;
-    }
-    h1 { font-family: "Songti SC", "STSong", "Noto Serif CJK SC", serif; font-weight: 500; letter-spacing: -.025em; }
-    h2 { font-weight: 600; letter-spacing: -.02em; }
-    a { color: var(--blue); text-decoration: none; }
-    main a:hover { text-decoration: underline; text-underline-offset: 4px; }
-    :focus-visible { outline: 2px solid #6a83a5; outline-offset: 3px; border-radius: 4px; }
-
-    .wrap { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 40px; }
-    .doc { max-width: 760px; margin: 0 auto; padding: 48px 24px 72px; }
-
-    .site-header {
-      position: sticky; top: 0; z-index: 30; min-height: 72px;
-      background: #fbfbfaf2;
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      border-bottom: 1px solid #eaebed;
-    }
-    .site-header .wrap { min-height: inherit; display: flex; align-items: center; gap: 26px; }
-    .brand { font-family: "Songti SC", "STSong", serif; display: flex; align-items: baseline; gap: 10px; color: var(--ink); font-size: 25px; font-weight: 700; letter-spacing: -1px; white-space: nowrap; }
-    .brand-mark { align-self: center; width: 30px; height: 30px; border-radius: 9px; flex-shrink: 0; }
-    .brand span { font-family: -apple-system, "PingFang SC", sans-serif; font-size: 11px; font-weight: 400; letter-spacing: .01em; color: var(--muted); }
-    .site-nav { display: flex; flex-wrap: wrap; gap: 24px; margin-left: auto; }
-    .site-nav a { font-size: 12px; color: #656a72; }
-    .site-nav a:hover, .site-nav a.current { color: var(--blue); }
-    .nav-cta {
-      display: inline-flex; align-items: center; justify-content: center;
-      min-height: 36px; padding: 0 17px; border-radius: 24px;
-      font-size: 11px; font-weight: 500; white-space: nowrap;
-      background: #35455e; color: #fff; transition: background .15s;
-    }
-    .nav-cta:hover { background: #293a54; }
-
-    h1 { font-size: clamp(28px, 4vw, 36px); margin: 0 0 10px; line-height: 1.5; }
-    .updated { color: var(--muted); font-size: 13px; margin: 0 0 32px; }
-    h2 { font-size: 19px; margin: 40px 0 12px; padding-top: 24px; border-top: 1px solid var(--line); line-height: 1.5; }
-    h2:first-of-type { border-top: 0; padding-top: 0; }
-    p, li { color: var(--ink); }
-    ul, ol { padding-left: 22px; }
-    li { margin: 8px 0; }
-    li strong { font-weight: 600; }
-    .lede { color: var(--muted); }
-    code, kbd { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; }
-    .callout {
-      background: var(--surface); border: 1px solid var(--line);
-      border-radius: 12px; padding: 18px 22px; margin: 24px 0 0;
-    }
-    .callout p { margin: 0; }
-
-    footer { border-top: 1px solid var(--line); }
-    footer .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 22px; min-height: 90px; padding-top: 22px; padding-bottom: 22px; }
-    footer span, footer nav a { font-size: 12px; color: var(--muted); }
-    footer nav a:hover { color: var(--blue); }
-
-    @media (max-width: 820px) {
-      .wrap { padding: 0 24px; }
-      .brand span { display: none; }
-      .site-nav { gap: 0 14px; }
-      .site-nav a { display: inline-flex; align-items: center; min-height: 32px; white-space: nowrap; }
-      .doc { padding: 32px 20px 56px; }
-      .nav-cta { display: none; }
-    }
-    @media (max-width: 640px) {
-      .site-header { position: static; }
-      .site-header .wrap { flex-direction: column; align-items: flex-start; gap: 4px; padding: 8px 16px 12px; }
-      .site-nav { display: block; margin: 0; text-wrap: balance; }
-      .site-nav a { margin-right: 14px; }
-    }
-
-    /* 本页组件：步骤序号、下载按钮、键帽，均按首页刻度。 */
-    ol.steps { counter-reset: step; list-style: none; padding-left: 0; }
-    ol.steps > li { position: relative; padding-left: 38px; margin: 14px 0; }
-    ol.steps > li::before {
-      counter-increment: step; content: counter(step);
-      position: absolute; left: 0; top: 2px;
-      width: 24px; height: 24px; border-radius: 8px;
-      display: flex; align-items: center; justify-content: center;
-      font-size: 13px; font-weight: 600;
-      background: #fff; border: 1px solid var(--line);
-      color: var(--blue);
-    }
-    .btn-row { display: flex; flex-wrap: wrap; gap: 12px; margin: 20px 0 4px; }
-    .btn {
-      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-      min-height: 44px; padding: 0 23px; border-radius: 24px;
-      font-size: 13px; font-weight: 550; white-space: nowrap;
-      background: #35455e; color: #fff; border: 1px solid #35455e;
-      transition: background 150ms ease;
-    }
-    main .btn:hover { background: #293a54; border-color: #293a54; text-decoration: none; }
-    .btn.secondary { background: #edf0f3; color: #43526a; border-color: transparent; }
-    .btn.secondary:hover { background: #e3e8ee; }
-    .size { color: var(--muted); font-size: 12px; margin: 0; }
-    kbd {
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px;
-      border: 1px solid var(--line); border-radius: 5px; padding: 1px 6px;
-      background: #fff;
-    }
-  </style>
+  <link rel="stylesheet" href="assets/brand.css" />
+  <link rel="stylesheet" href="assets/reading.css" />
+  <script defer src="assets/reading.js"></script>
 </head>
 
 <body>
   <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="index.html"><img class="brand-mark" src="assets/icon.png" alt="法脉标志" width="30" height="30" />法脉<span>LawPulse</span></a>
-      <nav class="site-nav"><a href="index.html">首页</a><a href="laws/index.html">法规库</a><a href="cases/index.html">案例库</a><a href="blog/index.html">实务教程</a><a href="changelog.html">更新日志</a><a href="privacy.html">隐私政策</a><a href="terms.html">用户协议</a><a href="windows.html" class="current">Windows 安装</a></nav>
-      <a class="nav-cta" href="index.html">下载法脉</a>
+      <a class="brand" href="index.html"><img class="brand-mark" src="assets/logo.svg" alt="法脉" width="86" height="30"></a>
+      <nav class="site-nav" aria-label="官网导航">
+        <a href="index.html">首页</a><a href="laws/index.html">法规库</a><a href="cases/index.html">案例库</a>
+        <details class="more"><summary>更多</summary><div>
+          <a class="compact-link" href="index.html">首页</a><a class="compact-link" href="laws/index.html">法规库</a><a class="compact-link" href="cases/index.html">案例库</a>
+          <a href="gazette/index.html">公报案例</a><a href="blog/index.html">实务教程</a><a href="changelog.html">更新日志</a>
+          <a href="privacy.html">隐私政策</a><a href="terms.html">用户协议</a><a class="current" aria-current="page" href="windows.html">Windows 安装</a>
+        </div></details>
+      </nav>
+      <a class="nav-cta" href="index.html#get">其他版本</a>
     </div>
   </header>
 
-  <main class="doc">
+  <div class="reader">
+  <main class="doc" data-windows-guide>
     <h1>选择 Windows 版本</h1>
-    <p class="updated">Windows 10 / 11 · 64 位</p>
-    <p class="lede">日常办案建议继续使用 0.12.0 正式版。如需使用新版助手，可直接打开网页版，无需安装。</p>
+    <p class="updated">Windows 10 / 11 · x64</p>
+    <p hidden data-compatibility>这台设备可能不适用 x64 安装包。你可以使用网页版。</p>
+    <p class="on-phone"><a data-flow="demo" href="index.html#workbench">免注册试用示例</a> <button type="button" data-copy-link>复制电脑端链接</button><span role="status" data-copy-status></span></p>
+    <section class="install">
+    <h2>正式版 · 日常办案</h2>
+    <p class="lede">升级前请备份本机资料。安装包尚未签名，请先<a href="#smartscreen">核对来源</a>。想使用新版助手，也可以直接打开网页版。</p>
     <div class="btn-row">
       <a class="btn" href="https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/download/LawPulse-0.12.0-x64.exe?from=win-guide" data-download-win>下载正式版 0.12.0</a>
       <a class="btn secondary" href="https://lawpulse.leisuremaking.cn/app/">打开网页版</a>
     </div>
-    <h2>试用 0.13.5 新版助手</h2>
-    <p>公开测试版支持核对引用、导出 Word 和跨设备继续任务。已在兼容环境中验证安装和升级，尚未完成原生 Windows 验收。安装会更新本机应用，请先备份笔记和案件资料。0.13.0 工作台无法按整份审查计点，提示模型拒绝时请更新，或用同一账号打开网页版，重新添加合同和审查要求。本机材料不会自动上传。</p>
+    <p class="size">网页版需要登录，材料按账号存放在服务器上。</p>
+    </section>
+    <details class="preview">
+    <summary>试用新版助手 · 0.13.5 公开测试版</summary>
+    <p>公开测试版支持核对引用、导出 Word 和跨设备继续任务。已在兼容环境中验证安装和升级，尚未完成原生 Windows 验收。安装会更新本机应用，请先备份笔记和案件资料。</p>
+    <p>0.13.0 工作台无法按整份审查计点，提示模型拒绝时请更新，或用同一账号打开网页版，重新添加合同和审查要求。本机材料不会自动上传。</p>
     <div class="btn-row">
       <a class="btn secondary" href="https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/preview/LawPulse-0.13.5-x64.exe?from=win-guide" data-download-win>下载 Windows 公开测试版 0.13.5</a>
     </div>
     <p class="size">约 132 MB · 未签名 · <a href="index.html#get">Mac 版与网页版入口</a></p>
+    </details>
     <h2 id="smartscreen">安装前核对文件</h2>
     <p>Windows 安装包尚未签名，系统可能提示「未知发布者」。请核对下载来源。若提示风险或无法确认来源，请取消安装并使用网页版，无需选择「仍要运行」或关闭安全防护。</p>
     <p>公开测试版 <kbd>LawPulse-0.13.5-x64.exe</kbd> 的 SHA-256 校验值</p>
-    <p style="overflow-wrap:anywhere">ab8fb942b38b7971aa55f574920f058750b75c369995214de1380c82d1de24ee</p>
+    <p class="checksum">ab8fb942b38b7971aa55f574920f058750b75c369995214de1380c82d1de24ee</p>
     <h2>安装后</h2>
     <ul>
       <li>首次启动会把内置法律库铺开，需要等几秒，之后打开就很快了。</li>
@@ -171,26 +82,38 @@
       <a href="index.html#faq">常见问题</a>。
     </p>
   </main>
+  </div>
 
   <footer>
     <div class="wrap">
-      <span>法脉 LawPulse · 为中国执业律师打造的桌面研究工具</span>
+      <span>法脉 LawPulse · Mac、Windows 与网页版</span>
       <nav><a href="index.html#faq">常见问题</a> · <a href="changelog.html">更新日志</a> · <a href="privacy.html">隐私政策</a></nav>
     </div>
   </footer>
 
+  <script defer src="assets/platform.js"></script>
+  <script defer src="assets/download-click-v1.js?v=4"></script>
   <script>
     (function () {
-      // 渠道归因续传，与首页同机制（纯读 location.search，不种 cookie、不加统计）。
-      // 优先级：URL 带 ?from= 就用它，否则记 win-guide。
-      // 为什么上游优先：渠道稿里贴的是 windows.html?from=appinn，若固定记 win-guide，
-      // 「单帖渠道产出」（里程碑 A 第 5 个数）就被这一页吞掉了。无参时的 win-guide
-      // 则用来衡量这页自己（首页 FAQ / llms.txt / 搜索结果进来的）带来多少下载。
-      var match = location.search.match(/[?&]from=([a-z0-9-]{1,24})/);
-      if (!match) { return; }
+      var sources = new URLSearchParams(location.search).getAll("from");
+      var channel = sources.length === 1 && /^(site|appinn|v2ex|blog|law-pages|law-updates|case-pages|gazette|llms|app-update|win-guide)$/.test(sources[0])
+        ? sources[0] : sources.length ? "other" : "win-guide";
+      document.querySelectorAll('a[href^="index.html"]').forEach(function (a) {
+        if (sources.length) a.search = "from=" + channel;
+      });
       document.querySelectorAll("[data-download-win]").forEach(function (node) {
-        // 写死的 ?from=win-guide 整段换掉，别拼成两个 from。
-        node.href = node.href.replace(/([?&])from=[^&]*/, "$1from=" + match[1]);
+        node.href = node.href.replace(/([?&])from=[^&]*/, "$1from=" + channel);
+      });
+      document.querySelector("[data-copy-link]").addEventListener("click", async function () {
+        var url = this.dataset.continueUrl || "https://lawpulse.leisuremaking.cn/windows.html?from=" + channel;
+        try {
+          await navigator.clipboard.writeText(url);
+          document.querySelector("[data-copy-status]").textContent = " 已复制";
+          if (window.lawpulseFlow) window.lawpulseFlow("copy","guide");
+        } catch {
+          if (window.lawpulseFlow) window.lawpulseFlow("copy_fail","guide");
+          window.prompt("无法自动复制。请手动复制链接，在电脑浏览器打开。",url);
+        }
       });
     })();
   </script>

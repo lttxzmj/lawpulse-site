@@ -1,0 +1,41 @@
+/* 共用品牌颜色，问卷独立于公开站点的导航与统计。 */
+body{background:var(--band);color:var(--ink-soft);overflow-wrap:anywhere}
+.wrap{width:min(100%,720px);margin:auto;padding:32px 24px 72px}
+.brand{margin-bottom:24px}
+h1,h2,b,.q>p{color:var(--ink)}
+h1{font-size:clamp(23px,4vw,30px);line-height:1.36;letter-spacing:-.02em;margin:0 0 12px}
+h2{font-size:20px;margin:28px 0 12px}
+p{margin:0 0 14px}
+.lead{margin-bottom:20px}
+a{text-underline-offset:3px;text-decoration:underline}
+ol{padding-left:1.4em;margin:0}
+li+li{margin-top:8px}
+li::marker{color:var(--link);font-weight:600}
+code{padding:2px 6px;border-radius:var(--radius-sm);background:var(--surface)}
+.card,.warn,.note,fieldset,.tier{border:1px solid var(--line);border-radius:var(--radius-md);background:var(--surface);margin:0 0 20px;padding:20px;min-inline-size:0}
+.note,.card{font-size:15px}
+.note,.tip{border-color:var(--accent-border);background:var(--accent-soft)}
+.warn{border-color:#ecd8af;background:var(--warn-bg);margin-top:24px}
+.warn ol{margin-top:10px}
+.dim,.hint,legend,footer,.d{color:var(--muted);font-size:14px;font-weight:400}
+footer{margin-top:32px}
+legend{padding:0 8px}
+.q+.q{margin-top:20px}
+.q>p{margin:0 0 8px;font-weight:600}
+label.opt{display:flex;align-items:baseline;gap:9px;min-height:44px;padding:7px 4px;cursor:pointer}
+label.opt:hover,.tier:has(input:checked){background:var(--accent-soft);border-color:var(--accent-border)}
+label.opt input{margin:0;accent-color:var(--accent);flex:none;width:16px;height:16px;align-self:flex-start;margin-top:6px}
+input[type=text]{width:100%;min-height:44px;padding:0 12px;border:1px solid var(--line-strong);border-radius:var(--radius-sm);font:inherit}
+.tier{margin-bottom:10px;padding:12px}
+.tier label.opt{font-weight:600}
+.d{padding-left:29px}
+button{min-height:46px;padding:0 28px;background:var(--action-fill);color:#fff;border:0;border-radius:var(--radius-sm);font-weight:600}
+button:hover{background:var(--accent-hover)}
+#bgroup.off{display:none}
+@media(max-width:600px){
+  .wrap{padding:20px 16px 48px}
+  .brand{margin-bottom:16px}
+  .card,.note,.warn,fieldset{padding:16px}
+  .tier{padding:8px}
+  button{width:100%}
+}

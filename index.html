@@ -3,192 +3,75 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>法脉 — AI 律师助手，审合同、查依据、改文稿</title>
-  <meta name="description" content="法脉是给执业律师的 AI 助手（macOS / Windows）：审合同、写文书、查法条，交回来的是导出 Word 就能改的成稿。可点开法条核对，合同审查单独标出未核实项；敏感信息发前先在本机化名。内置 1512 部现行法律、行政法规与司法解释，共 56221 条，断网可全文检索。检索、笔记、案件夹永久免费，AI 按月或按年订阅。" />
+  <title>法脉 · AI 合同审查，交付 Word 修订稿和净稿</title>
+  <meta name="description" content="免注册试用合同审查示例。逐条核对修改建议，导出 Word 修订稿和净稿。法脉支持 Mac、Windows 和网页版。可点开法条核对，合同审查单独标出未核实项；敏感信息发前先在本机化名。内置 1512 部现行法律、行政法规与司法解释，共 56221 条，断网可全文检索。检索、笔记、案件夹永久免费，AI 按月或按年订阅。" />
   <!-- 正式域名 lawpulse.leisuremaking.cn（2026-12-07 定）；canonical、sitemap、llms.txt、robots 须同域。 -->
   <link rel="canonical" href="https://lawpulse.leisuremaking.cn/" />
   <meta name="google-site-verification" content="wB96wp5VenWiqrwcAg-OPu6FTEfXNenajRWQvyIAO1s" />
   <link rel="alternate" type="application/atom+xml" title="法脉更新" href="https://lawpulse.leisuremaking.cn/feed.xml" />
-  <link rel="icon" href="assets/icon.png" />
-  <link rel="apple-touch-icon" href="assets/icon.png" />
+  <link rel="icon" href="assets/icon.png?v=5" />
+  <link rel="apple-touch-icon" href="assets/icon.png?v=5" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="法脉 LawPulse" />
   <meta property="og:locale" content="zh_CN" />
   <meta property="og:url" content="https://lawpulse.leisuremaking.cn/" />
-  <meta property="og:title" content="法脉 — AI 律师助手，审合同、查依据、改文稿" />
-  <meta property="og:description" content="审合同、写文书、查法条，交回带出处的成稿。1512 部现行法律、行政法规与司法解释，共 56221 条离线检索；敏感信息发前先在本机化名。" />
+  <meta property="og:title" content="法脉 · AI 合同审查，交付 Word 修订稿和净稿" />
+  <meta property="og:description" content="免注册试用示例，勾选修改，导出 Word 修订稿和净稿。1512 部现行法律、行政法规与司法解释，共 56221 条离线检索；敏感信息发前先在本机化名。" />
   <meta property="og:image" content="https://lawpulse.leisuremaking.cn/assets/og.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="法脉：AI 律师助手" />
+  <meta property="og:image:alt" content="法脉 · AI 审合同，你来定稿。" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="法脉 — AI 律师助手，审合同、查依据、改文稿" />
+  <meta name="twitter:title" content="法脉 · AI 合同审查，交付 Word 修订稿和净稿" />
   <meta name="twitter:description" content="1512 部现行法律、行政法规与司法解释，共 56221 条离线检索，AI 引用回法库核过，敏感信息发前先在本机化名。" />
   <meta name="twitter:image" content="https://lawpulse.leisuremaking.cn/assets/og.png" />
-  <meta name="theme-color" content="#fbfbfa" />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="stylesheet" href="assets/brand.css" />
+  <noscript><style>.no-script{text-align:center;padding:16px}.first-action,.modes,.file-actions,.files,.commentary button,.theme-toggle,.menu-button,.phone{display:none!important}</style></noscript>
   <style>
-:root{
-  --bg:#fbfbfa;
-  --band:#f3f4f6;
-  --surface:#ffffff;
-  --surface-tint:#f7f8fa;
-  --ink:#1b2434;
-  --ink-soft:#334155;
-  --muted:#5a6678;
-  --subtle:#7b8698;
-  --line:#e3e6ec;
-  --line-strong:#cfd6e0;
-  --blue:#2f4c82;
-  --blue-hover:#233b68;
-  --blue-soft:#edf2fa;
-  --blue-border:#c4d2ea;
-  --ok:#1e604c;
-  --ok-bg:#e8f4ef;
-  --warn:#8a5616;
-  --warn-bg:#fdf4e5;
-  --risk:#9f323c;
-  --risk-bg:#fceef0;
-  --radius-sm:6px;
-  --radius-md:10px;
-  --radius-lg:14px;
-  --shadow-sm:0 1px 2px rgba(24,36,56,.04),0 4px 14px rgba(24,36,56,.03);
-  --shadow-md:0 2px 6px rgba(24,36,56,.05),0 16px 38px rgba(24,36,56,.07);
-  --serif:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
-  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC","Microsoft YaHei",system-ui,sans-serif;
-  color-scheme:light;
-}
-*{box-sizing:border-box}
-[hidden]{display:none!important}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.72;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body{font-size:15px;line-height:1.72;text-rendering:optimizeLegibility}
 figure{margin:0}
 h1,h2,h3,h4{margin:0;color:var(--ink)}
-h1,h2{font-family:var(--serif);font-weight:600;letter-spacing:-.025em}
 h3,h4{font-weight:600;letter-spacing:-.015em}
 p{margin:0;color:var(--muted)}
-a{color:var(--blue);text-decoration:none}
+a{color:var(--link)}
 button,input,textarea{font:inherit}
 button{cursor:pointer;border:0;background:none;color:inherit}
 button,a,summary{-webkit-tap-highlight-color:transparent}
-:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:4px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
 img{max-width:100%;height:auto}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 
-.page{max-width:1120px;margin:0 auto;padding:0 32px}
-
-/* ---- Buttons ---- */
-.primary,.secondary{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 20px;border-radius:var(--radius-sm);font-size:14px;font-weight:500;line-height:1;white-space:nowrap;transition:background .15s,border-color .15s,color .15s,box-shadow .15s}
-.primary{background:var(--blue);color:#fff;border:1px solid var(--blue)}
-.primary:hover{background:var(--blue-hover);border-color:var(--blue-hover);box-shadow:0 6px 18px rgba(47,76,130,.18)}
-.secondary{background:var(--surface);color:var(--ink);border:1px solid var(--line-strong)}
-.secondary:hover{background:var(--surface-tint);border-color:#b2bdcc;color:var(--blue)}
-.small-button{display:inline-flex;align-items:center;justify-content:center;min-height:34px;padding:0 13px;border-radius:var(--radius-sm);border:1px solid var(--line-strong);background:var(--surface);color:var(--ink-soft);font-size:13px;font-weight:500;transition:background .15s,border-color .15s}
-.small-button:hover{background:var(--surface-tint);border-color:#b2bdcc}
+.page{max-width:1240px;margin:0 auto;padding:0 clamp(32px,5.4vw,72px)}
+.primary,.secondary,.small-button{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:46px;padding:0 21px;border-radius:var(--radius-sm);border:1px solid var(--line);font-size:15px;font-weight:500;line-height:1.25;white-space:nowrap;transition:background .18s,border-color .18s,transform .18s}
+.primary{color:white;background:var(--accent);border-color:var(--accent)}
+.primary:hover{color:white;background:var(--accent-hover);border-color:var(--accent-hover)}
+.secondary,.small-button{color:var(--ink);background:#fff}
+.secondary:hover,.small-button:hover{background:var(--surface-tint);border-color:var(--line-strong)}
+.primary:active,.secondary:active{transform:translateY(1px)}
+.small-button,.text-btn{font-size:14px;font-weight:500;min-height:38px;padding:0 14px}
+.text-btn{display:inline-flex;align-items:center;color:var(--accent);padding:0}
+.text-btn:hover,.checks a:hover,.get-help a:hover{text-decoration:underline;text-underline-offset:4px}
 .small-button:disabled{opacity:.45;cursor:default}
-.text-btn{display:inline-flex;align-items:center;gap:4px;font-size:13px;font-weight:500;color:var(--blue);padding:4px 0}
-.text-btn:hover{text-decoration:underline;text-underline-offset:4px}
+.phone,.work-tabs .compact,.menu-button{display:none!important}
+.nav{height:100%;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.nav .brand-mark{width:32px;height:32px}
+.nav nav{display:flex;align-items:center;gap:clamp(20px,3vw,40px)}
+.nav nav a{color:var(--ink-soft);font-size:14px;line-height:44px;white-space:nowrap}
+.nav nav a.current,.nav nav a:hover{color:var(--accent)}
+.nav .nav-download{min-height:40px;font-size:14px;padding:0 16px;gap:8px}
+.menu-button{align-items:center;font-size:14px;padding:0 2px;height:44px}
+.sec{padding-block:88px}
+.sec-head,.sec-title{margin-bottom:32px}
+.sec-head{display:flex;align-items:center;justify-content:space-between;gap:24px}
+h1,h2{font-family:var(--sans);font-weight:630;letter-spacing:-.04em;line-height:1.32;text-wrap:balance}
+h2{font-size:clamp(28px,3vw,38px)}
+.sec-head p{font-size:14px;margin-top:7px}
 
-/* ---- Header ---- */
-.site-header{position:sticky;top:0;z-index:40;height:64px;background:rgba(251,251,250,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.nav{height:100%;display:flex;align-items:center;gap:24px}
-.brand{font-family:var(--serif);display:inline-flex;align-items:baseline;gap:8px;font-size:23px;font-weight:700;letter-spacing:-.04em;color:var(--ink);white-space:nowrap}
-.brand span{font-family:var(--sans);font-size:12px;font-weight:400;letter-spacing:.02em;color:var(--subtle)}
-/* 品牌标志：与文字基线无关，单独在行内居中（baseline 会把图顶到文字底线上）。 */
-.brand-mark{align-self:center;width:28px;height:28px;border-radius:8px;flex-shrink:0}
-.nav nav{display:flex;align-items:center;gap:20px;margin-left:auto}
-.nav nav a{font-size:13px;color:var(--muted);padding:6px 0;white-space:nowrap;transition:color .15s}
-.nav nav a:hover,.nav nav a.current{color:var(--blue)}
-.nav-download{min-height:34px;padding:0 15px;font-size:13px;border-radius:999px}
-.menu-button{display:none;min-height:34px;padding:0 12px;border-radius:var(--radius-sm);border:1px solid var(--line-strong);font-size:13px;color:var(--ink)}
-
-/* ---- Sections ---- */
-.sec{padding:56px 0}
-.sec-band{background:var(--band);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:24px}
-.sec-head-copy{max-width:700px}
-.eyebrow{display:inline-block;font-size:12px;font-weight:500;letter-spacing:.05em;color:var(--blue);margin-bottom:6px}
-.sec-head h2,.sec-title h2{font-size:clamp(24px,2.6vw,31px);line-height:1.34}
-.sec-head p,.sec-title p{margin-top:6px;font-size:14.5px;line-height:1.68}
-.sec-title{max-width:680px;margin-bottom:24px}
-
-/* ---- 1. Hero ---- */
-.hero{padding-block:44px 32px}
-.hero-grid{display:grid;grid-template-columns:minmax(0,.96fr) minmax(0,1.08fr);gap:40px;align-items:center}
-.hero-kicker{display:inline-flex;align-items:center;gap:6px;padding:4px 11px;border-radius:999px;background:var(--blue-soft);color:var(--blue);font-size:12px;font-weight:500;margin-bottom:16px}
-.hero h1{font-size:clamp(33px,4vw,44px);line-height:1.26;letter-spacing:-.03em}
-.hero h1 em{font-style:normal;color:var(--blue)}
-.hero-sub{margin-top:16px;font-size:15.5px;line-height:1.78;color:var(--ink-soft);max-width:480px}
-.hero-example{display:inline-block;margin-top:8px;font-size:14px;color:var(--blue)}
-.hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:24px}
-.hero-actions .primary,.hero-actions .secondary{min-height:45px;padding:0 21px}
-.hero-meta{margin-top:13px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;font-size:12px;color:var(--muted)}
-.hero-meta a{color:var(--blue);font-weight:500}
-.hero-meta a:hover{text-decoration:underline;text-underline-offset:3px}
-.hero-meta-sep{color:var(--line-strong)}
-.mobile-action-bar{display:none;margin-top:16px;padding:14px 15px;border-radius:var(--radius-md);background:var(--surface);border:1px solid var(--line-strong)}
-.mobile-action-bar p{font-size:12px;color:var(--muted);margin-bottom:10px}
-.mobile-action-btns{display:flex;flex-wrap:wrap;gap:10px}
-.mobile-action-btns .primary,.mobile-action-btns .secondary{flex:1;min-width:136px;min-height:40px;font-size:13px;padding:0 12px}
-
-/* Interactive Hero Stage */
-.hero-stage{background:var(--surface);border:1px solid var(--line-strong);border-radius:var(--radius-lg);box-shadow:var(--shadow-md);overflow:hidden}
-.hs-topbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;background:var(--surface-tint);border-bottom:1px solid var(--line);font-size:12px;color:var(--muted)}
-.hs-topbar strong{color:var(--ink);font-weight:600}
-.hs-mode{display:inline-flex;gap:3px;padding:2px;border-radius:var(--radius-sm);background:#e7ecf3}
-.hs-mode button{min-height:26px;padding:0 10px;border-radius:4px;font-size:11.5px;font-weight:500;color:var(--muted);transition:background .15s,color .15s}
-.hs-mode button[aria-pressed="true"]{background:var(--surface);color:var(--blue);box-shadow:0 1px 2px rgba(24,36,56,.08)}
-.hs-body{padding:16px 18px;display:grid;gap:12px}
-.hs-block{padding:13px 15px;border-radius:var(--radius-md);border:1px solid var(--line);background:#fcfcfd}
-.hs-block-label{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:11.5px;color:var(--subtle);margin-bottom:7px}
-.hs-block p{font-size:14px;line-height:1.75;color:var(--ink)}
-.hs-token{padding:1px 6px;border-radius:4px;font-weight:500;transition:background .15s,color .15s}
-.hs-token.real{background:#fef3c7;color:#78350f}
-.hs-token.masked{background:var(--blue-soft);color:var(--blue)}
-.hs-risk{background:var(--risk-bg);color:var(--risk);padding:1px 4px;border-radius:3px}
-.hs-shield{margin-top:9px;padding:6px 10px;border-radius:var(--radius-sm);background:var(--blue-soft);color:var(--blue);font-size:12px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 8px}
-.hs-shield span{font-size:11.5px;color:var(--muted);white-space:nowrap}
-.hs-result{padding:14px 15px;border-radius:var(--radius-md);border:1px solid var(--blue-border);background:#fff}
-.hs-head{display:flex;align-items:center;gap:8px;margin-bottom:8px;font-size:14px;color:var(--ink)}
-.hs-tag{display:inline-flex;align-items:center;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;background:var(--risk-bg);color:var(--risk)}
-.hs-diff{font-size:13.5px;line-height:1.78;color:var(--ink)}
-.hs-diff del{background:var(--risk-bg);color:var(--risk);text-decoration:line-through;padding:1px 4px;border-radius:3px;margin-right:4px}
-.hs-diff ins{background:var(--ok-bg);color:var(--ok);text-decoration:none;padding:1px 5px;border-radius:3px}
-.hs-cites{display:flex;flex-wrap:wrap;gap:8px;margin-top:11px;padding-top:11px;border-top:1px dashed var(--line)}
-.hs-cite{display:inline-flex;align-items:center;gap:6px;padding:3px 9px;border-radius:4px;font-size:12px;line-height:1.45}
-.hs-cite i{font-style:normal;font-weight:600;font-size:11px}
-.hs-cite.ok{background:var(--ok-bg);color:var(--ok)}
-.hs-cite.ok:hover{text-decoration:underline;text-underline-offset:3px}
-.hs-cite.warn{background:var(--warn-bg);color:var(--warn)}
-.hero-stage figcaption{padding:9px 16px;border-top:1px solid var(--line);background:var(--surface-tint);font-size:11.5px;color:var(--subtle)}
-
-/* Single Minimal Fact Line */
-.fact-line{margin-top:28px;padding-top:18px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;font-size:13px;color:var(--muted)}
-.fact-line strong{color:var(--ink);font-weight:600}
-.fact-sep{color:var(--line-strong)}
-
-/* ---- 1b. 三个入口（Mac / Windows / 网页）---- */
-.entry-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-.entry-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-md);padding:22px;display:flex;flex-direction:column}
-.entry-card.featured{border-color:var(--blue-border);box-shadow:var(--shadow-sm)}
-.entry-head{display:flex;align-items:center;gap:9px;margin-bottom:6px}
-.entry-head h3{font-size:18px}
-.entry-tag{display:inline-flex;align-items:center;padding:2px 8px;border-radius:999px;font-size:11.5px;font-weight:500;background:var(--blue-soft);color:var(--blue)}
-/* 两处 min-height 是为了三张卡的正文起始行与主按钮各自对齐：卡本身高度相等，
-   但机型行（一行/两行）与脚注（一行/三行）长短不一，不夹住按钮就会错落。 */
-.entry-meta{font-size:12px;color:var(--subtle);margin-bottom:10px;min-height:2.6em}
-.entry-card>p{font-size:13.5px;line-height:1.7}
-.entry-actions{margin-top:auto;padding-top:18px}
-.entry-btn{width:100%}
-.entry-foot{display:block;margin-top:10px;min-height:3.2em;font-size:12px;color:var(--subtle);line-height:1.6}
-.entry-foot a{font-weight:500}
-.entry-foot a:hover{text-decoration:underline;text-underline-offset:3px}
-
-/* ---- 2. Tabbed Workbench Preview ---- */
-.wb-tabs{display:inline-flex;flex-wrap:wrap;gap:6px;padding:4px;border-radius:var(--radius-md);background:#e6eaf0;border:1px solid var(--line)}
-.wb-tabs button{display:inline-flex;align-items:center;gap:7px;min-height:36px;padding:0 16px;border-radius:7px;font-size:13.5px;font-weight:500;color:var(--muted);transition:background .15s,color .15s,box-shadow .15s}
-.wb-tabs button small{font-size:11px;padding:1px 6px;border-radius:999px;background:rgba(47,76,130,.1);color:var(--blue);font-weight:500}
-.wb-tabs button[aria-selected="true"]{background:var(--surface);color:var(--ink);box-shadow:0 1px 3px rgba(24,36,56,.08)}
-
+.paper-modes,.hs-mode,.theme-toggle,.license-options,.wb-tabs{display:inline-flex;align-items:center;margin:0;gap:3px;border:0;padding:4px;border-radius:var(--radius-md);background:var(--surface-low, #eff2f8)}
+.paper-modes button,.hs-mode button,.theme-toggle button,.license-option,.wb-tabs button{display:inline-flex;align-items:center;justify-content:center;font-size:13px;font-weight:500;min-height:32px;padding:0 14px;white-space:nowrap;border-radius:var(--radius-sm);color:var(--muted);cursor:pointer}
+.paper-modes button[aria-pressed="true"],.hs-mode button[aria-pressed="true"],.theme-toggle button[aria-pressed="true"],.license-option.selected,.wb-tabs button[aria-selected="true"]{background:white;color:var(--ink);box-shadow:0 1px 4px #15203d1a}
 .work-surface{background:var(--surface);border:1px solid var(--line-strong);border-radius:var(--radius-lg);box-shadow:var(--shadow-sm);overflow:hidden}
 .work-toolbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:12px 18px;border-bottom:1px solid var(--line);background:var(--surface-tint)}
 .work-example-switch{display:inline-flex;gap:4px;padding:3px;border-radius:var(--radius-sm);background:#e7ecf2}
@@ -198,15 +81,15 @@ img{max-width:100%;height:auto}
 .work-tabs{display:flex;overflow-x:auto;border-bottom:1px solid var(--line);background:#fff;padding:0 10px}
 .work-tabs button{display:inline-flex;align-items:center;gap:6px;padding:12px 13px;font-size:13px;font-weight:500;color:var(--muted);border-bottom:2px solid transparent;white-space:nowrap;transition:color .15s,border-color .15s}
 .work-tabs button span{font-size:11px;font-variant-numeric:tabular-nums;color:var(--subtle)}
-.work-tabs button small{display:inline-flex;align-items:center;justify-content:center;min-width:17px;height:17px;padding:0 5px;border-radius:999px;background:var(--blue-soft);color:var(--blue);font-size:11px}
-.work-tabs button[aria-pressed="true"]{color:var(--blue);border-bottom-color:var(--blue)}
-.work-tabs button[aria-pressed="true"] span{color:var(--blue)}
+.work-tabs button small{display:inline-flex;align-items:center;justify-content:center;min-width:17px;height:17px;padding:0 5px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-size:11px}
+.work-tabs button[aria-pressed="true"]{color:var(--accent);border-bottom-color:var(--accent)}
+.work-tabs button[aria-pressed="true"] span{color:var(--accent)}
 .work-review{display:grid;grid-template-columns:236px minmax(0,1fr);min-height:400px}
 .work-review aside{border-right:1px solid var(--line);background:var(--surface-tint);padding:14px 10px}
 .work-label{font-size:11px;font-weight:600;letter-spacing:.05em;color:var(--subtle);margin:0 8px 9px}
 .work-review aside button{width:100%;display:flex;align-items:flex-start;gap:9px;text-align:left;padding:10px;border-radius:var(--radius-sm);border:1px solid transparent;margin-bottom:4px;transition:background .12s,border-color .12s}
-.work-review aside button:hover{background:#eef1f6}
-.work-review aside button[aria-pressed="true"]{background:var(--surface);border-color:var(--blue-border);box-shadow:0 1px 3px rgba(24,36,56,.04)}
+.work-review aside button:hover{background:var(--accent-soft)}
+.work-review aside button[aria-pressed="true"]{background:var(--surface);border-color:var(--accent-border);box-shadow:0 1px 3px rgba(24,36,56,.04)}
 .work-review aside button>span{font-size:11px;font-variant-numeric:tabular-nums;color:var(--subtle);padding-top:2px}
 .work-review aside strong{display:block;font-size:13.5px;color:var(--ink)}
 .work-review aside small{display:block;font-size:12px;color:var(--muted);margin-top:2px}
@@ -230,9 +113,9 @@ img{max-width:100%;height:auto}
 .work-status{min-height:18px;font-size:12.5px;color:var(--ok);margin:6px 0 10px}
 .work-detail-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
 .work-detail-actions .primary{min-height:34px;padding:0 15px;font-size:13px}
-.work-source-quote{padding:15px 17px;border-radius:var(--radius-md);background:var(--blue-soft);border:1px solid var(--blue-border);margin-bottom:12px}
+.work-source-quote{padding:15px 17px;border-radius:var(--radius-md);background:var(--accent-soft);border:1px solid var(--accent-border);margin-bottom:12px}
 .work-source-quote.pending{background:var(--warn-bg);border-color:#efd8b4}
-.work-source-quote span{display:block;font-size:11px;font-weight:600;color:var(--blue);margin-bottom:5px}
+.work-source-quote span{display:block;font-size:11px;font-weight:600;color:var(--accent);margin-bottom:5px}
 .work-source-quote.pending span{color:var(--warn)}
 .work-source-quote p{font-size:14px;color:var(--ink);margin-bottom:7px}
 .work-source-quote a{font-size:13px;font-weight:500}
@@ -247,7 +130,7 @@ img{max-width:100%;height:auto}
 .work-source-paper section,.work-report-paper section{padding:11px 0;border-bottom:1px solid var(--line)}
 .work-source-paper section:first-child,.work-report-paper section:first-child{padding-top:0}
 .work-source-paper section:last-child,.work-report-paper section:last-child{padding-bottom:0;border-bottom:0}
-.work-source-paper span{display:block;font-size:12px;font-weight:600;color:var(--blue);margin-bottom:4px}
+.work-source-paper span{display:block;font-size:12px;font-weight:600;color:var(--accent);margin-bottom:4px}
 .work-source-paper p{font-size:14px;color:var(--ink);margin:0}
 .work-report-paper header{padding-bottom:10px;margin-bottom:10px;border-bottom:1px solid var(--line)}
 .work-report-paper header span{font-size:11px;color:var(--subtle)}
@@ -257,9 +140,8 @@ img{max-width:100%;height:auto}
 .work-report-paper p{font-size:13.5px;color:var(--ink);margin:5px 0}
 .work-report-paper small{font-size:12px;color:var(--subtle)}
 .work-report-context{margin:6px 0}
-.work-report-context summary{font-size:12px;color:var(--blue);cursor:pointer}
-.work-saved-note{padding:8px 10px;border-radius:var(--radius-sm);background:var(--blue-soft);color:var(--ink-soft)!important;font-size:12.5px!important}
-.work-export .primary{margin-right:10px;min-height:36px;padding:0 15px;font-size:13px}
+.work-report-context summary{font-size:12px;color:var(--accent);cursor:pointer}
+.work-saved-note{padding:8px 10px;border-radius:var(--radius-sm);background:var(--accent-soft);color:var(--ink-soft)!important;font-size:12.5px!important}
 .work-export small{display:block;margin-top:8px;font-size:12px;color:var(--subtle)}
 .work-demo-footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:11px 18px;border-top:1px solid var(--line);background:var(--surface-tint);font-size:12px;color:var(--subtle)}
 
@@ -270,15 +152,15 @@ img{max-width:100%;height:auto}
 .draft-doc-head strong{font-size:15px;color:var(--ink)}
 .draft-doc-head span{font-size:12px;color:var(--subtle)}
 .draft-para{padding:12px 14px;border-radius:var(--radius-sm);border:1px solid var(--line);background:#fcfcfd;font-size:14px;line-height:1.82;color:var(--ink);margin-bottom:12px}
-.draft-para.active{border-color:var(--blue-border);background:var(--blue-soft)}
+.draft-para.active{border-color:var(--accent-border);background:var(--accent-soft)}
 .draft-para-label{display:flex;align-items:center;justify-content:space-between;font-size:11.5px;color:var(--subtle);margin-bottom:6px}
-.draft-para-label b{color:var(--blue);font-weight:600}
+.draft-para-label b{color:var(--accent);font-weight:600}
 .draft-panel{padding:22px 24px;background:var(--surface-tint);display:flex;flex-direction:column;gap:14px}
 .draft-panel h3{font-size:16px}
 .draft-actions-bar{display:flex;flex-wrap:wrap;gap:6px}
 .draft-actions-bar button{min-height:30px;padding:0 11px;border-radius:var(--radius-sm);border:1px solid var(--line-strong);background:var(--surface);font-size:12.5px;color:var(--ink-soft)}
-.draft-actions-bar button[aria-pressed="true"]{background:var(--blue-soft);border-color:var(--blue-border);color:var(--blue);font-weight:500}
-.draft-diff-card{padding:14px 15px;border-radius:var(--radius-md);background:var(--surface);border:1px solid var(--blue-border)}
+.draft-actions-bar button[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent-border);color:var(--accent);font-weight:500}
+.draft-diff-card{padding:14px 15px;border-radius:var(--radius-md);background:var(--surface);border:1px solid var(--accent-border)}
 .draft-diff-card p{font-size:13.5px;line-height:1.78;color:var(--ink)}
 .draft-diff-card del{background:var(--risk-bg);color:var(--risk);padding:1px 3px;border-radius:3px;margin-right:4px}
 .draft-diff-card ins{background:var(--ok-bg);color:var(--ok);text-decoration:none;padding:1px 4px;border-radius:3px}
@@ -288,8 +170,8 @@ img{max-width:100%;height:auto}
 .law-tri{display:grid;grid-template-columns:210px minmax(0,1.15fr) minmax(0,.85fr);min-height:390px}
 .law-tree{border-right:1px solid var(--line);background:var(--surface-tint);padding:14px 10px}
 .law-tree button{width:100%;text-align:left;padding:9px 10px;border-radius:var(--radius-sm);border:1px solid transparent;margin-bottom:4px;font-size:13px;color:var(--ink-soft);transition:background .12s}
-.law-tree button:hover{background:#eef1f6}
-.law-tree button[aria-pressed="true"]{background:var(--surface);border-color:var(--blue-border);color:var(--ink);font-weight:600}
+.law-tree button:hover{background:var(--accent-soft)}
+.law-tree button[aria-pressed="true"]{background:var(--surface);border-color:var(--accent-border);color:var(--ink);font-weight:600}
 .law-tree button small{display:block;font-size:11.5px;font-weight:400;color:var(--subtle);margin-top:2px}
 .law-main{padding:22px 24px;border-right:1px solid var(--line);background:#fff}
 .law-main-meta{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;color:var(--subtle);margin-bottom:8px}
@@ -298,727 +180,1062 @@ img{max-width:100%;height:auto}
 .law-main-text mark{background:#fef3c7;color:var(--ink);padding:1px 3px;border-radius:2px}
 .law-note-pane{padding:18px 20px;background:var(--surface-tint);display:flex;flex-direction:column;gap:12px}
 .law-card{padding:12px 14px;border-radius:var(--radius-sm);background:var(--surface);border:1px solid var(--line)}
-.law-card span{display:block;font-size:11px;font-weight:600;color:var(--blue);margin-bottom:4px}
+.law-card span{display:block;font-size:11px;font-weight:600;color:var(--accent);margin-bottom:4px}
 .law-card strong{display:block;font-size:13.5px;color:var(--ink);margin-bottom:4px}
 .law-card p{font-size:12.5px;line-height:1.65}
 .law-card-links{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:8px;padding-top:8px;border-top:1px dashed var(--line);font-size:12px;font-weight:500}
 .law-card-links a:hover{text-decoration:underline;text-underline-offset:3px}
-.wb-extra-strip{display:flex;flex-wrap:wrap;gap:8px 18px;padding:12px 18px;border-top:1px solid var(--line);background:var(--surface-tint);font-size:12.5px;color:var(--muted)}
-.wb-extra-strip strong{color:var(--ink);font-weight:600}
 
-/* ---- 3. Trust & Boundaries ---- */
-.trust-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-bottom:20px}
-.trust-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-md);padding:22px;display:flex;flex-direction:column}
-.trust-visual{display:grid;gap:6px;padding:10px 12px;border-radius:var(--radius-sm);background:var(--surface-tint);border:1px solid var(--line);min-height:70px;align-content:center;margin-bottom:14px}
-.trust-row{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;color:var(--ink-soft)}
-.trust-row small{font-size:11.5px;color:var(--subtle);white-space:nowrap}
-.pill{display:inline-flex;align-items:center;gap:5px;padding:2px 8px;border-radius:4px;font-size:11.5px;font-weight:600;white-space:nowrap}
-.pill-ok{background:var(--ok-bg);color:var(--ok)}
-.pill-warn{background:var(--warn-bg);color:var(--warn)}
-.pill-blue{background:var(--blue-soft);color:var(--blue)}
-.trust-card h3{font-size:17px;margin-bottom:8px}
-.trust-card p{font-size:13.5px;line-height:1.7}
-.trust-card .card-link{margin-top:auto;padding-top:14px;font-size:13px;font-weight:500;display:inline-block}
-.trust-card .card-link:hover{text-decoration:underline;text-underline-offset:4px}
-.card-links{margin-top:auto;padding-top:14px;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;font-weight:500}
-.card-links a:hover{text-decoration:underline;text-underline-offset:4px}
+/* 核对、平台与订阅 */
+.trust-layout,.faq-layout{display:grid;grid-template-columns:minmax(200px,1fr) minmax(0,1.75fr);gap:36px}
+.trust-layout h2{line-height:1.48}
+.checks details,.faq-list details,.subscription-rules,.updates-wrap{border-bottom:1px solid var(--line)}
+.checks summary,.faq-list summary,.subscription-rules summary,.updates-more summary{font-weight:500;font-size:17px;padding:22px 0;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-size:22px;line-height:1;color:var(--muted)}
+details[open]>summary:after{content:"−"}
+summary:hover{color:var(--accent)}
+.checks details[open],.faq-list details[open],.subscription-rules[open]{padding-bottom:20px}
+.checks p,.subscription-rules p,.faq-list p,.library-scope dd{font-size:15px;line-height:1.92;margin:0 0 12px}
+.proof-capture{margin-top:24px}
+.proof-capture-copy{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.product-shot img{display:block;width:100%;height:auto;border-radius:var(--radius-sm);border:1px solid var(--line)}
+.library-links,.mini-stats{display:flex;flex-wrap:wrap;gap:12px 24px}
+.mini-stats{margin-bottom:20px}
+.mini-stat .num{font-size:26px;font-weight:600}
+.mini-stat .cap,.library-scope small{font-size:13px;color:var(--muted)}
+.library-links{margin-top:15px}
+.mask-preview p{padding:20px 0;color:var(--ink)}
+.mask-preview p b{color:var(--accent);font-weight:500}
+#get,#faq{background:var(--band)}
+#download-end a{min-height:44px}
+.entry-grid summary:hover{background:var(--surface-tint)}
+html.mobile-device .nav nav .phone{display:none!important}
+html.mobile-device .nav nav.open .phone{display:flex!important}
+#trust h2,#faq h2{font-size:clamp(26px,3vw,36px);line-height:1.4}
+#pricing .plan-card:last-child{background:var(--surface-tint);border-color:var(--accent-border)}
+#get .sec-title,#pricing .sec-title{text-align:center;margin-bottom:44px}
+.plan-card h3{font-size:21px}
+.entry-grid{max-width:820px;margin:0 auto 26px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-lg);box-shadow:var(--shadow-sm);padding:0 32px}
+.entry-card{display:flex;gap:24px;align-items:center;padding:28px 0}
+.entry-card>div{flex:1}
+.entry-card h3{font-weight:600;line-height:1.45;font-size:20px}
+.entry-card p{margin-top:4px;font-size:15px;text-wrap:pretty}
+.entry-card small{font-weight:400;color:var(--muted);font-size:14px}
+.entry-card>svg{width:36px;height:36px;flex:none;color:var(--accent)}
+.entry-btn{min-height:48px;border-radius:var(--radius-sm)}
+[data-recommended] .entry-btn{color:white;background:var(--accent);border-color:var(--accent)}
+[data-recommended] .entry-btn:hover{background:var(--accent-hover)}
+.entry-grid summary{display:flex;align-items:center;justify-content:center;gap:9px;min-height:52px;color:var(--link);font-size:14px;list-style:none}
+.entry-grid summary:after{color:inherit;font-size:17px}
+.entry-grid details,.entry-grid details .entry-card{border-top:1px solid var(--line)}
+.entry-grid details .entry-card{padding:22px 0}
+.entry-grid details h3{font-size:17px}
+.entry-grid .phone{margin-bottom:20px}
+.entry-grid [data-chip-tip]{margin-top:8px;color:var(--ink-soft);font-size:14px}
+.continue .desktop{display:flex;gap:6px 16px;flex-wrap:wrap}
+.continue [data-options]{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:760px),(pointer:coarse){
+ .entry-grid{padding:0 20px;text-align:center;max-width:520px}
+ .entry-card{flex-direction:column;gap:16px;padding:26px 0 12px}
+ .entry-card>svg{width:32px;height:32px}
+ .entry-card p{font-size:14px;text-wrap:balance}
+ .entry-grid .entry-btn,.entry-grid .phone{width:100%}
+}
+.get-help{text-align:center;font-size:14px;margin-top:6px;text-wrap:balance}
+.get-help a{white-space:nowrap}
+.pricing-grid,.subscription-rules{max-width:920px;margin-inline:auto}
+.pricing-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.plan-card{padding:34px 36px;border:1px solid var(--line);border-radius:var(--radius-lg);display:flex;flex-direction:column;align-items:flex-start}
+.plan-card>h3,.plan-head{min-height:40px;display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%}
+.amount{font-size:36px;line-height:1.3;color:var(--ink);font-weight:600;letter-spacing:-.03em;margin:24px 0 16px}
+.amount small{font-size:15px;font-weight:400}
+.plan-card>p:not(.amount){padding-bottom:28px}
+.plan-card>a{margin-top:auto}
+.license-options{min-width:0}
+.license-option{position:relative}
+.license-option:focus-within{outline:2px solid var(--accent);outline-offset:1px}
+.license-option input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer;width:100%;height:100%}
+.subscription-rules{margin-top:14px}
+.subscription-rules summary{font-size:15px;color:var(--muted)}
+.updates-wrap{margin-top:64px;border-top:1px solid var(--line);padding-block:20px}
+.updates-head,.updates-summary-row,.updates-links{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+.updates-head{justify-content:space-between;font-size:14px}
+.updates-wrap time,.updates-more summary{color:var(--muted)}
+.updates-more summary{font-size:14px;justify-content:flex-start;padding:12px 0 0}
+.updates-more summary:after{font-size:16px}
+.updates-more li{color:var(--muted);margin-top:8px}
+.closing-wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:18px 40px;padding:42px 20px;border-bottom:1px solid var(--line)}
+.closing-wrap a{display:inline-flex;gap:9px;align-items:center;font-size:16px;font-weight:500}
+.footer-inner{display:grid;grid-template-columns:2fr repeat(3,1fr);gap:32px;align-items:start;padding-block:60px}
+.footer-inner>div{display:grid;gap:10px;font-size:14px}
+.footer-inner>div a,.footer-inner small{color:var(--muted)}
+.footer-inner>div a:hover{color:var(--accent)}
+.footer-inner>small:last-child{grid-column:2/-1}
 
-.mini-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;min-height:70px;margin-bottom:14px}
-.mini-stat{padding:10px 12px;border-radius:var(--radius-sm);background:var(--surface-tint);border:1px solid var(--line);display:flex;flex-direction:column;justify-content:center}
-.mini-stat .num{font-size:21px;font-weight:700;font-variant-numeric:tabular-nums;color:var(--blue);line-height:1.15}
-.mini-stat .cap{margin-top:3px;font-size:11.5px;color:var(--muted);line-height:1.35}
-
-/* Single Cropped Real Partial Screenshot */
-.proof-capture{padding:16px 20px;border-radius:var(--radius-md);background:var(--surface);border:1px solid var(--line);display:grid;grid-template-columns:250px minmax(0,1fr);gap:20px;align-items:center;margin-bottom:16px}
-.proof-capture-copy strong{display:block;font-size:14px;color:var(--ink);margin-bottom:4px}
-.proof-capture-copy p{font-size:12.5px;line-height:1.62;margin-bottom:10px}
-.theme-toggle{display:inline-flex;align-items:center;gap:3px;padding:2px;border-radius:999px;border:1px solid var(--line-strong);background:var(--surface-tint)}
-.theme-toggle button{min-height:26px;padding:0 10px;border-radius:999px;font-size:11.5px;font-weight:500;color:var(--muted);transition:background .15s,color .15s}
-.theme-toggle button[aria-pressed="true"]{background:var(--ink);color:#fff}
-.product-shot{display:block;border:1px solid var(--line);border-radius:var(--radius-sm);background:var(--surface);overflow:hidden}
-.product-shot img{display:block;width:100%;height:auto}
-
-.library-scope{border:1px solid var(--line);border-radius:var(--radius-md);background:var(--surface);padding:0 18px}
-.library-scope summary{padding:13px 0;font-size:13px;font-weight:500;color:var(--blue);cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between}
-.library-scope summary::after{content:"+";font-size:15px;color:var(--subtle)}
-.library-scope[open] summary::after{content:"−"}
-.library-scope dl{margin:0;border-top:1px solid var(--line)}
-.library-scope dl>div{display:grid;grid-template-columns:84px minmax(0,1fr);gap:14px;padding:10px 0;border-bottom:1px solid var(--line)}
-.library-scope dl>div:last-child{border-bottom:0}
-.library-scope dt{font-size:12.5px;font-weight:600;color:var(--ink-soft)}
-.library-scope dd{margin:0;font-size:13px;color:var(--muted);line-height:1.68}
-.library-scope>small{display:block;padding:10px 0 14px;font-size:12px;color:var(--subtle)}
-
-/* ---- 4. Pricing ---- */
-.pricing-grid{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:22px;align-items:stretch}
-.plan-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-lg);padding:26px;display:flex;flex-direction:column}
-.plan-card.featured{border-color:var(--blue-border);box-shadow:var(--shadow-md)}
-.plan-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
-.plan-head h3{font-size:20px}
-.badge{display:inline-flex;align-items:center;padding:3px 10px;border-radius:999px;font-size:12px;font-weight:500;background:var(--blue-soft);color:var(--blue)}
-.badge-free{background:var(--ok-bg);color:var(--ok)}
-.free-price{display:flex;align-items:baseline;gap:8px;margin:6px 0 12px}
-.free-price strong{font-size:36px;line-height:1;font-variant-numeric:tabular-nums;color:var(--ink)}
-.free-price span{font-size:13px;color:var(--muted)}
-.plan-list{list-style:none;margin:12px 0 20px;padding:0;display:grid;gap:9px}
-.plan-list li{position:relative;padding-left:19px;font-size:13.5px;color:var(--ink-soft);line-height:1.6}
-.plan-list li::before{content:"✓";position:absolute;left:0;top:0;color:var(--ok);font-weight:700}
-.plan-spacer{margin-top:auto}
-
-.license-options{border:0;padding:0;margin:4px 0 10px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.license-option{display:block;padding:12px 14px;border-radius:var(--radius-md);border:1.5px solid var(--line-strong);background:var(--surface-tint);cursor:pointer;transition:border-color .15s,background .15s}
-.license-option.selected{border-color:var(--blue);background:var(--blue-soft)}
-.license-option-top{display:flex;align-items:center;gap:7px;font-size:13px;font-weight:600;color:var(--ink);margin-bottom:6px}
-.license-option-top input{accent-color:var(--blue);margin:0}
-.save-badge{margin-left:auto;font-style:normal;font-size:11px;font-weight:600;padding:2px 7px;border-radius:999px;background:var(--ok-bg);color:var(--ok)}
-.license-option-price{display:flex;align-items:baseline;gap:2px;color:var(--ink);font-variant-numeric:tabular-nums}
-.license-option-price span{font-size:14px;font-weight:600}
-.license-option-price strong{font-size:28px;line-height:1.1}
-.license-option-price small{font-size:12px;color:var(--muted);margin-left:2px}
-.license-rule{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--muted);margin-bottom:12px}
-.license-rule span{font-weight:600;color:var(--blue)}
-.credit-summary{padding:12px 14px;border-radius:var(--radius-md);background:var(--surface-tint);border:1px solid var(--line);margin-bottom:12px}
-.credit-summary strong{display:block;font-size:14.5px;color:var(--ink);margin-bottom:4px}
-.credit-summary p{font-size:12.5px;line-height:1.62}
-.credit-extras{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:14px}
-.credit-extras div{padding:9px 11px;border-radius:var(--radius-sm);border:1px solid var(--line);background:#fff}
-.credit-extras strong{display:block;font-size:11.5px;color:var(--subtle);font-weight:500}
-.credit-extras span{display:block;margin-top:2px;font-size:13.5px;font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums}
-.pricing-download{width:100%}
-.plan-alt-link{display:block;text-align:center;margin-top:10px;font-size:13px;font-weight:500;color:var(--blue)}
-.plan-alt-link:hover{text-decoration:underline;text-underline-offset:4px}
-.subscription-rules{margin-top:12px;border-top:1px solid var(--line);padding-top:10px}
-.subscription-rules summary{font-size:12.5px;font-weight:500;color:var(--blue);cursor:pointer}
-.subscription-rules ul{margin:8px 0 0;padding-left:18px;display:grid;gap:5px;font-size:12.5px;color:var(--muted);line-height:1.6}
-.subscription-note{display:block;margin-top:10px;font-size:12px;color:var(--muted);line-height:1.6}
-.fee-footnote{margin-top:16px;font-size:12.5px;color:var(--muted)}
-.fee-footnote strong{color:var(--ink)}
-
-/* ---- 5. Compact FAQ + Version Hint Bar + Closing Download ---- */
-.faq-layout{display:grid;grid-template-columns:260px minmax(0,1fr);gap:24px 40px;align-items:start}
-.faq-layout .sec-title{margin-bottom:0}
-.faq-list{border-top:1px solid var(--line)}
-.faq-list details{border-bottom:1px solid var(--line)}
-.faq-list summary{padding:14px 0;font-size:14.5px;font-weight:500;color:var(--ink);cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px}
-.faq-list summary::after{content:"+";font-size:17px;color:var(--subtle);flex-shrink:0}
-.faq-list details[open] summary::after{content:"−"}
-.faq-list details>div{padding:0 0 14px}
-.faq-list details p{font-size:13.5px;line-height:1.72;margin-bottom:6px}
-.faq-list details p:last-child{margin-bottom:0}
-
-/* Compact Version Hint Bar (preserves .updates-card & data-updates-version) */
-.updates-wrap{margin-top:32px}
-.updates-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-md);padding:12px 18px}
-.updates-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px}
-.updates-summary-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;font-size:13px;color:var(--ink-soft)}
-.updates-ver{display:inline-flex;align-items:center;padding:2px 8px;border-radius:999px;background:var(--blue-soft);color:var(--blue);font-size:12px;font-weight:600;font-variant-numeric:tabular-nums}
-.updates-summary-row time{font-size:12px;color:var(--subtle)}
-.updates-links{display:flex;align-items:center;gap:14px;font-size:12.5px}
-.updates-more{margin-top:8px}
-.updates-more summary{font-size:12.5px;color:var(--blue);cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:4px}
-.updates-more summary::after{content:"▾"}
-.updates-more[open] summary::after{content:"▴"}
-.updates-card ul{margin:10px 0 0;padding:12px 0 4px 18px;border-top:1px solid var(--line);display:grid;gap:7px}
-.updates-card li{font-size:13px;color:var(--ink-soft);line-height:1.68}
-.updates-card li strong{color:var(--ink)}
-
-/* Closing CTA */
-.closing-wrap{margin-top:28px}
-.final-download{background:var(--ink);color:#fff;border-radius:var(--radius-lg);padding:34px 36px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 32px;align-items:center}
-.final-download .eyebrow{color:#a8bfe6;margin-bottom:4px}
-.final-download h2{color:#fff;font-size:clamp(24px,2.8vw,31px);line-height:1.3}
-.final-download p{color:#cbd5e1;margin-top:6px;font-size:14px}
-.final-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end}
-.final-download .primary{background:#fff;color:var(--ink);border-color:#fff}
-.final-download .primary:hover{background:#edf2fa;border-color:#edf2fa}
-.final-download .secondary{background:transparent;color:#fff;border-color:rgba(255,255,255,.32)}
-.final-download .secondary:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.6);color:#fff}
-.final-hints{grid-column:1 / -1;padding-top:15px;border-top:1px solid rgba(255,255,255,.14);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 18px;font-size:12px;color:#cbd5e1}
-.final-hints a{color:#bfd3f6;text-decoration:underline;text-underline-offset:3px}
-.final-hints strong{color:#fff}
-
-/* ---- Footer ---- */
-footer{border-top:1px solid var(--line);margin-top:44px}
-.footer-inner{min-height:72px;padding:18px 32px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}
-.footer-inner .brand{font-size:19px}
-.footer-inner .brand-mark{width:22px;height:22px}
-.footer-inner>a:not(.brand),.footer-inner>span{font-size:12.5px;color:var(--muted)}
-.footer-inner>a:not(.brand):hover{color:var(--blue)}
-.footer-inner>span:last-child{margin-left:auto;color:var(--subtle)}
-
-/* ---- Toast ---- */
 .toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,14px);background:var(--ink);color:#fff;padding:10px 18px;border-radius:var(--radius-sm);font-size:13px;opacity:0;pointer-events:none;transition:opacity .18s,transform .18s;z-index:80}
 .toast.visible{opacity:1;transform:translate(-50%,0)}
 
-/* ---- Responsive ---- */
-@media(max-width:1024px){
-  .page,.footer-inner{padding-left:22px;padding-right:22px}
-  .hero-grid,.trust-grid,.pricing-grid,.proof-capture,.draft-grid,.law-tri,.faq-layout{grid-template-columns:1fr}
-  .entry-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.work-export .work-detail-actions{margin-top:10px;padding:0;border:0}
+.work-export .primary,.work-export .secondary{margin:0;min-height:42px;font-size:14px;padding:0 16px}
+.work-export button:disabled{cursor:not-allowed;opacity:.5}
+.work-export .work-status{font-size:13px;margin:8px 0;color:var(--ok)}
+.work-export .work-status:empty{display:none}
+.work-detail,.work-report-paper,.work-export>div{min-width:0;overflow-wrap:anywhere}
+.work-report-paper section>p,.work-revision>p{white-space:pre-wrap}
+.clause-picks,.continue .desktop{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px}
+.clause-picks label{display:inline-flex;gap:6px;align-items:center;min-height:36px;font-size:13px;cursor:pointer}
+.clause-picks input{width:16px;height:16px;margin:0;accent-color:var(--accent)}
+.continue{margin-top:18px;padding:16px;background:var(--accent-soft);border:1px solid transparent;border-radius:var(--radius-md)}
+.continue.ready{border-color:var(--accent-border)}
+.continue p{margin:4px 0 12px;font-size:13px;color:var(--ink-soft)}
+.continue .desktop{margin-top:8px}
+.continue .desktop a{font-size:13px;line-height:2.4;color:var(--accent)}
+.continue .text-btn{margin-left:8px;min-height:42px}
+.continue .desktop a:hover,.sec-title p a:hover{text-decoration:underline}
+.sec-title p a{color:var(--accent)}
+/* 页面密度随设备调整 */
+#workbench .wb-tabs button{font-size:14px;min-height:37px;padding-inline:20px}
+.work-demo-footer:has([data-work-foot]:empty),.work-status:empty{display:none}
+.work-tabs b{font-weight:inherit}
+.work-surface{border-color:var(--line);box-shadow:0 12px 40px -16px #26325819}
+.work-toolbar{padding:12px 20px;background:white}
+.work-example-switch{padding:0;background:none;gap:8px}
+.work-example-switch button{border-radius:var(--radius-sm);min-height:36px;font-size:14px}
+.work-example-switch button[aria-pressed=true]{background:var(--accent-soft);color:var(--accent);box-shadow:none}
+.work-tabs{padding-inline:20px;gap:8px}
+.work-tabs button{font-size:14px;min-height:52px;padding:12px}
+.work-tabs [data-fast-report]{margin-left:auto;color:var(--accent)}
+.work-review aside{padding:24px 16px}
+.work-review aside button{padding:14px 12px;border-color:transparent}
+.work-review aside button[aria-pressed=true]{background:var(--accent-soft);border-color:transparent;box-shadow:none}
+.work-review aside strong{font-size:15px;font-weight:500}
+.work-review aside .work-label,.work-detail-head>span:nth-child(2){display:none}
+.work-detail,.work-source,.work-export{padding:32px 38px}
+.work-clause,.work-revision{padding:18px 20px;border:0}
+.work-revision{background:var(--surface-tint)}
+.work-revision-head strong,.work-revision-head button{color:var(--accent)}
+.work-detail-actions{margin-top:20px}
+.work-detail p,.work-revision p{font-size:15px;line-height:1.85}
+.work-detail h3{font-size:24px}
+.work-export{gap:38px}
+.work-export .work-detail-actions{gap:10px 20px}
+.work-export .work-status{margin-top:14px}
+.work-status{min-height:0}
+.continue p{font-size:14px}
+.continue .desktop a{font-size:13px}
+.continue{margin-top:28px}
+@media(max-width:1100px){
+  .work-review{grid-template-columns:204px minmax(0,1fr)}
+  .work-detail,.work-source,.work-export{padding:26px}
+  .draft-grid,.law-tri{grid-template-columns:1fr}
   .draft-doc,.law-tree,.law-main{border-right:0;border-bottom:1px solid var(--line)}
-  .final-download{grid-template-columns:1fr;padding:28px 24px}
-  .final-actions{justify-content:flex-start}
+}
+@media(max-width:900px){
+  .nav nav{gap:18px}
+  .brand span{display:none}
+  .nav-download svg{display:none}
+  .work-review{grid-template-columns:170px minmax(0,1fr)}
+  .work-review aside{padding-inline:9px}
+  .work-review aside strong{font-size:14px}
+  .work-export,.work-source{grid-template-columns:1fr}
+  .plan-card{padding:24px}
+  .trust-layout,.faq-layout{grid-template-columns:minmax(180px,1fr) minmax(0,2.3fr)}
+}
+@media(max-width:760px),(pointer:coarse){
+  .desktop{display:none!important}
+  .phone{display:inline-flex!important}
+  .toast{width:max-content;max-width:90vw}
+  .nav nav .phone{display:none!important}
 }
 @media(max-width:760px){
-  .sec{padding:44px 0}
-  .hero{padding-block:26px 24px}
-  .page,.footer-inner{padding-left:16px;padding-right:16px}
-  .site-header{height:58px}
+  html{scroll-padding-top:72px}
+  .page{padding-inline:clamp(16px,5.3vw,32px)}
+  .sec{padding-block:55px}
+  .site-header{height:64px}
   .brand{font-size:20px}
-  .brand span{display:none}
-  .brand-mark{width:24px;height:24px}
-  .entry-grid{grid-template-columns:1fr}
-  .entry-meta,.entry-foot{min-height:0}
-  .nav{gap:10px}
-  .nav-download{margin-left:auto;min-height:32px;padding:0 12px;font-size:12px}
-  .menu-button{display:inline-flex;align-items:center;justify-content:center}
-  .nav nav{display:none;position:absolute;top:58px;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(24,36,56,.08);padding:14px 16px;flex-direction:column;align-items:flex-start;gap:10px}
+  .nav .brand-mark{width:28px;height:28px}
+  .nav{gap:18px}
+  .nav .nav-download{margin-left:auto;font-size:13px;min-height:42px;padding:0 15px}
+  .menu-button{display:inline-flex!important;align-items:center;justify-content:center;min-height:44px;min-width:44px}
+  .nav nav{display:none;position:absolute;top:64px;left:0;right:0;max-height:calc(100dvh - 64px);overflow-y:auto;flex-direction:column;align-items:stretch;padding:12px 6vw 24px;background:#fff;gap:0;box-shadow:0 20px 24px #25396412;max-height:calc(100dvh - 70px);overflow:auto}
   .nav nav.open{display:flex}
-  .nav nav a{font-size:14px;width:100%;padding:5px 0}
-  .sec-head{flex-direction:column;align-items:flex-start;gap:12px;margin-bottom:20px}
-  .hero-actions,.hero-meta,.hero-example{display:none}
-  .mobile-action-bar{display:block}
-  .fact-line{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 14px;font-size:12.5px}
-  .fact-sep{display:none}
-  .work-source,.work-export,.work-review{grid-template-columns:1fr}
-  .work-review aside{border-right:0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:10px}
-  .work-review aside .work-label{grid-column:1 / -1;margin:0 0 4px}
-  .work-review aside button{margin:0;padding:8px;flex-direction:column;gap:2px}
+  .nav nav.open .phone{display:flex!important}
+  .sec-title,.sec-head,#get .sec-title,#pricing .sec-title{margin-bottom:22px}
+  .sec-head{flex-direction:column;gap:20px;align-items:flex-start}
+  .sec-head p{margin-top:4px;font-size:13px}
+  .wb-tabs{width:100%;justify-content:stretch}
+  #workbench .wb-tabs button{flex:auto;padding:0 6px;min-height:40px}
+  .work-toolbar{padding:10px 8px}
+  .work-example-switch{width:100%;gap:6px}
+  .work-example-switch button{flex:auto;min-height:40px;font-size:13px;padding:0 6px}
+  .work-tabs{padding:0 6px;gap:2px}
+  .work-tabs button{padding:10px 4px;min-height:44px;justify-content:center;gap:3px;flex:1}
+  .work-tabs .wide{display:none}
+  .work-tabs .compact{display:inline!important}
+  .work-review{grid-template-columns:minmax(0,1fr)}
+  .work-review aside{border:0;border-bottom:1px solid var(--line);display:flex;gap:4px;padding:10px 6px}
+  .work-review aside button{flex:auto;justify-content:center;width:auto;margin:0;padding:6px;text-align:center;align-items:center}
+  .work-review aside button>span,.work-review aside small{display:none}
+  .work-review aside strong{font-size:13px;line-height:30px}
   .work-detail,.work-source,.work-export,.draft-doc,.draft-panel,.law-main,.law-note-pane{padding:16px}
-  .plan-card{padding:20px 16px}
-  .license-options{grid-template-columns:1fr}
-  .final-download{padding:24px 18px}
-  .final-actions .primary,.final-actions .secondary{flex:1}
-  .footer-inner>span:last-child{margin-left:0}
+  .work-detail h3{font-size:21px}
+  .work-clause,.work-revision{padding:14px}
+  .work-detail p,.work-export p{font-size:14px}
+  .work-detail textarea{font-size:16px}
+  .work-detail .work-detail-actions button,.work-detail .text-btn,.work-export .text-btn{min-height:44px}
+  .work-export{gap:22px}
+  .work-export .work-detail-actions{gap:8px 14px}
+  .work-export button.text-btn{font-size:12px}
+  .work-demo-footer{flex-wrap:wrap}
+  .clause-picks{gap:2px 12px}
+  .clause-picks label{min-height:40px;font-size:12px}
+  .trust-layout,.faq-layout,.pricing-grid{grid-template-columns:minmax(0,1fr);gap:10px}
+  .trust-layout h2{margin-bottom:16px}
+  .checks summary,.faq-list summary{font-size:16px;padding:18px 0}
+  .plan-card{padding:22px}
+  .plan-card h3{font-size:18px}
+  .amount{margin:12px 0;font-size:30px}
+  .license-option{padding-inline:12px}
+  .plan-card>a{width:100%}
+  .updates-wrap{margin-top:24px}
+  .footer-inner{grid-template-columns:repeat(3,1fr);gap:24px 10px;padding-top:42px;padding-bottom:42px}
+  .footer-inner .brand,.footer-inner>small,.footer-inner>small:last-child{grid-column:1/-1}
+  .footer-inner>div{font-size:13px;gap:8px}
+  .footer-inner>div a{min-height:32px}
+  .footer-inner small{font-size:12px}
 }
-@media(prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  *{transition:none!important;animation:none!important}
+@media(max-width:370px){
+  .work-review aside strong{font-size:12px}
+  .work-review aside button{padding-inline:4px}
+  .work-example-switch button{padding:0 4px;font-size:12px}
+  .work-detail-actions .small-button{font-size:13px;padding-inline:8px}
+  .continue .text-btn{margin:4px 0 0}
+  .continue .primary{display:flex}
+  .clause-picks label{gap:4px}
+  .clause-picks{gap:2px 8px}
+  .plan-card{padding:16px}
 }
+#workbench{scroll-margin-top:80px}
+.sample.expanded:not(.direct){max-width:none}
+.sample.direct #work-demo,.sample.direct #panel-review>.work-toolbar,.sample.direct [data-work-tabs],.sample.direct .work-review aside{display:none}
+.direct .work-review{display:block;min-height:0}
+.direct [data-complete]{padding:0}
+.direct [data-return]{margin-inline:20px}
+.direct .work-surface{border:0;border-top:1px solid var(--line);border-radius:0;box-shadow:none}
+.expanded #workbench{scroll-margin-top:12px}
+[data-complete]{padding:0 24px 24px}
+[data-return]{min-height:54px}
+[data-complete] .sec-head{margin:6px 0 24px}
+[data-complete] .sec-head h2{font-size:26px}
+[data-quick-form] label{font-size:13px;display:block;margin:8px 0}
+[data-quick-form] textarea{display:block;width:100%;font:16px/1.65 var(--sans);border:1px solid var(--line-strong);border-radius:var(--radius-sm);padding:12px;color:var(--ink);resize:vertical}
+[data-quick-form]>div{justify-content:flex-end;margin-top:12px;gap:20px}
+@media(max-width:760px){
+  [data-complete]{padding:0}
+  [data-return]{margin-left:16px}
+  [data-complete] .sec-head{padding:0 12px;margin-bottom:16px;gap:14px}
+  [data-complete] .sec-head h2{font-size:22px}
+  [data-complete] .work-surface{border:0;box-shadow:none;border-radius:0}
+}
+
+body{background:white}
+.nav{gap:28px;justify-content:flex-start}
+.nav nav{gap:clamp(20px,2.6vw,42px);margin-left:3.1vw}
+.nav .nav-download{display:inline-flex;align-items:center;padding:0 14px;border:1px solid var(--line);border-radius:var(--radius-sm)}
+.web-entry{margin-left:auto;color:var(--ink);font-size:14px;line-height:44px}
+.sample{position:relative;scroll-margin-top:16px}
+.sample.direct{overflow:hidden}
+.sample:not(.expanded) [data-quick-form] .text-btn{min-height:44px}
+.sample:has([data-quick-form]:not([hidden])) [data-paper-mode]{opacity:.55;cursor:default}
+.paper-text del{text-decoration:line-through}
+.first-action #start-edit{min-height:50px}
+@media(max-width:760px){.nav{gap:16px}.nav nav{margin:0}.site-header .nav .nav-download{display:none}}
+
+[hidden]{display:none!important}
+html{scroll-padding-top:76px}
+body.home{--gap:clamp(32px,6.3vw,116px);--radius-lg:14px;--radius-md:10px;--radius-sm:7px;background:#fff}
+.home .page{max-width:1440px;padding-inline:var(--gap)}
+.home .site-header{height:76px;background:#fffffff5;border-color:#e8ecf1}
+.home .site-header nav a,.home .nav .web-entry,.home .nav .nav-download{font-size:15px;font-weight:450;text-decoration:none}
+.home .site-header a:hover,.home .site-header a:focus-visible{color:var(--link)}
+.home .site-header .nav-download{background:#fff;border-color:#d6dde8;min-height:39px;gap:8px}
+.home .nav .nav-download:hover{background:#f5f8ff;border-color:#c7d5f2}
+.home .nav .brand img{height:32px}
+.home .primary{background:var(--action-fill);color:#fff;border:0;transition:filter .15s ease,box-shadow .15s ease}
+.home .primary:hover{filter:brightness(.94);box-shadow:0 3px 12px #425fd728}
+.home .primary:focus-visible{outline-offset:4px}
+.home .primary:disabled{filter:none;background:#eef2fa;color:#576174;box-shadow:none;cursor:default}
+.home .primary svg{transition:transform .2s}
+.home .primary:enabled:hover svg{transform:translateX(3px)}
+/* 首屏展示一条可直接修改的条款。 */
+.introduction{isolation:isolate;position:relative;overflow:clip;background:var(--bg)}
+.introduction:not(:has(.expanded))::before{content:"";position:absolute;inset:0;z-index:-2;background:radial-gradient(ellipse 51% 72% at 84% 55%,#e7eeff 0%,#eef3ff99 54%,transparent 100%),linear-gradient(108deg,#fff9 0%,#fff0 45%)}
+.lead-grid{display:grid;align-items:center;grid-template-columns:minmax(0,41fr) minmax(0,56fr);column-gap:3%;padding-block:clamp(66px,7vw,112px) clamp(72px,7.65vw,115px)}
+.pitch{padding:0 0 6px;position:relative;z-index:2}
+.pitch h1{font:600 clamp(50px,4.95vw,76px)/1.23 var(--sans);letter-spacing:-.045em;color:#1e2430;margin:0 0 26px -.033em}
+.pitch h1 span{display:block;white-space:nowrap}
+.pitch em{font-style:normal;position:relative}
+.pitch em svg{position:absolute;left:-6%;bottom:-6%;width:110%;height:auto;color:#6788ef;z-index:-1}
+.pitch>p{font-size:clamp(16px,1.35vw,20px);color:#495264;line-height:1.85;letter-spacing:.004em}
+.first-action{display:flex;align-items:center;gap:18px;margin-top:34px}
+.first-action span{font-size:14px;color:var(--muted);white-space:nowrap}
+.home #start-edit{font-size:16px;font-weight:550;min-height:50px;padding:0 23px;gap:16px;white-space:nowrap;border-radius:8px;box-shadow:0 2px 3px #10257412}
+.stage{position:relative;min-width:0;isolation:isolate}
+.stage:not(:has(.expanded))::before{content:"";position:absolute;inset:1.8% .65% -1.8% .75%;z-index:-1;transform:rotate(2.3deg);border:1px solid #d7e0f1;background:#f5f8ff;border-radius:14px;box-shadow:0 7px 20px #45558508}
+.home .stage .sample:not(.expanded){--inset:clamp(24px,2.45vw,40px);width:100%;max-width:none;min-height:0;padding:0;margin:0;overflow:visible;background:white;border:1px solid #dfe5ef;border-radius:14px;box-shadow:0 23px 55px -19px #2837612e,0 5px 15px -7px #3347791c,0 1px 3px #0c1f5306;scroll-margin-top:16px}
+.filebar,.filebar>b,.file-actions,.modes,.file-actions button,.commentary h3,.commentary button{display:flex;align-items:center}
+.filebar{justify-content:space-between;padding:0 var(--inset);height:68px;border-bottom:1px solid var(--line);gap:6px}
+.filebar b{font:550 16px/1.5 var(--sans);letter-spacing:-.01em;gap:9px;white-space:nowrap}
+.filebar b svg,.commentary svg{color:var(--accent)}
+.filebar small{font-weight:400;font-size:13px;color:#697487}
+.modes{background:#f0f3f8;padding:3px;gap:2px;border-radius:8px}
+.modes button{font-size:14px;line-height:1.2;border-radius:6px;height:32px;padding:0 13px;color:#5a6576;position:relative;white-space:nowrap}
+.modes button[aria-pressed=true]{background:white;color:#294fac;font-weight:550;box-shadow:0 1px 4px #172e6121,0 0 0 1px #344f8a08}
+.modes button:hover{color:var(--link)}
+.modes button::after{position:absolute;content:"";inset:-6px 0}
+.home .sample:not(.expanded) [data-quick]{min-height:0;display:block}
+.paper-area{display:flex;flex-direction:column;justify-content:space-between;gap:24px;padding:30px var(--inset) 23px;min-height:302px}
+.article h2{font:700 22px/1.5 var(--print);letter-spacing:.005em;color:#222835}
+.article h2 span{margin-left:.8em}
+.home .stage .sample :is(.paper-text,.measure){font:500 clamp(18px,1.37vw,21px)/1.98 var(--print);text-wrap:pretty;margin:11px 0 0;color:#232836;letter-spacing:0;white-space:pre-wrap;max-height:19.8em;overflow:auto;overflow-wrap:anywhere}
+.home .stage .sample .paper-text del{text-decoration:line-through;text-decoration-thickness:1.25px;color:#b34b47}
+.home .stage .sample:not(.is-clean) .paper-text ins{text-decoration:underline;text-decoration-thickness:1px;text-decoration-color:#829ee7;text-underline-offset:4px;color:#2956b6;background:none}
+.sample.is-clean del{display:none}
+.home .sample.is-clean .paper-text ins{text-decoration:none;color:inherit;background:none}
+.commentary{position:relative;display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px 12px;padding:14px 18px 16px;background:#f3f6fc;border-radius:9px}
+.commentary h3{font:550 15px/1.55 var(--sans);gap:9px;letter-spacing:0;color:#28334b}
+.commentary p{grid-column:1/-1;font-size:14px;color:#505f76;line-height:1.72;padding-left:27px;text-wrap:pretty}
+.commentary button{grid-column:2;grid-row:1;gap:3px;justify-content:flex-end;color:var(--link);font-size:14px;line-height:1.5;margin:-10px 0;min-height:44px;padding:0}
+.file-actions{margin:0 var(--inset);min-height:66px;gap:clamp(16px,2vw,30px);border-top:1px solid var(--line)}
+.file-actions button{font-size:14px;gap:6px;color:#505b6e;min-height:44px;padding:0;white-space:nowrap}
+.file-actions button[data-report]{font-weight:550;color:var(--link);margin-left:auto;gap:8px}
+.file-actions button:hover,.commentary button:hover{color:var(--link);text-decoration:underline;text-underline-offset:4px}
+.file-actions button:active{transform:translateY(1px)}
+.file-actions button[data-undo]{color:var(--link)}
+
+.article [data-quick-form]{padding:6px 0 0}
+.article [data-quick-form] label{display:block;margin:0 0 9px;color:var(--muted);font-size:14px}
+.article [data-quick-form] textarea{width:100%;display:block;min-height:106px;max-height:52vh;border:1px solid #a3b9e8;border-radius:7px;padding:12px 14px;font:500 18px/1.75 var(--print);resize:vertical}
+.article [data-quick-form]>div{display:flex;justify-content:flex-end;gap:24px;margin-top:14px}
+.article [data-quick-form] .primary{font-size:14px;min-height:44px}
+.article [data-quick-form] .text-btn{color:var(--muted)}
+.lead-grid:has(.expanded){display:block;padding-block:36px 72px}
+.lead-grid:has(.expanded) .pitch{display:none}
+.home .stage .sample.expanded{width:100%;max-width:1100px;margin:0 auto;background:#fff;scroll-margin-top:16px;box-shadow:0 4px 18px #24365407;border:1px solid var(--line);border-radius:12px}
+.home .stage .expanded [data-return]{min-height:52px;color:var(--link)}
+main:has(.expanded) .files{display:none}
+.files{background:#fff;border-block:1px solid var(--line)}
+.file-row,.file-row button{display:flex;align-items:center;text-align:left}
+.file-row{padding-block:clamp(34px,3.1vw,54px);gap:3%}
+.file-intro{flex:1}
+.file-row h2{font-size:clamp(20px,1.65vw,25px);font-weight:550;line-height:1.4;letter-spacing:-.02em}
+.file-row p{font-size:14px;margin-top:4px}
+.file-row button{position:relative;flex:1.25;gap:16px;min-height:84px;padding:12px 16px;border-radius:10px}
+.file-row button:before{content:"";position:absolute;left:-5%;height:64%;width:1px;background:var(--line)}
+.file-row button b{display:block;font-size:17px;font-weight:550;line-height:1.5;color:var(--ink)}
+.file-row button small{display:block;font-size:14px;color:#5a6578;margin-top:3px;line-height:1.5}
+.file-row button svg{flex:none}
+.file-row button svg:last-child{margin-left:auto;color:#637392}
+.file-row button:hover,.file-row button:focus-visible{background:#f4f7fc}
+.file-row button:hover :is(b,svg){color:var(--link)}
+.file-state{text-align:center;font-size:14px;color:var(--link);padding-bottom:18px}
+
+.home .sec{padding-block:clamp(72px,7.5vw,112px)}
+.home #trust.sec{border:0;background:#fff}
+.home .trust-layout{display:grid;grid-template-columns:minmax(0,38fr) minmax(0,56fr);gap:6%;align-items:center}
+.trust-content>h2,.home .sec-title h2{font:550 clamp(32px,3.05vw,48px)/1.32 var(--sans);letter-spacing:-.035em;color:var(--ink)}
+.trust-content>h2{margin-bottom:24px}
+.trust-content .checks{width:100%}
+.home #trust .checks summary{font-size:16px;padding:18px 36px 18px 0}
+.home .proof-capture{margin:0;min-width:0}
+.home .proof-capture-copy{display:flex;flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.proof-capture-copy strong{font-size:15px;color:var(--ink-soft)}
+.home .proof-capture-copy p:empty{display:none}
+.home .product-shot img{border-radius:10px;box-shadow:0 8px 36px #19345f09;max-width:100%;width:100%}
+.home #get{background:#f5f8fd;border-block:1px solid var(--line)}
+.home #get .sec-title,.home #pricing .sec-title{text-align:center}
+.home #get .entry-grid,.home #pricing .plan-card{border:1px solid #dde3ec;box-shadow:0 2px 4px #00000003;border-radius:12px}
+.home #get .entry-grid{max-width:920px}
+.home #pricing{background:#fff}
+.home #pricing .plan-card.pro{background:#f8faff;border-color:#cedcfb}
+.home #faq{border-top:1px solid var(--line);background:var(--bg)}
+.home .closing-wrap{background:white}
+.home .closing-wrap a{font-weight:500}
+.home footer{background:#f7f9fc}
+@media(min-width:981px) and (max-height:770px){
+ .lead-grid{padding-block:58px 68px}
+ .paper-area{min-height:276px;padding-block:23px 21px;gap:20px}
+ .filebar{height:64px}.file-actions{min-height:62px}
+ .file-row{padding-block:30px}
+}
+@media(max-width:1160px){
+ body.home{--gap:4.6vw}
+ .lead-grid{grid-template-columns:minmax(0,40fr) minmax(0,57fr)}
+ .file-row{gap:2%}.file-row button{gap:10px;padding-inline:10px}
+ .file-row button:before{left:-3%}
+ .file-row button small{font-size:13px}
+ .file-intro{flex:.9}
+ .commentary p{padding-left:0}
+}
+@media(max-width:980px){
+ .home .nav{gap:16px}.home .nav nav{gap:20px;margin-left:12px}
+ .lead-grid{display:flex;flex-direction:column;gap:42px;padding-block:58px 70px}
+ .stage{width:100%;max-width:680px}
+ .lead-grid:has(.expanded) .stage{max-width:none}
+ .pitch{text-align:center;padding:0}
+ .pitch h1{font-size:clamp(36px,5.6vw,50px);margin:0 0 18px .73em}
+ .pitch h1 span{display:inline}
+ .pitch>p{font-size:17px;line-height:1.8}
+ .first-action{margin-top:22px;justify-content:center}
+ .paper-area{min-height:0}
+ .file-row{display:grid;grid-template-columns:1fr 1fr;gap:12px 4%;padding-block:32px}
+ .file-intro{grid-column:1/-1;display:flex;gap:18px;align-items:baseline}
+ .file-row button:first-of-type:before{content:none}
+ .file-row button{padding-left:0}
+ .home .trust-layout{gap:4%;grid-template-columns:minmax(0,41fr) minmax(0,55fr)}
+}
+@media(max-width:760px){
+ html{scroll-padding-top:62px}
+ body.home{--gap:clamp(16px,5.1vw,32px)}
+ .home .site-header{height:62px;background:#fff}
+ .home .nav .brand img{height:27px}
+ .home .nav .web-entry,.home .nav .menu-button{font-size:14px;white-space:nowrap}
+ .home .nav .menu-button{font-size:0;min-width:40px;margin-right:-8px;align-items:center;justify-content:center;padding:0}
+ .menu-button:before{content:"";display:block;width:19px;height:1.6px;background:currentColor;box-shadow:0 6px currentColor,0 -6px currentColor;border-radius:1px}
+ .menu-button[aria-expanded=true]:before{transform:rotate(45deg);box-shadow:none}
+ .menu-button[aria-expanded=true]:after{content:"";display:block;position:absolute;width:19px;height:1.6px;background:currentColor;transform:rotate(-45deg)}
+ .home .nav nav{top:62px;gap:0;background:white;margin:0;max-height:calc(100dvh - 62px);overflow:auto;padding-inline:var(--gap)}
+ .home .nav nav a{min-height:44px;font-size:15px}
+ .lead-grid{gap:34px;padding-block:44px 48px}
+ .introduction:not(:has(.expanded))::before{background:linear-gradient(#fff,#fbfbfa 32%,#eef3fc 100%)}
+ .pitch h1{font-size:clamp(27px,8.53vw,41px);letter-spacing:-.045em;margin-bottom:15px}
+ .pitch>p{font-size:clamp(14px,3.98vw,17px);line-height:1.77}
+ .first-action{gap:13px;margin-top:22px}
+ .first-action span{font-size:13px}
+ .home #start-edit{padding:0 18px;gap:11px;font-size:15px;min-height:46px}
+ .stage:not(:has(.expanded)):before{inset:1.5% .8% -1% .5%;transform:rotate(1.6deg);border-radius:12px}
+ .home .stage .sample:not(.expanded){--inset:clamp(16px,4.8vw,28px);border-radius:12px;box-shadow:0 9px 28px #2444840c,0 1px 3px #253b5810}
+ .filebar{height:60px}
+ .filebar b{font-size:15px;gap:6px}
+ .filebar b svg{width:17px;height:17px}
+ .filebar small{font-size:12px}
+ .modes{gap:0;padding:3px}.modes button{font-size:13px;min-width:49px;padding-inline:10px;height:31px}
+ .paper-area{padding-block:22px 18px;gap:20px}
+ .article h2{font-size:20px;line-height:1.4}
+ .home .stage .sample :is(.paper-text,.measure){font-size:17px;line-height:1.88;margin-top:10px}
+ .commentary{padding:13px 14px 14px;gap:5px 5px}
+ .commentary button{font-size:13px;gap:1px}
+ .commentary h3{font-size:14px;gap:6px}
+ .commentary h3 svg{width:16px}
+ .commentary p{line-height:1.7;font-size:14px}
+ .file-actions{gap:18px;min-height:57px}
+ .file-actions button,.file-actions button[data-report]{font-size:13px;gap:4px}
+ .file-actions button svg{width:15px;height:15px}
+ .file-row{display:block;padding-block:36px 26px}
+ .file-intro{display:block;margin-bottom:14px}
+ .file-row h2{font-size:23px}
+ .file-row p{margin-top:3px;font-size:13px}
+ .file-row button{width:100%;padding:14px 3px 14px 0;gap:14px;min-height:80px}
+ .file-row button+button{border-top:1px solid var(--line);border-radius:0}
+ .file-row button:before{content:none}
+ .file-row button svg:first-child{width:40px;height:auto}
+ .file-row button b{font-size:16px}
+ .file-row button small{font-size:14px}
+ .home .lead-grid:has(.expanded){padding:16px 10px 36px}
+ .home .stage .sample.expanded{scroll-margin-top:10px}
+ .home .sec{padding-block:50px}
+ .home .trust-layout{display:block}
+ .trust-content>h2,.home .sec-title h2{font-size:27px;letter-spacing:-.03em;margin-bottom:12px}
+ .home #trust .checks summary{font-size:15px}
+ .home .proof-capture{margin-top:30px}
+ .home .sec-title{margin-bottom:20px}
+}
+@media(max-width:365px){
+ body.home{--gap:15px}
+ .filebar b svg,.file-actions button[data-explore] svg{display:none}
+ .filebar b{font-size:14px}
+ .file-actions{gap:11px}
+ .file-actions button,.file-actions button[data-report]{gap:3px}
+ .filebar{height:56px}
+ .modes button{min-width:46px;padding-inline:8px}
+ .paper-area{padding-block:18px 14px;gap:16px}
+ .commentary{padding:12px}
+ .commentary h3 svg{display:none}
+ .commentary button{font-size:13px}
+ .commentary p{font-size:13px}
+ .first-action{gap:11px}
+ .home #start-edit{padding:0 14px}
+ .file-row button small{font-size:13px}
+ .file-row button{gap:10px}
+ .file-row button svg:first-child{width:34px}
+ .home .stage .sample :is(.paper-text,.measure){font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){*,*:after,*:before{transition:none!important;scroll-behavior:auto!important}}
+
+.pitch h1{letter-spacing:-.035em}
+.pitch em svg{bottom:-.12em;left:-3%;width:106%;color:#6d8df3}
+.pitch h1 span:first-child{word-spacing:.03em}
+.home .article-heading{display:flex;justify-content:space-between;align-items:center;gap:6px}
+.article-heading button{font-size:14px;color:var(--link);padding:0;min-height:44px;margin:-8px 0;white-space:nowrap}
+.sheet-lines{display:grid;grid-template-columns:minmax(0,1fr)}
+.sheet-lines :is(.paper-text,.measure){grid-area:1/1}
+.sheet-lines .measure{visibility:hidden;user-select:none;pointer-events:none}
+.sheet-lines .measure i{font-style:normal}
+.sheet-lines del,.sheet-lines .measure .del{margin-inline-end:.28em}
+.home .stage .sample :is(.paper-text,.measure){line-height:1.95;text-wrap:pretty;word-break:normal}
+.home .stage .sample .paper-text del{text-decoration-color:#bb4845;color:#ae4743}
+.home .stage .sample .paper-text ins{padding-bottom:1px}
+.stage .sample.is-clean .paper-text:not(.measure){text-wrap:balance}
+.home .stage .sample.expanded{--band:#f7f9fc;--surface-tint:#f7f9fc}
+.work-export .work-report-paper{background:#fbfcfe;border-color:#e0e5ef;padding:20px 22px}
+.work-report-paper header span{font-size:13px;letter-spacing:.02em}
+.work-report-paper header h3{font-size:20px}
+.work-report-paper section h4{font-size:15px}
+.work-report-paper section>p{font-size:15px;line-height:1.9}
+.work-report-paper section{padding-block:14px}
+.work-report-paper .work-report-context summary{font-size:13px}
+.work-export .clause-picks label{font-size:14px;min-height:44px}
+.work-export .continue{margin:0}
+.work-export .continue small{color:var(--muted)}
+.work-export .work-detail-actions .text-btn{font-size:14px;color:var(--link)}
+.work-export .work-detail-actions button{min-height:44px}
+.work-export>div:first-child h3{font-size:21px}
+.work-export>div:first-child>small{font-size:13px;padding-top:16px;border-top:1px solid var(--line);margin-top:22px}
+.home .expanded .work-surface{background:#fff}
+.work-detail p.work-limit{color:#505e77}
+.work-source-quote{background:#f2f6fd}
+#trust .checks details[open]{padding-bottom:18px}
+#trust:has(.checks details[open]) .trust-layout{align-items:start}
+#trust:has(.checks details[open]) .proof-capture{position:sticky;top:120px}
+.home #pricing .plan-card+.plan-card{background:#f6f9ff;border-color:#dbe4f7}
+.home .closing-wrap a:first-child{color:#fff;background:var(--action-fill);padding:12px 22px;border-radius:8px;font-size:15px}
+.home .closing-wrap a:first-child:hover{filter:brightness(.95)}
+@media(min-width:901px){
+ .work-export{grid-template-columns:minmax(0,.93fr) minmax(0,1.07fr);grid-template-rows:auto 1fr;gap:24px 36px}
+ .work-export .work-report-paper{grid-row:1/3;grid-column:2}
+ .work-export .continue{grid-column:1;grid-row:2}
+}
+@media(max-width:900px){
+ .work-export{display:flex;flex-direction:column;gap:22px}
+ .work-export>*{width:100%}
+ .work-export .work-report-paper{padding:16px}
+ .work-export .work-detail-actions{gap:14px}
+ .work-export .continue .phone{font-size:13px}
+ .work-export .clause-picks label{font-size:13px}
+ .work-export .work-detail-actions .text-btn{font-size:13px}
+ #trust:has(.checks details[open]) .proof-capture{position:static}
+}
+@media(max-width:760px){
+ .pitch h1{font-size:clamp(27px,8.35vw,42px)}
+ .pitch em svg{bottom:-.15em}
+ .file-actions{min-height:58px}
+ .sheet-lines :is(.paper-text,.measure){line-height:1.86}
+ .home .closing-wrap a:first-child{font-size:14px;padding:10px 15px}
+ .home .closing-wrap{gap:24px}
+ .home .closing-wrap a{font-size:14px}
+ .article-heading button{font-size:13px}
+}
+@media(max-width:365px){
+ .file-actions button,.file-actions button[data-report]{font-size:12.5px}
+ .work-export .clause-picks label{font-size:12px}
+ .work-export .work-detail-actions{gap:10px}
+ .work-export .work-detail-actions button{font-size:13px;padding-inline:10px}
+ .work-export .work-detail-actions button.text-btn{padding-inline:0;font-size:12px}
+ .home .closing-wrap{gap:14px}
+ .home .closing-wrap a,.home .closing-wrap a:first-child{font-size:13px}
+}
+@media(max-height:710px) and (max-width:500px){
+ .lead-grid{padding-top:26px;gap:24px;padding-bottom:36px}
+ .first-action{margin-top:16px}
+ .pitch h1{margin-bottom:13px}
+ .filebar{height:53px}
+ .paper-area{gap:15px;padding-block:16px 13px}
+ .home .stage .sample :is(.paper-text,.measure){margin-top:6px;font-size:16px;line-height:1.83}
+ .file-actions{min-height:52px}
+}
+
+.work-report-context summary{list-style:none;display:inline-flex;align-items:center;min-height:38px;gap:7px;color:var(--link);font-weight:450}
+.work-report-context summary:after{display:none}
+.work-report-context summary:before{content:"";display:inline-block;width:6px;height:6px;border-right:1.5px solid;border-bottom:1.5px solid;transform:rotate(-45deg);margin-right:2px}
+.work-report-context[open] summary:before{transform:rotate(45deg) translateY(-2px)}
+.work-report-context summary:hover{text-decoration:underline;text-underline-offset:4px}
+.work-report-context[open] p{padding-inline:12px;color:var(--muted)}
+.work-report-context[open]{padding-bottom:9px;background:#f4f7fc;border-radius:7px}
+.work-report-context[open] summary{padding-inline:12px}
+.work-report-context{margin:0}
+.home #trust .checks summary{padding-right:0;gap:8px;line-height:1.6}
+.home .work-surface .work-report-paper h4{margin:0}
+.work-export .clause-picks label{white-space:nowrap}
+.home .work-export .work-report-paper section{margin:0}
+.home .trust-content>h2{line-height:1.31}
+.article [data-quick-form] textarea{scroll-margin-block:90px}
+@media(max-width:760px){
+ .work-report-context summary{min-height:44px}
+ .home .nav .menu-button{min-width:44px}
+ .article [data-quick-form] textarea{font-size:16px}
+}
+@media(max-width:365px) and (max-height:680px){
+ .lead-grid{padding-top:20px;gap:20px}
+ .first-action{margin-top:14px}
+ .commentary p{line-height:1.58}
+}
+@media(min-width:1000px) and (max-width:1370px) and (min-height:771px) and (max-height:833px){
+ .lead-grid{padding-block:64px 72px}
+ .file-row{padding-block:30px}
+ .paper-area{min-height:287px}
+}
+@media(min-width:1700px){
+ .home .page{max-width:1580px}
+ .lead-grid{padding-block:130px 145px}
+ .paper-area{min-height:330px;padding-block:36px 30px}
+ .commentary h3{font-size:16px}
+ .commentary p{font-size:15px}
+}
+
+.home #start-edit:disabled{background:#eef2fa;color:#546584;box-shadow:none;filter:none;cursor:default}
+#start-edit:disabled svg{visibility:hidden;width:0}
+.home .pitch #start-edit:disabled{gap:0;min-width:11em}
+#trust .checks #scope summary{color:var(--ink)}
+#trust .checks #scope summary:hover{color:var(--link)}
+@media(max-width:760px){.home .pitch #start-edit:disabled{min-width:10.333em}}
+@media(max-width:365px){.home .pitch #start-edit:disabled{min-width:9.8em}}
+
+
+
+/* 状态切换不改变阅读和操作位置。 */
+.home .brand .brand-mark{width:auto;height:30px}
+.home .stage .sample :is(.paper-text,.measure){white-space:pre-wrap;overflow-wrap:anywhere}
+.home .paper-area{position:relative}
+.home .article [data-quick-form] textarea{background:white;color:var(--ink)}
+.home .article [data-quick-form] textarea:focus{outline:2px solid var(--accent);outline-offset:2px}
+.home .stage .sample .filebar b,.home .stage .sample .article h2{color:var(--ink)}
+.home .file-row button{transition:background-color .16s ease}
+.home .article-heading button{min-height:44px}
+.home .pitch h1{font-weight:600}
+.home .filebar .modes button:focus-visible{z-index:1}
+.home .article-heading [data-undo]{position:relative}
+.home .commentary button,.home .file-actions button{position:relative}
+.home .file-actions button:before,.home .commentary button:before{content:"";position:absolute;inset:0 -4px}
+.home .file-actions button:focus-visible{outline-offset:1px}
+.home .work-report-context summary{min-height:44px}
+@media(max-width:760px){.home .nav .brand .brand-mark{height:27px}}
+@media(prefers-reduced-motion:no-preference){
+  @keyframes read-change{from{opacity:.58}to{opacity:1}}
+  .home .sample.is-clean .sheet-lines .paper-text:not(.measure),.home .sample:not(.is-clean) .paper-text ins{animation:read-change .16s ease-out}
+  .home .sample [data-quick-form],.home .sample .article-heading button:not([hidden]){animation:reveal .16s ease-out}
+}
+  .home .nav nav a.current,.home .nav .nav-download{color:var(--ink-soft)}
+  .home .nav nav a:hover,.home .nav .nav-download:hover{color:var(--link)}
+  .home .file-row button:focus-visible,.home .file-actions button:focus-visible{outline-offset:2px}
   </style>
 </head>
-<body>
-  <header class="site-header">
+<body class="home">
+  <header class="site-header" data-slot="nav">
     <div class="page nav">
-      <a href="#top" class="brand"><img class="brand-mark" src="assets/icon.png" alt="法脉标志" width="28" height="28" />法脉<span>LawPulse</span></a>
+      <a href="#top" class="brand"><img class="brand-mark" src="assets/logo.svg" alt="法脉" width="86" height="30"></a>
       <nav id="home-navigation" aria-label="站内导航">
-        <a href="#workbench">工作台演示</a>
-        <a href="#trust">核查与隐私</a>
-        <a href="#pricing">价格</a>
-        <a href="#faq">常见问题</a>
+        <a href="#workbench">合同审查</a>
         <a href="laws/index.html">法规库</a>
-        <a href="cases/index.html">案例库</a>
-        <a href="blog/index.html">实务教程</a>
-        <a href="https://lawpulse.leisuremaking.cn/app">网页版</a>
+        <a href="cases/index.html">案例</a>
+        <a href="#pricing">价格</a>
+        <a href="#trust" class="phone">隐私与核对</a>
+        <a class="phone" href="#get">电脑端选项</a><a class="phone" href="blog/index.html">实务教程</a>
+        <button type="button" class="text-btn phone" data-slot="mobile" data-copy-link>复制官网链接到电脑</button>
+        <a class="phone" href="#faq">常见问题</a>
       </nav>
-      <a class="primary nav-download" href="https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/download/LawPulse-0.13.5-arm64.dmg" data-download>下载法脉</a>
+      <a class="web-entry" href="https://lawpulse.leisuremaking.cn/app" rel="noreferrer">登录网页版</a>
+      <a class="nav-download desktop" href="#get">下载法脉 <svg width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M10 1v12m-5-5 5 5 5-5M3 14v3h14v-3"/></svg></a>
       <button type="button" class="menu-button" aria-label="展开导航" aria-controls="home-navigation" aria-expanded="false">菜单</button>
     </div>
   </header>
 
   <main id="top">
-    <!-- ============ 1. Hero ============ -->
-    <section class="page hero">
-      <div class="hero-grid">
-        <div>
-          <p class="hero-kicker">AI 律师助手 · Mac、Windows 和网页版</p>
-          <h1>审合同，查依据，<br />导出<em>可编辑的 Word</em>。</h1>
-          <p class="hero-sub">上传合同，选好审查立场。对照原条款看风险和修改建议，点开引用查原文。</p>
-          <a class="hero-example" href="#workbench">看审查示例 ↓</a>
-          <div class="hero-actions">
-            <a class="primary" href="https://lawpulse.leisuremaking.cn/app">打开网页版</a>
-            <a class="secondary hero-download" href="https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/download/LawPulse-0.13.5-arm64.dmg" data-download><span data-download-label>下载 Mac 版（Apple 芯片）</span></a>
-          </div>
-          <p class="hero-meta">
-            <span style="flex-basis:100%">未绑定订阅的账号首次登录可用 30 点，14 天有效。普通合同审查每份最多 8 点。</span>
-            <span data-release-line>v0.13.5 · 约 162 MB · macOS 11 及以上（Apple 芯片）</span>
-            <span class="hero-meta-sep">·</span>
-            <a href="https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/preview/LawPulse-0.13.5-x64.exe" data-download-win data-alt-download>下载 Windows 公开测试版</a>
-            <a href="windows.html" data-win-guide>安装指引</a>
-          </p>
-          <div class="mobile-action-bar">
-            <p>未绑定订阅的账号首次登录可用 30 点，14 天有效。普通合同审查每份最多 8 点。</p>
-            <div class="mobile-action-btns">
-              <a class="primary" href="https://lawpulse.leisuremaking.cn/app">打开网页版</a>
-              <button type="button" class="secondary" data-copy-link>复制电脑端下载链接</button>
-              <a class="secondary" href="laws/index.html">免登录查法规</a>
-            </div>
-            <p style="margin:8px 0 0;font-size:12px">免装直达：<a href="cases/index.html">指导案例</a> · <a href="gazette/index.html">公报案例</a> · <a href="blog/index.html">实务教程</a> · <a href="#workbench">看审查示例</a></p>
+    <noscript><p class="no-script">启用 JavaScript 即可编辑示例和导出文件，也可直接<a href="#get">选择使用方式</a>。</p></noscript>
+
+    <section class="introduction" data-slot="hero">
+      <div class="page lead-grid">
+        <div class="pitch">
+          <h1><span>AI 审合同，</span><span>你来<em>定稿<svg viewBox="0 0 160 20" fill="none" aria-hidden="true"><path d="M2 14Q74 -2 157 6Q162 7 157 8Q71 7 4 18Q-3 18 2 14" fill="currentColor"/></svg></em>。</span></h1>
+          <p>对照原文看建议，核对引用的法条。<br>勾选修改，导出 Word 修订稿和净稿。</p>
+          <div class="first-action">
+            <button type="button" class="primary" id="start-edit" data-flow="demo" aria-controls="quick-edit">试改示例条款 <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+            <span>免注册，无需上传</span>
           </div>
         </div>
+        <div class="stage">
+          <div class="sample" data-sheet>
+            <header class="filebar">
+              <b><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2.5H6A1.5 1.5 0 004.5 4v16A1.5 1.5 0 006 21.5h12a1.5 1.5 0 001.5-1.5V8L14 2.5ZM14 3v5h5M8.5 12H15m-6.5 4H13"/></svg>设备购销合同<small>示例</small></b>
+              <div class="modes" role="group" aria-label="切换稿件预览">
+                <button type="button" aria-pressed="true" data-paper-mode="tracked">修订稿</button>
+                <button type="button" aria-pressed="false" data-paper-mode="clean">净稿</button>
+              </div>
+            </header>
+            <div id="workbench" data-slot="demo">
+              <div data-quick>
+                <div class="paper-area">
+                  <div class="article">
+                    <div class="article-heading"><h2>第一条<span>签收与验收</span></h2><button type="button" data-undo hidden>撤销修改</button></div>
+                    <div class="sheet-lines"><p class="paper-text" aria-live="polite">买方签收设备，<del>即视为验收合格</del><ins>仅确认收货。双方约定，买方在收货后七个工作日内完成检验</ins>。</p><p class="measure" aria-hidden="true"></p></div>
+                    <form data-quick-form hidden>
+                      <label for="quick-edit">修改示例条款，请勿填写真实案情。</label>
+                      <textarea id="quick-edit" rows="3" maxlength="1600" required></textarea>
+                      <div><button class="text-btn" type="button" data-cancel>取消</button><button class="primary" type="submit">保存修改</button></div>
+                    </form>
+                  </div>
+                  <aside class="commentary" id="revision-note">
+                    <h3><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18H4.5A1.5 1.5 0 013 16.5v-12A1.5 1.5 0 014.5 3h15A1.5 1.5 0 0121 4.5v12a1.5 1.5 0 01-1.5 1.5H11l-5 3.5V18ZM7.5 8h9M7.5 12h5.5"/></svg>签收就等于验收吗？</h3>
+                    <p>设备到货时未必能马上试机。把验收单列，给买方留出调试时间。</p>
+                    <button type="button" data-cite>核对法条 <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 17.5 18 6M7 6h11v11"/></svg></button>
+                  </aside>
+                </div>
+                <div class="file-actions">
+                  <button type="button" data-edit><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M13.5 5.5 18.5 10M4 20l1.4-5.4L16.8 3.2a1.8 1.8 0 012.6 0l1.4 1.4a1.8 1.8 0 010 2.6L9.4 18.6 4 20Z"/></svg>编辑条款</button>
 
-        <figure class="hero-stage" data-hero-stage>
-          <div class="hs-topbar">
-            <strong>合同审查 · 第 7 条（买方立场）</strong>
-            <div class="hs-mode" role="group" aria-label="切换化名与还原视图">
-              <button type="button" data-hero-mode="masked" aria-pressed="false">发送前化名</button>
-              <button type="button" data-hero-mode="restored" aria-pressed="true">报告还原</button>
-            </div>
-          </div>
-          <div class="hs-body">
-            <div class="hs-block">
-              <div class="hs-block-label">
-                <span>合同原文</span>
-                <span data-hero-stage-tag>报告已自动还原实名</span>
-              </div>
-              <p>买方<mark class="hs-token real" data-hero-token="person">张某某</mark>（<mark class="hs-token real" data-hero-token="company">星海机电有限公司</mark>）签收货物，<mark class="hs-risk">即视为对数量、规格及质量全部验收合格</mark>。</p>
-              <div class="hs-shield" data-hero-shield>
-                <strong>发前已本机化名：姓名 1 处 · 公司名 1 处</strong>
-                <span>金额、日期保留</span>
-              </div>
-            </div>
-            <div class="hs-result">
-              <div class="hs-head">
-                <span class="hs-tag">高风险</span>
-                <strong>签收确认与质量验收混同</strong>
-              </div>
-              <p class="hs-diff"><del>即视为对数量、规格及质量全部验收合格</del><ins>仅确认收到货物；质量异议在【待填：检验期限】内书面提出</ins></p>
-              <div class="hs-cites">
-                <a class="hs-cite ok" href="laws/civil-code.html#620"><i>已核实</i>《民法典》第六百二十条 ↗</a>
-                <span class="hs-cite warn"><i>未核实</i>《买卖合同司法解释》第十七条 · 待核对</span>
-              </div>
-            </div>
-          </div>
-          <figcaption>虚构示例，按法脉合同审查真实字段绘制；点右上角可切换查看发出前化名状态。</figcaption>
-        </figure>
-      </div>
-
-      <div class="fact-line" aria-label="核心说明">
-        <span><strong>桌面基础功能永久免费</strong>，无需注册</span>
-        <span class="fact-sep">·</span>
-        <span>桌面端<strong>23 类信息</strong>发前化名</span>
-        <span class="fact-sep">·</span>
-        <span><strong>1512 部</strong>现行法规按需下载</span>
-        <span class="fact-sep">·</span>
-        <span>未绑定订阅的账号首次登录可用<strong>30 点体验额度</strong>，14 天有效</span>
-      </div>
-    </section>
-
-    <!-- ============ 1b. 三个入口：Mac / Windows / 网页 ============ -->
-    <section class="sec" id="get">
-      <div class="page">
-        <div class="sec-title">
-          <span class="eyebrow">三个入口，按手头的设备选</span>
-          <h2>电脑端可离线使用，网页版免安装。</h2>
-          <p>客户端下载即用、不需要账号，法库在本机、断网可查；网页版免安装，与客户端共用一个账号和一份 AI 额度。</p>
-        </div>
-        <div class="entry-grid">
-          <article class="entry-card featured" data-entry="mac">
-            <div class="entry-head"><h3>Mac 版</h3><span class="entry-tag">客户端</span></div>
-            <p class="entry-meta">v0.13.5 · 约 162 MB · macOS 11 及以上（Apple 芯片）</p>
-            <p>审查合同、起草文书、做法条笔记、管理案件和期限。已下载的法规可离线检索。</p>
-            <div class="entry-actions">
-              <a class="primary entry-btn" href="https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/download/LawPulse-0.13.5-arm64.dmg" data-download>下载 Mac 版</a>
-              <span class="entry-foot">免注册，装完即用；Intel 芯片的 Mac 暂未提供。</span>
-            </div>
-          </article>
-          <article class="entry-card" data-entry="win">
-            <div class="entry-head"><h3>Windows 版</h3><span class="entry-tag">公开测试</span></div>
-            <p class="entry-meta">v0.13.5 · 约 132 MB · Windows 10 / 11（64 位）</p>
-            <p>可试用新版助手和任务同步。尚未完成原生 Windows 验收，建议先备份资料，日常办案可继续用正式版。</p>
-            <div class="entry-actions">
-              <a class="primary entry-btn" href="https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/preview/LawPulse-0.13.5-x64.exe" data-download-win>下载 Windows 公开测试版</a>
-              <span class="entry-foot">安装包未做代码签名，<a href="windows.html" data-win-guide>安装说明与旧版下载</a>。</span>
-            </div>
-          </article>
-          <article class="entry-card">
-            <div class="entry-head"><h3>网页版</h3><span class="entry-tag">免安装</span></div>
-            <p class="entry-meta">浏览器直接打开 · 装不了软件的电脑也能用</p>
-            <p>需要账号，材料按账号存在法脉服务器上。桌面和网页共用 AI 额度，助手对话和成果分别保存。</p>
-            <div class="entry-actions">
-              <a class="secondary entry-btn" href="laws/index.html">先查网页法规库</a>
-              <span class="entry-foot">
-                免注册直接查：<a href="cases/index.html">指导案例</a> · <a href="gazette/index.html">公报案例</a> · <a href="blog/index.html">实务教程</a>。<br />
-                <a href="https://lawpulse.leisuremaking.cn/app">网页版工作台</a>可免登录试改示例，审查自己的合同需登录。桌面端不登录也能查法规、记笔记。
-              </span>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ 2. 核心体验区（标签式工作台预览） ============ -->
-    <section class="sec sec-band" id="workbench">
-      <div class="page">
-        <div class="sec-head" id="work-demo">
-          <div class="sec-head-copy">
-            <span class="eyebrow">不用安装，先试核心工作流</span>
-            <h2>审合同、写文书、查法条，在一个工作台里完成。</h2>
-            <p>每个结果都能点开出处、直接改写，确认后再落稿或导出 Word。</p>
-          </div>
-          <div class="wb-tabs" role="tablist" aria-label="切换核心功能演示">
-            <button type="button" role="tab" id="tab-review" aria-selected="true" aria-controls="panel-review" data-wb-tab="review">审合同 <small>可操作</small></button>
-            <button type="button" role="tab" id="tab-draft" aria-selected="false" aria-controls="panel-draft" data-wb-tab="draft">写文书</button>
-            <button type="button" role="tab" id="tab-laws" aria-selected="false" aria-controls="panel-laws" data-wb-tab="laws">查法条与案例</button>
-          </div>
-        </div>
-
-        <!-- Panel 1: 审合同（完整交互式合同审查演示） -->
-        <div class="work-surface" id="panel-review" role="tabpanel" aria-labelledby="tab-review" data-wb-panel="review">
-          <div class="work-toolbar">
-            <div class="work-example-switch" role="group" aria-label="选择合同示例" data-work-examples></div>
-            <span data-work-side></span>
-          </div>
-          <div class="work-tabs" aria-label="示例工作流程" data-work-tabs></div>
-          <div data-work-body></div>
-          <div class="work-demo-footer">
-            <span data-work-foot>网页编辑仅保留在本次演示，刷新后重置</span>
-            <button type="button" class="text-btn" data-work-to-report>直接看完整示例报告 →</button>
-          </div>
-        </div>
-
-        <!-- Panel 2: 写文书（逐段改写 + 先看差异再落稿） -->
-        <div class="work-surface" id="panel-draft" role="tabpanel" aria-labelledby="tab-draft" data-wb-panel="draft" hidden>
-          <div class="work-toolbar">
-            <span style="font-weight:600;color:var(--ink)">民事起诉状 · 买卖合同纠纷（虚构示例）</span>
-            <span>缺事实标【待补充】· 改动先看对照再采用</span>
-          </div>
-          <div class="draft-grid">
-            <div class="draft-doc">
-              <div class="draft-doc-head">
-                <strong>三、事实与理由</strong>
-                <span data-draft-state>当前：初稿（第 2 段选中）</span>
-              </div>
-              <div class="draft-para">
-                <div class="draft-para-label"><span>第 1 段 · 合同订立与履行</span><span>已核对案件夹材料</span></div>
-                <p>2025 年 4 月 12 日，原告与被告签订《设备购销合同》，约定由原告向被告采购工业检测设备一台，合同总价款 48 万元，交付后 15 日内验收付款。</p>
-              </div>
-              <div class="draft-para active">
-                <div class="draft-para-label"><b>第 2 段 · 违约与违约金主张</b><span data-draft-badge>待确认修改</span></div>
-                <p data-draft-live>被告逾期交货已构成违约，原告有权要求被告承担违约责任并赔偿相应损失，具体金额按合同约定及实际损失计算，起算日期为<mark class="draft-mark">【待补充：合同约定交货日】</mark>。</p>
-              </div>
-            </div>
-            <div class="draft-panel">
-              <div>
-                <p class="work-label" style="margin:0 0 8px">逐段调整（未点采用，原稿不变）</p>
-                <div class="draft-actions-bar" role="group" aria-label="选择改写方向">
-                  <button type="button" data-draft-mode="basis" aria-pressed="true">补齐违约金法条依据</button>
-                  <button type="button" data-draft-mode="tight" aria-pressed="false">收紧诉请表述</button>
+                  <button type="button" title="更多合同、文书与法条示例" data-explore>更多示例 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></button>
+                  <button type="button" data-report>报告与导出 <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
                 </div>
               </div>
-              <div class="draft-diff-card">
-                <p class="work-label" style="margin:0 0 6px;color:var(--blue)">建议改动对照</p>
-                <p data-draft-diff><del>原告有权要求被告承担违约责任并赔偿相应损失，具体金额按合同约定及实际损失计算</del><ins>依据《民法典》第五百七十七条、第五百八十五条，被告应按合同约定日万分之五支付逾期违约金；违约金不足弥补实际停产损失的，原告保留请求增加的权利</ins></p>
-              </div>
-              <div class="work-detail-actions">
-                <button type="button" class="primary" data-draft-apply>采用此段改写</button>
-                <button type="button" class="small-button" data-draft-undo disabled>撤销恢复原稿</button>
-              </div>
-              <p class="work-status" role="status" data-draft-status></p>
-              <p class="draft-meta-note">支持起诉状、答辩状、法律意见书、律师函等七类文书；也支持长判决解读、多案卷梳理时间线与办案总助手（⌘J / Ctrl+J，先亮计划再执行），完成后导出 Word。</p>
-            </div>
-          </div>
-        </div>
+              <div data-complete hidden>
+                <button type="button" class="text-btn" data-return>← 返回条款示例</button>
+                <div class="sec-head" id="work-demo">
+                  <div class="sec-head-copy">
+                    <h2>试改一份合同</h2>
+                    <p>虚构示例，刷新后重置。</p>
+                  </div>
+                  <div class="wb-tabs" role="tablist" aria-label="切换核心功能演示">
+                    <button type="button" role="tab" id="tab-review" aria-selected="true" aria-controls="panel-review" data-wb-tab="review">审合同</button>
+                    <button type="button" role="tab" id="tab-draft" aria-selected="false" aria-controls="panel-draft" data-wb-tab="draft">写文书</button>
+                    <button type="button" role="tab" id="tab-laws" aria-selected="false" aria-controls="panel-laws" data-wb-tab="laws">查法条</button>
+                  </div>
+                </div>
 
-        <!-- Panel 3: 查法条与案例（三栏读法条 + 案例双向关联） -->
-        <div class="work-surface" id="panel-laws" role="tabpanel" aria-labelledby="tab-laws" data-wb-panel="laws" hidden>
-          <div class="work-toolbar">
-            <span style="font-weight:600;color:var(--ink)">三栏法条阅读 · 离线检索与双向挂接</span>
-            <span>检索、笔记、案件夹与计算器永久免费，不扣点</span>
-          </div>
-          <div class="law-tri">
-            <div class="law-tree" role="group" aria-label="示例条文目录">
-              <p class="work-label">民法典 · 合同编</p>
-              <button type="button" data-law-id="577" aria-pressed="true">第五百七十七条<small>违约责任形态</small></button>
-              <button type="button" data-law-id="585" aria-pressed="false">第五百八十五条<small>违约金调整</small></button>
-              <button type="button" data-law-id="620" aria-pressed="false">第六百二十条<small>标的物检验期限</small></button>
-            </div>
-            <div class="law-main">
-              <div class="law-main-meta">
-                <span>中华人民共和国民法典 · 第三编 合同</span>
-                <span>现行有效</span>
-              </div>
-              <h3 data-law-title>第五百七十七条</h3>
-              <p class="law-main-text" data-law-body>当事人一方不履行合同义务或者履行合同义务不符合约定的，应当承担<mark>继续履行、采取补救措施或者赔偿损失等违约责任</mark>。</p>
-              <a class="text-btn" data-law-link href="laws/civil-code.html#577">在网页法规库查看原文 ↗</a>
-            </div>
-            <div class="law-note-pane">
-              <div class="law-card">
-                <span>关联最高法案例</span>
-                <strong data-law-case-title>指导性案例 / 公报案例挂接</strong>
-                <p data-law-case-desc>读条文时直接看对应裁判要旨，翻案例时也能一键跳回引用法条。</p>
-                <div class="law-card-links">
-                  <a href="cases/index.html">指导案例（278 件）↗</a>
-                  <a href="gazette/index.html">公报案例（445 件）↗</a>
+                <!-- Panel 1: 审合同（完整交互式合同审查演示） -->
+                <div class="work-surface" id="panel-review" role="tabpanel" aria-labelledby="tab-review" data-wb-panel="review">
+                  <div class="work-toolbar">
+                    <div class="work-example-switch" role="group" aria-label="选择合同示例" data-work-examples></div>
+                    <span class="sr-only" data-work-side></span>
+                  </div>
+                  <div class="work-tabs" aria-label="示例工作流程" data-work-tabs></div>
+                  <div data-work-body></div>
+                  <div hidden data-conversion data-slot="report" class="continue">
+                    <strong>审自己的合同</strong>
+                    <p>网页版需登录，材料按账号存放在服务器上。</p>
+                    <a class="primary" href="https://lawpulse.leisuremaking.cn/app" rel="noreferrer">打开网页版</a>
+                    <button type="button" class="text-btn phone" data-copy-link>复制官网链接到电脑</button>
+                    <div class="desktop">
+                      <a href="https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/download/LawPulse-0.13.5-arm64.dmg" data-download>下载 Mac 版（Apple 芯片）</a>
+                      <a href="windows.html" data-win-guide>选择 Windows 版本</a>
+                      <a href="#get" data-options>选择电脑版本</a>
+                    </div>
+                  </div>
+                  <div class="work-demo-footer">
+                    <span data-work-foot></span>
+                  </div>
+                </div>
+
+                <!-- Panel 2: 写文书（逐段改写 + 先看差异再落稿） -->
+                <div class="work-surface" id="panel-draft" role="tabpanel" aria-labelledby="tab-draft" data-wb-panel="draft" hidden>
+                  <div class="work-toolbar">
+                    <span style="font-weight:600;color:var(--ink)">民事起诉状 · 买卖合同纠纷</span>
+                    <span>未提供的事实标为【待补充】</span>
+                  </div>
+                  <div class="draft-grid">
+                    <div class="draft-doc">
+                      <div class="draft-doc-head">
+                        <strong>三、事实与理由</strong>
+                        <span data-draft-state>当前：初稿（第 2 段选中）</span>
+                      </div>
+                      <div class="draft-para">
+                        <div class="draft-para-label"><span>第 1 段 · 合同订立与履行</span><span>已核对案件夹材料</span></div>
+                        <p>2025 年 4 月 12 日，原告与被告签订《设备购销合同》，约定由原告向被告采购工业检测设备一台，合同总价款 48 万元，交付后 15 日内验收付款。</p>
+                      </div>
+                      <div class="draft-para active">
+                        <div class="draft-para-label"><b>第 2 段 · 违约与违约金主张</b><span data-draft-badge>待确认修改</span></div>
+                        <p data-draft-live>被告逾期交货已构成违约，原告有权要求被告承担违约责任并赔偿相应损失，具体金额按合同约定及实际损失计算，起算日期为<mark class="draft-mark">【待补充：合同约定交货日】</mark>。</p>
+                      </div>
+                    </div>
+                    <div class="draft-panel">
+                      <div>
+                        <p class="work-label" style="margin:0 0 8px">逐段调整（未点采用，原稿不变）</p>
+                        <div class="draft-actions-bar" role="group" aria-label="选择改写方向">
+                          <button type="button" data-draft-mode="basis" aria-pressed="true">补齐违约金法条依据</button>
+                          <button type="button" data-draft-mode="tight" aria-pressed="false">收紧诉请表述</button>
+                        </div>
+                      </div>
+                      <div class="draft-diff-card">
+                        <p class="work-label" style="margin:0 0 6px;color:var(--accent)">建议改动对照</p>
+                        <p data-draft-diff><del>原告有权要求被告承担违约责任并赔偿相应损失，具体金额按合同约定及实际损失计算</del><ins>依据《民法典》第五百七十七条、第五百八十五条，被告应按合同约定日万分之五支付逾期违约金；违约金不足弥补实际停产损失的，原告保留请求增加的权利</ins></p>
+                      </div>
+                      <div class="work-detail-actions">
+                        <button type="button" class="primary" data-draft-apply>采用此段改写</button>
+                        <button type="button" class="small-button" data-draft-undo disabled>撤销恢复原稿</button>
+                      </div>
+                      <p class="work-status" role="status" data-draft-status></p>
+                      <p class="draft-meta-note">采用后仍可撤销，示例改动仅保留在本页。</p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Panel 3: 查法条与案例（三栏读法条 + 案例双向关联） -->
+                <div class="work-surface" id="panel-laws" role="tabpanel" aria-labelledby="tab-laws" data-wb-panel="laws" hidden>
+                  <div class="work-toolbar">
+                    <span style="font-weight:600;color:var(--ink)">三栏法条阅读 · 离线检索与双向挂接</span>
+                    <span>检索、笔记、案件夹与计算器永久免费，不扣点</span>
+                  </div>
+                  <div class="law-tri">
+                    <div class="law-tree" role="group" aria-label="示例条文目录">
+                      <p class="work-label">民法典 · 合同编</p>
+                      <button type="button" data-law-id="577" aria-pressed="true">第五百七十七条<small>违约责任形态</small></button>
+                      <button type="button" data-law-id="585" aria-pressed="false">第五百八十五条<small>违约金调整</small></button>
+                      <button type="button" data-law-id="620" aria-pressed="false">第六百二十条<small>标的物检验期限</small></button>
+                    </div>
+                    <div class="law-main">
+                      <div class="law-main-meta">
+                        <span>中华人民共和国民法典 · 第三编 合同</span>
+                        <span>现行有效</span>
+                      </div>
+                      <h3 data-law-title>第五百七十七条</h3>
+                      <p class="law-main-text" data-law-body>当事人一方不履行合同义务或者履行合同义务不符合约定的，应当承担<mark>继续履行、采取补救措施或者赔偿损失等违约责任</mark>。</p>
+                      <a class="text-btn" data-law-link href="laws/civil-code.html#577">在网页法规库查看原文 ↗</a>
+                    </div>
+                    <div class="law-note-pane">
+                      <div class="law-card">
+                        <span>关联最高法案例</span>
+                        <strong data-law-case-title>指导性案例 / 公报案例挂接</strong>
+                        <p data-law-case-desc>读条文时直接看对应裁判要旨，翻案例时也能一键跳回引用法条。</p>
+                        <div class="law-card-links">
+                          <a href="cases/index.html">指导案例（278 件）↗</a>
+                          <a href="gazette/index.html">公报案例（445 件）↗</a>
+                        </div>
+                      </div>
+                      <div class="law-card">
+                        <span>停靠笔记（随条文沉淀）</span>
+                        <p data-law-note>实务核对：同时主张继续履行与赔偿损失时，需区分可得利益损失的举证责任，关联案件夹「设备购销案」。</p>
+                      </div>
+                    </div>
+                  </div>
                 </div>
               </div>
-              <div class="law-card">
-                <span>停靠笔记（随条文沉淀）</span>
-                <p data-law-note>实务核对：同时主张继续履行与赔偿损失时，需区分可得利益损失的举证责任，关联案件夹「设备购销案」。</p>
-              </div>
             </div>
-          </div>
-          <div class="wb-extra-strip">
-            <span><strong>31 省地方法</strong> 按省拉取离线可查</span>
-            <span>·</span>
-            <span><strong>案件夹与期限提醒</strong> 自动算上诉与举证期</span>
-            <span>·</span>
-            <span><strong>67 类示范文本表单</strong> 填完导出规范 Word</span>
-            <span>·</span>
-            <span><strong>诉讼计算器</strong> 附公式与法条依据</span>
           </div>
         </div>
       </div>
     </section>
-
-    <!-- ============ 3. 信任与边界 ============ -->
+    <section class="files" data-slot="demo" aria-labelledby="see-files">
+      <div class="page">
+        <div class="file-row">
+          <div class="file-intro"><h2 id="see-files">下载 Word 示例</h2><p>设备购销合同 · 节选三条</p></div>
+          <button type="button" data-file="tracked" aria-label="下载 Word 示例修订稿">
+            <svg aria-hidden="true" width="48" height="54" viewBox="0 0 48 54" fill="none">
+<path d="M10 2.5h20l11.5 11.7V47q0 4.5-4.5 4.5H10q-4.5 0-4.5-4.5V7q0-4.5 4.5-4.5Z" fill="white" stroke="#C2CCDF" stroke-width="1.3"/>
+<path d="M29.8 3v7.8q0 4 4 4h7" stroke="#C2CCDF" fill="#EFF4FF" stroke-width="1.3"/>
+<g stroke="#8894A8" stroke-width="1.7" stroke-linecap="round"><path d="M13 15h9m-9 7h20"/>
+<path d="M13 29h9" stroke="#D07770"/><path d="M26 29h7m-20 7h15" stroke="#5978E2"/></g></svg><span><b>修订稿</b><small>在 Word 里逐条接受或拒绝修改</small></span><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 20 19v-4"/></svg>
+          </button>
+          <button type="button" data-file="clean" aria-label="下载 Word 示例净稿">
+            <svg aria-hidden="true" width="48" height="54" viewBox="0 0 48 54" fill="none">
+<path d="M10 2.5h20l11.5 11.7V47q0 4.5-4.5 4.5H10q-4.5 0-4.5-4.5V7q0-4.5 4.5-4.5Z" fill="white" stroke="#C2CCDF" stroke-width="1.3"/>
+<path d="M29.8 3v7.8q0 4 4 4h7" stroke="#C2CCDF" fill="#EFF4FF" stroke-width="1.3"/>
+<g stroke="#8894A8" stroke-width="1.7" stroke-linecap="round"><path d="M13 15h9m-9 7h20"/>
+<path d="M13 29h20m-20 7h11"/></g></svg><span><b>净稿</b><small>只保留定稿文字，方便通读</small></span><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 20 19v-4"/></svg>
+          </button>
+        </div>
+        <p role="status" class="file-state" hidden></p>
+      </div>
+    </section>
     <section class="sec" id="trust">
-      <div class="page">
-        <div class="sec-head">
-          <div class="sec-head-copy">
-            <span class="eyebrow">核得了 · 护得住 · 有边界</span>
-            <h2>点一下就能核对，不编胜诉率，不替你拿主意。</h2>
-          </div>
-        </div>
+      <div class="page trust-layout">
+        <div class="trust-content"><h2>发出之前，<br class="desktop">再核对一遍。</h2>
+        <div class="checks">
+          <details id="citations">
+            <summary>引用的法条，点开看原文</summary>
+            <p>审查报告把未匹配的引用标为「未核实」。匹配到原文的条款，仍需结合案情判断是否适用。</p>
+            <a href="laws/civil-code.html#620" target="_blank" rel="noopener noreferrer">查看《民法典》第六百二十条 ↗</a>
 
-        <div class="trust-grid">
-          <article class="trust-card" id="citations">
-            <div class="trust-visual" aria-hidden="true">
-              <div class="trust-row"><span class="pill pill-ok">已核实</span><small>《民法典》第六百二十条 ↗</small></div>
-              <div class="trust-row"><span class="pill pill-warn">未核实</span><small>审查报告单独标出待核对</small></div>
+
+          </details>
+          <details id="privacy" data-hero-stage>
+            <summary>桌面端发送前，先在本机化名</summary>
+            <p>可识别姓名、公司等 23 类信息，保留金额、日期和案号。发送前可以查看化名结果，按需删去敏感细节。</p>
+            <div class="mask-preview">
+              <div class="hs-mode" role="group" aria-label="化名示例">
+                <button type="button" data-hero-mode="masked" aria-pressed="true">发送前</button>
+                <button type="button" data-hero-mode="restored" aria-pressed="false">报告还原</button>
+              </div>
+              <p aria-live="polite"><b data-hero-token="company">甲公司</b>委托<b data-hero-token="person">当事人甲</b>接收货物。</p>
             </div>
-            <h3>引用可核对</h3>
-            <p>问答、起草、解读、审查中的法条引用都先回法库核过，核得上的点一下看原文；合同审查还会把查不到的单独标「未核实」。核实的是条文存在，适用性仍由你结合案情复核。</p>
-            <a class="card-link" href="laws/civil-code.html#620">打开示例条文：《民法典》第六百二十条 ↗</a>
-          </article>
-
-          <article class="trust-card" id="privacy">
-            <div class="trust-visual" aria-hidden="true">
-              <div class="trust-row"><span class="pill pill-blue">张某某 → 当事人甲</span><small>23 类发前化名</small></div>
-              <div class="trust-row"><span class="pill pill-ok">金额·日期·案号</span><small>分析所需保留</small></div>
-            </div>
-            <h3>发前先化名</h3>
-            <p>桌面端可在本机替换姓名、手机号等 23 类信息。发送前可核对替换结果。普通网页笔记和材料按账号保存在服务器上。</p>
-            <a class="card-link" href="privacy.html">查看隐私与脱敏边界说明 ↗</a>
-          </article>
-
-          <article class="trust-card" id="legal">
+            <a href="privacy.html">查看隐私政策 ↗</a>
+          </details>
+          <div id="legal">
+          <details class="library-scope" id="scope">
+            <summary>法库收录范围与更新方式</summary>
             <div class="mini-stats">
               <div class="mini-stat"><div class="num" data-count="1512">1512</div><div class="cap">部现行法规与司法解释</div></div>
               <div class="mini-stat"><div class="num" data-count="56221">56221</div><div class="cap">条法条离线可查</div></div>
             </div>
-            <h3>1512 部法规与 31 省地方法</h3>
-            <p>取自国家法律法规数据库，另内置 278 件指导性案例、445 件公报案例，全国 31 省现行地方性法规按省拉取；安装包自带 120 部最常用的基础库，已下载内容断网可查。</p>
-            <div class="card-links">
-              <a href="laws/index.html">网页法规库 ↗</a>
-              <a href="laws/updates.html">法规动态 ↗</a>
-              <a href="cases/index.html">指导案例 ↗</a>
-              <a href="gazette/index.html">公报案例 ↗</a>
-            </div>
-          </article>
-        </div>
-
-        <figure class="proof-capture">
-          <div class="proof-capture-copy">
-            <strong>真实界面截图（v0.13.5）· 审查报告头部</strong>
-            <p>每份合同审查报告顶部写明引用核实数与本机脱敏类别，核查有据可循。</p>
-            <div class="theme-toggle" role="group" aria-label="切换截图深浅主题">
-              <button type="button" data-shot-theme="light" aria-pressed="true">浅色</button>
-              <button type="button" data-shot-theme="dark" aria-pressed="false">深色</button>
-            </div>
-          </div>
-          <div class="product-shot">
-            <img src="assets/shot-masking-light.webp" data-theme-img="light" alt="审查报告头部实拍：注明引用法律依据的核实情况，以及发送前已在本机脱敏的类别与数量" width="928" height="170" loading="lazy" decoding="async" />
-            <img src="assets/shot-masking-dark.webp" data-theme-img="dark" alt="审查报告头部实拍（深色主题）" width="928" height="170" loading="lazy" decoding="async" hidden />
-          </div>
-        </figure>
-
-        <details class="library-scope" id="scope">
-          <summary>查看法规与案例收录范围、更新周期与开源对账地址</summary>
+            <p>自带 120 部最常用的基础法规、278 件指导性案例和 445 件公报案例，下载后可离线使用。</p>
           <dl>
             <div><dt>全国法规</dt><dd>1512 部现行法律、行政法规与司法解释，共 56221 条；已废止旧文本单独标注留存，方便查老案。全部全国法规语料在 <a href="https://gitee.com/chengzi_h/chinese-law-corpus" rel="noopener">Gitee 开源</a>。</dd></div>
             <div><dt>地方性法规</dt><dd>云端目录覆盖全国 31 省现行地方性法规，支持按省或整省拉取离线查阅（省份手选，不做定位）；部门规章未收录，支持自行导入 Word / PDF。</dd></div>
             <div><dt>更新方式</dt><dd>基础版随应用版本更新（约每季度一次），专业版随时在线更新；更新只覆盖官方法条，不会动你的笔记。</dd></div>
           </dl>
           <small>具体收录以应用内数据版本为准。</small>
+            <div class="library-links">
+              <a href="laws/index.html">法规库</a><a href="laws/updates.html">法规动态</a>
+              <a href="cases/index.html">指导案例</a><a href="gazette/index.html">公报案例</a>
+            </div>
+          </details>
+          </div>
+        </div>
+      </div>
+    <figure class="proof-capture">
+          <div class="proof-capture-copy">
+            <strong>合同审查工作台</strong>
+
+            <div class="theme-toggle" role="group" aria-label="切换截图深浅主题">
+              <button type="button" data-shot-theme="light" aria-pressed="true">浅色</button>
+              <button type="button" data-shot-theme="dark" aria-pressed="false">深色</button>
+            </div>
+          </div>
+          <div class="product-shot">
+            <img src="assets/shot-masking-light.webp" data-theme-img="light" alt="工作台中选择买方立场和审查偏好" width="720" height="166" loading="lazy" decoding="async" />
+            <img src="assets/shot-masking-dark.webp" data-theme-img="dark" alt="工作台中选择买方立场和审查偏好（深色主题）" width="720" height="166" loading="lazy" decoding="async" hidden />
+          </div>
+        </figure></div></section>
+
+    <section class="sec" id="get">
+      <div class="page">
+        <div class="sec-title">
+          <h2>开始使用法脉</h2>
+        </div>
+        <div class="entry-grid" data-slot="entry">
+          <div data-recommended>
+            <article class="entry-card" data-entry="web">
+              <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="16" cy="16" r="12.5"/><ellipse cx="16" cy="16" rx="5.5" ry="12.5"/><path d="M4 12h24M4 20h24"/></svg>
+              <div><h3>法脉网页版</h3><p>免安装，需要账号。<wbr>材料按账号存在法脉服务器上。</p></div>
+              <a class="secondary entry-btn" href="https://lawpulse.leisuremaking.cn/app" rel="noreferrer">打开网页版</a>
+            </article>
+          </div>
+          <button type="button" class="secondary phone" data-copy-link>复制官网链接到电脑</button>
+          <details class="desktop" data-alternatives>
+            <summary>其他版本</summary>
+            <article class="entry-card desktop" data-entry="mac">
+              <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="22" height="17" rx="2"/><path d="M5 22h22l3 4H2z"/></svg>
+              <div><h3>法脉 Mac 版 <small>v<span data-mac-version>0.13.5</span> · 约 162 MB</small></h3>
+                <p>仅适用于 Apple 芯片 · macOS 11 及以上</p>
+                <p data-chip-tip id="chip-tip">从苹果菜单打开「关于本机」，确认芯片为 Apple M 系列。Intel 机型请用网页版。</p>
+              </div>
+              <button class="secondary entry-btn" type="button" hidden data-confirm-chip aria-controls="chip-tip">核对 Mac 芯片</button>
+              <a class="secondary entry-btn" href="https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/download/LawPulse-0.13.5-arm64.dmg" data-download>下载 Mac 版</a>
+            </article>
+            <article class="entry-card desktop" data-entry="win">
+              <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="26" height="18" rx="2"/><path d="M16 23v5m-6 0h12M3 18h26"/></svg>
+              <div><h3>法脉 Windows 版</h3><p>Windows 10 / 11 · x64　日常使用建议选正式版。</p></div>
+              <a class="secondary entry-btn" href="windows.html" data-win-guide>选择 Windows 版本</a>
+            </article>
+          </details>
+        </div>
+        <p class="get-help">桌面材料默认保存在本机。在线 AI 需发送相关内容。<a href="privacy.html">了解详情</a></p>
+        <p class="get-help">免登录查阅　<a href="laws/index.html">法规库</a>　<a href="cases/index.html">指导案例</a>　<a href="gazette/index.html">公报案例</a></p>
+      </div>
+    </section>
+
+    <section class="sec" id="pricing" data-slot="pricing">
+      <div class="page">
+        <div class="sec-title"><h2>价格</h2></div>
+        <div class="pricing-grid">
+          <article class="plan-card">
+            <h3>基础版</h3>
+            <p class="amount">免费</p>
+            <p>离线查法规、记笔记、管理案件和导出文件。</p>
+            <a class="secondary pricing-download" href="#get">选择使用方式</a>
+          </article>
+          <article class="plan-card">
+            <div class="plan-head">
+              <h3>AI 专业版</h3>
+              <fieldset class="license-options">
+                <legend class="sr-only">选择订阅周期</legend>
+                <label class="license-option selected" data-plan="month" data-plan-label="¥39" data-plan-note="/ 月"><input type="radio" name="lawpulse-license" checked />月付</label>
+                <label class="license-option" data-plan="year" data-plan-label="¥299" data-plan-note="/ 年"><input type="radio" name="lawpulse-license" />年付</label>
+              </fieldset>
+            </div>
+            <p class="amount" aria-live="polite"><span data-plan-name>¥39</span> <small data-plan-detail>/ 月</small></p>
+            <p>AI 审合同、写文书、答疑。每月 200 点，不自动续费。</p>
+            <a class="primary" href="https://lawpulse.leisuremaking.cn/pay">订阅与加量包<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+          </article>
+        </div>
+        <details class="subscription-rules">
+          <summary>体验点数、计费与退款</summary>
+          <p>未绑定订阅的账号注册或登录后自动获得 30 点，每个账号一次，14 天有效。电脑和网页共用额度。</p>
+          <p>法库问答、段落改写、案情检索和截图识字每次 1 点，文书解读、卷宗归纳 2 点，起草文书 4 点，普通合同审查 8 点。超长材料另计，深度档 3 倍。任务失败未交付不扣点。</p>
+          <p>月付 ¥39，年付 ¥299，每月额度当月有效。订阅用户可另购 ¥19 / 100 点的加量包，有效期一年。订阅后 14 天内可全额退款。</p>
+          <p>2026 年 12 月 31 日前，桌面端免收 AI 功能使用费，法脉模型仍按点计量。自配模型的费用由对应服务商收取。</p>
         </details>
       </div>
     </section>
 
-    <!-- ============ 4. 价格 ============ -->
-    <section class="sec sec-band" id="pricing">
-      <div class="page">
-        <div class="sec-title">
-          <span class="eyebrow">定价透明</span>
-          <h2>日常检索与笔记永久免费，AI 能力按需订阅。</h2>
-        </div>
-
-        <div class="pricing-grid">
-          <article class="plan-card">
-            <div class="plan-head">
-              <h3>基础版</h3>
-              <span class="badge badge-free">永久免费</span>
-            </div>
-            <div class="free-price">
-              <strong>¥0</strong>
-              <span>无需注册 · 永久不锁</span>
-            </div>
-            <ul class="plan-list">
-              <li>自带 120 部基础法规与 723 件指导/公报案例，云端 1512 部现行全国法规及 31 省地方法按需上架（当前不限数量；免费档 50 部的上限自 AI 免费期结束后生效，已上架的不收走）</li>
-              <li>三栏阅读、划词笔记、高亮与案件夹期限提醒</li>
-              <li>67 类官方示范文本表单、诉讼计算器与 Word / PDF 导出</li>
-              <li>本机 23 类敏感信息脱敏、启动自动快照（保留 7 份）、加密备份与季度法规更新</li>
-            </ul>
-            <div class="plan-spacer">
-              <a class="secondary pricing-download" href="https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/download/LawPulse-0.13.5-arm64.dmg" data-download>免费下载基础版</a>
-            </div>
-          </article>
-
-          <article class="plan-card featured">
-            <div class="plan-head">
-              <h3>AI 专业版</h3>
-              <span class="badge">首发价 · 12 月 31 日前免费用</span>
-            </div>
-
-            <fieldset class="license-options">
-              <legend class="sr-only">选择订阅周期</legend>
-              <label class="license-option selected" data-plan="month" data-plan-label="月付" data-plan-note="每月 200 点，不自动续费。">
-                <div class="license-option-top"><input type="radio" name="lawpulse-license" checked /><span>月付</span></div>
-                <div class="license-option-price"><span>¥</span><strong>39</strong><small>/ 月</small></div>
-              </label>
-              <label class="license-option" data-plan="year" data-plan-label="年付" data-plan-note="折合 ¥24.92 / 月，每月 200 点，不自动续费。">
-                <div class="license-option-top"><input type="radio" name="lawpulse-license" /><span>年付</span><i class="save-badge">省 36%</i></div>
-                <div class="license-option-price"><span>¥</span><strong>299</strong><small>/ 年</small></div>
-              </label>
-            </fieldset>
-
-            <div class="license-rule" aria-live="polite">
-              <span data-plan-name>月付</span>
-              <p data-plan-detail>每月 200 点，不自动续费。</p>
-            </div>
-
-            <div class="credit-summary">
-              <strong>内置 200 点 / 月 · 开箱即用</strong>
-              <p>含合同审查、文书起草、法库问答、文书解读、案头不限数量、整省上架与法规随时在线更新。200 点约够审 25 份合同或起草 50 篇文书，开工前先报预估、实扣不高于预估。</p>
-            </div>
-
-            <div class="credit-extras">
-              <div><strong>新用户体验</strong><span>未绑定订阅的账号注册或登录后自动获得 30 点，每个账号一次，14 天有效</span></div>
-              <div><strong>订阅用户加量包</strong><span>¥19 / 100 点（一年有效）</span></div>
-            </div>
-
-            <div class="plan-spacer">
-              <a class="primary pricing-download" href="https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/download/LawPulse-0.13.5-arm64.dmg" data-download>下载法脉，开始体验 ↓</a>
-              <a class="plan-alt-link" href="https://lawpulse.leisuremaking.cn/pay">已安装或想先购码？前往网页购买订阅 / 加量包 →</a>
-            </div>
-
-            <details class="subscription-rules">
-              <summary>查看计点明细、自备密钥与退款规则</summary>
-              <ul>
-                <li>计点标准：法库问答 1 点、段落改写 1 点、案情检索 / 截图识字 1 点、文书解读 / 卷宗归纳 2 点、文书起草 4 点、合同审查 8 点（超长材料另计，深度档 3 倍）；任务失败未交付不扣点，实扣不高于预估。</li>
-                <li>订阅额度当月有效、不结转；加量包有效期一年，超额后主动购买，不自动扣费。</li>
-                <li>下载后在「设置 → AI 与订阅」内使用支付宝购买，也可在<a href="https://lawpulse.leisuremaking.cn/pay">网页购买页</a>购买订阅，14 天内可全额退款；如已有自有模型密钥，可在「高级」中配置。</li>
-              </ul>
-            </details>
-            <small class="subscription-note">2026 年 12 月 31 日前，桌面端免收 AI 功能使用费，使用法脉模型仍会消耗点数。订阅后 14 天内可申请全额退款。</small>
-          </article>
-        </div>
-
-        <p class="fee-footnote"><strong>律所版（规划中）</strong>：支持所级授权与私有模型部署，联系微信 <strong>chengyue-wish</strong>（备注「律所」）。</p>
-      </div>
-    </section>
-
-    <!-- ============ 5. 常见问题 + 版本提示条 + 收尾下载 ============ -->
-    <section class="sec" id="faq">
+    <section class="sec" id="faq" data-slot="footer">
       <div class="page">
         <div class="faq-layout">
-          <div class="sec-title">
-            <span class="eyebrow">用之前先问清楚</span>
-            <h2>常见问题</h2>
-            <p>关于收费、离线使用、隐私边界与系统支持的核心说明。</p>
-          </div>
-
+          <div class="sec-title"><h2>常见问题</h2></div>
           <div class="faq-list">
-            <details>
-              <summary>AI 免费期、30 点体验和 ¥39 订阅是什么关系？</summary>
-              <div><p>2026 年 12 月 31 日前，桌面端免收 AI 功能使用费。免费期结束前至少提前 14 天在应用内通知。法脉模型按点计量，使用自己的密钥时由服务商收费。订阅现已开放（月付 ¥39 或年付 ¥299，每月 200 点，未绑定订阅的账号首次登录自动获得 30 点体验额度，14 天有效）：订阅内置额度，不用自己申请和配置密钥；下载后在「设置 → AI 与订阅」内使用支付宝购买（也可前往<a href="https://lawpulse.leisuremaking.cn/pay">网页购买页</a>购买订阅），14 天内可自助全额退款。桌面端也可在模型菜单点「使用自己的密钥」，选择服务商并填写密钥。</p></div>
-            </details>
-            <details>
-              <summary>开始收费后笔记会被锁住吗？断网能用吗？</summary>
-              <div><p>不会锁。已下载的法规、案例、笔记、案件夹、计算器、示范文本表单与导出永久免费，断网照常使用，免费档案头超额也只读不删；应用每日启动自动保留最近 7 份本地快照，并支持加密备份导出。付费墙只涉及 AI 能力、不限案头数量与法规实时在线更新。</p></div>
-            </details>
-            <details>
-              <summary>材料会发给谁？法脉服务器会保存我的合同吗？</summary>
-              <div><p><strong>客户端</strong>：合同、笔记与案件夹默认保存在本机。开启笔记同步后，所有未删除的笔记加密同步。案件和材料需单独选择。<strong>网页版</strong>：浏览器里没有本地库，材料按账号存在法脉服务器上（明文、分库隔离，别的账号读不到），所以它要求先登录；保密要求极高的材料建议用客户端。两端的 AI 都一样：使用订阅额度时，材料在化名后经不落盘、不留副本的通道转发给所选模型厂商；使用自有密钥时由你的电脑直连。<a href="privacy.html">完整口径见隐私政策第四节</a>。</p></div>
-            </details>
-            <details id="privacy-limits">
-              <summary>本机化名有哪些边界？图片印章怎么处理？</summary>
-              <div><p>自动识别覆盖姓名、身份证号、手机号、公司名、账号等 23 类信息，但仍可能遗漏，首次发送会展示预览，也可在设置中开启「发送前让我过目」。金额、日期、案号刻意保留以供分析；图片内容无法文本替换，发送前界面会圈出疑似公章区域供你手动涂黑；导出的 Word 建议对外发送前再核查修订与批注。</p></div>
-            </details>
-            <details>
-              <summary>支持哪些系统？Windows 安装提示「未知发布者」怎么办？</summary>
-              <div><p>Mac 版支持 Apple 芯片（M 系列，macOS 11 及以上），Intel Mac 暂未提供；Windows 版支持 64 位 Windows 10 / 11。Windows 安装包暂未做商业代码签名，新版为公开测试版，安装前请核对文件来源并备份资料；<a href="windows.html" data-win-guide>查看图文步骤</a>。</p></div>
-            </details>
+            <details><summary>试用示例需要上传合同吗？</summary><div><p>不需要。页面用虚构条款演示，编辑和生成文件都在浏览器内完成，刷新后重置。请勿填写真实案情。</p></div></details>
+            <details><summary>如何审自己的合同？</summary><div><p>登录网页版或打开桌面端，添加合同，说明审查立场。核对意见并采用审查稿后，勾选修改，可分别导出 Word 修订稿和净稿。</p></div></details>
+            <details><summary>停止订阅后，笔记还能用吗？</summary><div><p>可以。桌面端已下载的法规、案例、笔记、案件夹和导出可离线使用，基础功能永久免费。</p></div></details>
+            <details><summary>合同材料会保存在哪里？</summary><div><p>桌面端默认保存在本机，登录不会自动上传已有资料。笔记、案件和材料按你的选择同步。网页版材料按账号存放在法脉服务器上。使用在线 AI 会把相关内容发送给模型服务商。 <a href="privacy.html">查看隐私政策</a></p></div></details>
+            <details id="privacy-limits"><summary>化名会处理图片上的印章吗？</summary><div><p>文字化名无法替换图片内容。发送前请检查提醒的区域，手动涂黑需要遮盖的印章。</p></div></details>
+            <details><summary>Windows 提示「未知发布者」怎么办？</summary><div><p>安装包尚未签名，请先核对来源并备份资料。无法确认来源时，请取消安装，使用网页版。 <a href="windows.html" data-win-guide data-slot="entry">查看安装指引</a></p></div></details>
           </div>
         </div>
-
         <div class="updates-wrap" id="updates">
           <div class="updates-card" data-updates-version="0.13.5">
             <div class="updates-head">
               <div class="updates-summary-row">
                 <span class="updates-ver">最近更新 · v0.13.5</span>
                 <time>2026-12-29</time>
-                <span>应用内更新，免登录试改合同条款</span>
               </div>
               <div class="updates-links">
                 <a href="changelog.html#agent-update">旧版助手无法发送？</a>
                 <a href="changelog.html">完整更新日志 ↗</a>
-                <a href="feed.xml" rel="alternate">RSS</a>
+                <a href="https://lawpulse.leisuremaking.cn/feed.xml" rel="alternate">RSS</a>
               </div>
             </div>
             <details class="updates-more">
               <summary>展开本版 3 条要点</summary>
               <ul>
-                <li><strong>应用内更新</strong>。0.13.4 及更早的版本需先手动安装一次新版。此后可在「设置」检查更新。Mac 可在应用内下载，确认后重启更新。Windows 公开测试版可在应用内下载并打开安装程序，仍需确认安装。</li>
-                <li><strong>免登录看示例</strong>。桌面工作台和网页登录页可试改三条采购合同条款，复制建议不扣点。</li>
-                <li><strong>使用自己的密钥</strong>。在桌面工作台打开输入框下方的模型菜单，点「使用自己的密钥」即可选择服务商。</li>
+                <li><strong>应用内更新</strong>。旧版需先手动安装一次新版，之后可在「设置」检查更新。</li>
+                <li><strong>免登录试改</strong>。在桌面工作台和网页登录页试改三条采购合同条款，复制建议不扣点。</li>
+                <li><strong>自选模型服务</strong>。在桌面工作台输入框下方打开模型菜单，点「使用自己的密钥」。</li>
               </ul>
             </details>
           </div>
         </div>
 
-        <div class="closing-wrap" id="download-end">
-          <div class="final-download">
-            <div>
-              <span class="eyebrow">法脉 LawPulse · v0.13.5</span>
-              <h2>下载法脉，交付能直接改的成稿。</h2>
-              <p>无需注册，基础功能永久免费，未绑定订阅的账号首次登录可体验 30 点，14 天有效。</p>
-            </div>
-            <div class="final-actions">
-              <a class="primary" href="https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/download/LawPulse-0.13.5-arm64.dmg" data-download>下载 Mac 版（Apple 芯片）</a>
-              <a class="secondary" href="https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/preview/LawPulse-0.13.5-x64.exe" data-download-win>下载 Windows 公开测试版</a>
-            </div>
-            <div class="final-hints">
-              <span data-win-hint>Windows 版暂未做代码签名，首次运行会提示未知发布者；<a href="windows.html" data-win-guide>查看安装说明</a>。</span>
-              <span>法规语料 <a href="https://gitee.com/chengzi_h/chinese-law-corpus" rel="noopener">Gitee 开源</a> · 用户交流群：微信 <strong>chengyue-wish</strong></span>
-            </div>
-          </div>
-        </div>
       </div>
     </section>
+    <div id="download-end" data-slot="footer" class="closing-wrap">
+      <a href="#workbench">免注册试用示例<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+      <a href="#get">选择使用方式<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+    </div>
   </main>
 
-  <footer>
+  <footer data-slot="footer">
     <div class="page footer-inner">
-      <a href="#top" class="brand"><img class="brand-mark" src="assets/icon.png" alt="法脉标志" width="22" height="22" />法脉<span>LawPulse</span></a>
-      <a href="laws/index.html">法规库</a>
-      <a href="laws/updates.html">法规动态</a>
-      <a href="cases/index.html">指导案例</a>
-      <a href="gazette/index.html">公报案例</a>
-      <a href="blog/index.html">实务教程</a>
-      <a href="https://lawpulse.leisuremaking.cn/app">网页版工作台</a>
-      <a href="https://lawpulse.leisuremaking.cn/pay">网页订阅</a>
-      <a href="changelog.html">更新日志</a>
-      <a href="privacy.html">隐私政策</a>
-      <a href="terms.html">用户协议</a>
-      <a href="windows.html" data-win-guide>Windows 安装</a>
-      <a href="https://github.com/lttxzmj/lawpulse-feedback/issues" rel="noopener">反馈</a>
-      <span>页内演示均为虚构示例 · 不构成法律意见</span>
+      <a href="#top" class="brand"><img class="brand-mark" src="assets/logo.svg" alt="法脉" width="86" height="30"></a>
+      <div><strong>法律资源</strong><a href="laws/index.html">法规库</a><a href="laws/updates.html">法规动态</a><a href="cases/index.html">指导案例</a><a href="gazette/index.html">公报案例</a></div>
+      <div><strong>使用法脉</strong><a href="https://lawpulse.leisuremaking.cn/app" rel="noreferrer">网页版工作台</a><a href="windows.html" data-win-guide>Windows 安装</a><a href="blog/index.html">实务教程</a><a href="https://lawpulse.leisuremaking.cn/pay">网页订阅</a></div>
+      <div><strong>支持</strong><a href="changelog.html">更新日志</a><a href="privacy.html">隐私政策</a><a href="terms.html">用户协议</a><a href="https://github.com/lttxzmj/lawpulse-feedback/issues" rel="noopener">反馈</a></div>
+      <small>微信 chengyue-wish</small><small>示例均为虚构，不构成法律意见。</small>
     </div>
   </footer>
 
   <div class="toast" role="status" aria-live="polite" data-toast></div>
 
+  <script src="assets/contract-sample-v1.js?v=5"></script>
+  <script defer src="assets/platform.js"></script>
+  <script defer src="assets/download-click-v1.js?v=4"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -1100,34 +1317,50 @@ footer{border-top:1px solid var(--line);margin-top:44px}
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "AI 免费期、30 点体验和 39 元订阅是什么关系？",
+            "name": "试用示例需要上传合同吗？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "2026 年 12 月 31 日前，桌面端免收 AI 功能使用费。免费期结束前至少提前 14 天在应用内通知。法脉模型按点计量，自配服务的费用由服务商收取。订阅现已开放购买：月付 39 元或年付 299 元，每月 200 点，未绑定订阅的账号首次登录自动获得 30 点体验额度，14 天有效，加量包 19 元/100 点；订阅后额度内置，无需自己配置密钥。下载后在「设置 → AI 与订阅」内使用支付宝购买（也可在 https://lawpulse.leisuremaking.cn/pay 购买订阅），14 天内可自助全额退款；也支持在「高级」中配置自有密钥。"
+              "text": "不需要。页面用虚构条款演示，编辑和生成文件都在浏览器内完成，刷新后重置。请勿填写真实案情。"
             }
           },
           {
             "@type": "Question",
-            "name": "开始收费后笔记会被锁住吗？断网能用吗？",
+            "name": "如何审自己的合同？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "不会锁。法律库浏览、全文检索、笔记、案件夹、计算器、示范文本表单与导出永久免费，已下载的法规断网可用。AI 功能和在线法规更新需要联网。"
+              "text": "登录网页版或打开桌面端，添加合同，说明审查立场。核对意见并采用审查稿后，勾选修改，可分别导出 Word 修订稿和净稿。"
             }
           },
           {
             "@type": "Question",
-            "name": "材料会发给谁？法脉服务器会保存我的合同吗？",
+            "name": "停止订阅后，笔记还能用吗？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "客户端：合同、笔记与案件夹默认保存在本机。开启笔记同步后，所有未删除的笔记加密同步。案件和材料需单独选择。网页版：材料按账号存在法脉服务器上（明文、分库隔离，别的账号读不到），因此要求先登录；保密要求极高的材料建议用客户端。两端的 AI 一样：使用订阅额度时材料化名后经不落盘、不留副本的通道转发给模型厂商，使用自有密钥时由你的电脑直连。"
+              "text": "可以。桌面端已下载的法规、案例、笔记、案件夹和导出可离线使用，基础功能永久免费。"
             }
           },
           {
             "@type": "Question",
-            "name": "支持哪些系统？Windows 安装提示未知发布者怎么办？",
+            "name": "合同材料会保存在哪里？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "macOS 版支持 Apple Silicon（M 系列芯片，macOS 11 及以上），Intel Mac 暂未提供；Windows 版支持 64 位 Windows 10 / 11。Windows 安装包暂未做代码签名，新版为公开测试版，安装前请备份资料并核对文件来源。"
+              "text": "桌面端默认保存在本机，登录不会自动上传已有资料。笔记、案件和材料按你的选择同步。网页版材料按账号存放在法脉服务器上。使用在线 AI 会把相关内容发送给模型服务商。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "化名会处理图片上的印章吗？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "文字化名无法替换图片内容。发送前请检查提醒的区域，手动涂黑需要遮盖的印章。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Windows 提示「未知发布者」怎么办？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "安装包尚未签名，请先核对来源并备份资料。无法确认来源时，请取消安装，使用网页版。"
             }
           }
         ]
@@ -1136,76 +1369,30 @@ footer{border-top:1px solid var(--line);margin-top:44px}
   }
   </script>
 
-  <script>
+<script>
     (function () {
       // 发新版本时由 stamp-landing 盖章：下载链接与版本号自动同步。
       var RELEASE = {
         version: "0.13.5",
         macSize: "约 162 MB",
-        winSize: "约 132 MB",
         macReq: "macOS 11 及以上（Apple 芯片）",
-        winReq: "Windows 10 / 11（64 位）",
         url: "https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/download/LawPulse-0.13.5-arm64.dmg",
-        winUrl: "https://lawpulse-data-1256098921.cos.ap-beijing.myqcloud.com/preview/LawPulse-0.13.5-x64.exe",
       };
 
       // 渠道归因：把 URL 中的 ?from= 续传到下载直链与 Windows 指引页（不种 cookie）。
-      var fromMatch = location.search.match(/[?&]from=([a-z0-9-]{1,24})/);
-      var channel = fromMatch ? fromMatch[1] : "site";
+      var sources = new URLSearchParams(location.search).getAll("from");
+      var channel = sources.length === 1 && /^(site|appinn|v2ex|blog|law-pages|law-updates|case-pages|gazette|llms|app-update|win-guide)$/.test(sources[0])
+        ? sources[0] : sources.length ? "other" : "site";
       RELEASE.url += "?from=" + channel;
-      RELEASE.winUrl += "?from=" + channel;
-
-      var isWindows = /Windows/i.test(navigator.userAgent);
-
+      var winGuide = "windows.html?from=" + channel;
       document.querySelectorAll("[data-download]").forEach(function (node) { node.href = RELEASE.url; });
-      document.querySelectorAll("[data-download-win]").forEach(function (node) {
-        node.href = RELEASE.winUrl;
-        node.addEventListener("click", function () {
-          document.querySelectorAll("[data-win-hint]").forEach(function (hint) {
-            hint.innerHTML = '正在下载公开测试版。安装前请备份资料，<a href="windows.html' + (fromMatch ? "?from=" + channel : "") + '" data-win-guide>查看安装说明</a>。';
-          });
-        });
+      document.querySelectorAll("[data-win-guide]").forEach(function (node) { node.href = winGuide; });
+      document.querySelector("[data-options]").addEventListener("click", function () {
+        document.querySelector("[data-alternatives]").open = true;
       });
-
-      // 旧版共用更新清单。更新入口只到版本选择页，不能让普通下载按钮直达测试包。
-      var winGuide = "windows.html" + (fromMatch ? "?from=" + channel : "");
-      if (isWindows) {
-        document.querySelectorAll(".hero-download").forEach(function (node) {
-          node.href = winGuide;
-          var label = node.querySelector("[data-download-label]");
-          if (label) { label.textContent = "选择 Windows 版本"; }
-        });
-        document.querySelectorAll(".nav-download, .pricing-download").forEach(function (node) {
-          node.href = winGuide;
-          node.textContent = "选择 Windows 版本";
-        });
-        document.querySelectorAll("[data-alt-download]").forEach(function (node) {
-          node.href = RELEASE.url;
-          node.textContent = "下载 Mac 版（Apple 芯片）";
-        });
-        document.querySelectorAll(".final-download [data-download]").forEach(function (node) {
-          node.classList.remove("primary"); node.classList.add("secondary");
-        });
-        document.querySelectorAll(".final-download [data-download-win]").forEach(function (node) {
-          node.classList.remove("secondary"); node.classList.add("primary");
-        });
-        // 三端入口：突出访客自己的那一张卡（链接不动，三张卡各认各的平台）。
-        document.querySelectorAll("[data-entry]").forEach(function (card) {
-          card.classList.toggle("featured", card.dataset.entry === "win");
-        });
+      function track(action, slot) {
+        if (window.lawpulseFlow) window.lawpulseFlow(action, slot || "demo");
       }
-
-      if (fromMatch) {
-        document.querySelectorAll("[data-win-guide]").forEach(function (node) {
-          node.href = "windows.html?from=" + channel;
-        });
-      }
-
-      document.querySelectorAll("[data-release-line]").forEach(function (node) {
-        var req = isWindows ? "公开测试 · " + RELEASE.winReq : RELEASE.macReq;
-        var size = isWindows ? RELEASE.winSize : RELEASE.macSize;
-        node.textContent = "v" + RELEASE.version + " · " + size + " · " + req;
-      });
 
       // ---- 轻提示 + 移动端复制电脑端访问链接 ----
       var toastNode = document.querySelector("[data-toast]");
@@ -1219,16 +1406,17 @@ footer{border-top:1px solid var(--line);margin-top:44px}
       }
       document.querySelectorAll("[data-copy-link]").forEach(function (btn) {
         btn.addEventListener("click", function () {
-          var targetUrl = "https://lawpulse.leisuremaking.cn/" + (fromMatch ? "?from=" + channel : "");
-          if (navigator.clipboard && navigator.clipboard.writeText) {
-            navigator.clipboard.writeText(targetUrl).then(function () {
-              showToast("已复制官网链接，发到电脑浏览器打开即可下载");
-            }, function () {
-              showToast("请复制浏览器地址栏链接到电脑打开");
-            });
-          } else {
-            showToast("请复制浏览器地址栏链接到电脑打开");
+          var slot = btn.closest("[data-slot]").dataset.slot;
+          var targetUrl = btn.dataset.continueUrl || "https://lawpulse.leisuremaking.cn/" + (channel === "site" ? "" : "?from=" + channel) + "#get";
+          function fallback() {
+            track("copy_fail", slot);
+            window.prompt("无法自动复制。请手动复制链接，在电脑浏览器打开。", targetUrl);
           }
+          if (!navigator.clipboard || !navigator.clipboard.writeText) { fallback(); return; }
+          navigator.clipboard.writeText(targetUrl).then(function () {
+            track("copy", slot);
+            showToast("已复制官网链接，在电脑浏览器打开即可选版本");
+          }, fallback);
         });
       });
 
@@ -1236,21 +1424,24 @@ footer{border-top:1px solid var(--line);margin-top:44px}
       var menuButton = document.querySelector(".menu-button");
       var homeNav = document.getElementById("home-navigation");
       if (menuButton && homeNav) {
+        document.addEventListener("pointerdown", event=>{if(homeNav.classList.contains("open")&&!event.target.closest("#home-navigation,.menu-button")) closeNav()});
         function closeNav() {
           homeNav.classList.remove("open");
           menuButton.setAttribute("aria-expanded", "false");
           menuButton.textContent = "菜单";
+          menuButton.setAttribute("aria-label","展开导航");
         }
         menuButton.addEventListener("click", function () {
           var open = homeNav.classList.toggle("open");
+          menuButton.setAttribute("aria-label",open?"关闭导航":"展开导航");
           menuButton.setAttribute("aria-expanded", String(open));
           menuButton.textContent = open ? "关闭" : "菜单";
         });
         homeNav.addEventListener("click", function (e) {
-          if (e.target.tagName === "A") { closeNav(); }
+          if (e.target.closest("a,button")) { closeNav(); }
         });
         window.addEventListener("keydown", function (e) {
-          if (e.key === "Escape") { closeNav(); }
+          if (e.key === "Escape" && homeNav.classList.contains("open")) { closeNav(); menuButton.focus(); }
         });
       }
 
@@ -1270,39 +1461,78 @@ footer{border-top:1px solid var(--line);margin-top:44px}
         sections.forEach(function (s) { spy.observe(s); });
       }
 
-      // ---- Hero 化名/还原交互切换 ----
-      var heroStage = document.querySelector("[data-hero-stage]");
-      if (heroStage) {
-        var heroBtns = heroStage.querySelectorAll("[data-hero-mode]");
-        var personNode = heroStage.querySelector('[data-hero-token="person"]');
-        var companyNode = heroStage.querySelector('[data-hero-token="company"]');
-        var stageTag = heroStage.querySelector("[data-hero-stage-tag]");
-        var shieldNode = heroStage.querySelector("[data-hero-shield]");
-        heroBtns.forEach(function (btn) {
-          btn.addEventListener("click", function () {
-            var masked = btn.dataset.heroMode === "masked";
-            heroBtns.forEach(function (b) { b.setAttribute("aria-pressed", String(b === btn)); });
-            personNode.textContent = masked ? "当事人甲" : "张某某";
-            companyNode.textContent = masked ? "甲公司" : "星海机电有限公司";
-            personNode.className = "hs-token " + (masked ? "masked" : "real");
-            companyNode.className = "hs-token " + (masked ? "masked" : "real");
-            stageTag.textContent = masked ? "发出给模型前的脱敏文本" : "报告已自动还原实名";
-            shieldNode.innerHTML = masked
-              ? "<strong>已在本机替换 2 处敏感信息，原名未发出</strong><span>金额、日期保留</span>"
-              : "<strong>发前已本机化名：姓名 1 处 · 公司名 1 处</strong><span>金额、日期保留</span>";
-          });
-        });
-      }
+      // 预览切换不改条款、不计下载。
+      var sheet = document.querySelector("[data-sheet]");
+      var modes = sheet.querySelectorAll("[data-paper-mode]");
+      modes.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          if (btn.getAttribute("aria-pressed") === "true") return;
+          var clean = btn.dataset.paperMode === "clean";
+          modes.forEach(function (b) { b.setAttribute("aria-pressed", String(b === btn)); });
+          sheet.classList.toggle("is-clean", clean);
 
-      // ---- 核心工作台 3-Tab 切换 ----
+          track("switch", "hero");
+        });
+      });
+      var maskModes = document.querySelectorAll("[data-hero-mode]");
+      maskModes.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          if (btn.getAttribute("aria-pressed") === "true") return;
+          var masked = btn.dataset.heroMode === "masked";
+          maskModes.forEach(function (b) { b.setAttribute("aria-pressed", String(b === btn)); });
+          document.querySelector('[data-hero-token="person"]').textContent = masked ? "当事人甲" : "张某某";
+          document.querySelector('[data-hero-token="company"]').textContent = masked ? "甲公司" : "星海机电有限公司";
+          track("mask", "demo");
+        });
+      });
+
       var wbTabs = document.querySelectorAll("[data-wb-tab]");
       var wbPanels = document.querySelectorAll("[data-wb-panel]");
-      wbTabs.forEach(function (tab) {
-        tab.addEventListener("click", function () {
-          var target = tab.dataset.wbTab;
-          wbTabs.forEach(function (t) { t.setAttribute("aria-selected", String(t === tab)); });
-          wbPanels.forEach(function (p) { p.hidden = p.dataset.wbPanel !== target; });
+      function expandDemo(full, direct) {
+        sheet.classList.toggle("direct", !!direct);
+        sheet.classList.toggle("expanded", full);
+        sheet.querySelector(".filebar").hidden = full;
+        sheet.querySelector("[data-quick]").hidden = full;
+        sheet.querySelector("[data-explore]").hidden = full || !sheet.querySelector("[data-quick-form]").hidden;
+        sheet.querySelector("[data-complete]").hidden = !full;
+      }
+      function activate(target) {
+        document.querySelector("#work-demo h2").textContent = {
+          review:"试改一份合同",draft:"试改一段诉状",laws:"查看条文和笔记"
+        }[target];
+        wbTabs.forEach(function (t) {
+          t.setAttribute("aria-selected", String(t.dataset.wbTab === target));
+          t.tabIndex = t.dataset.wbTab === target ? 0 : -1;
         });
+        wbPanels.forEach(function (p) { p.hidden = p.dataset.wbPanel !== target; });
+      }
+      wbTabs.forEach(function (tab, index) {
+        tab.addEventListener("click", function () { activate(tab.dataset.wbTab); track(tab.dataset.wbTab); });
+        tab.addEventListener("keydown", function (e) {
+          var dest = { ArrowRight: (index + 1) % 3, ArrowLeft: (index + 2) % 3, Home: 0, End: 2 }[e.key];
+          if (typeof dest !== "number") return;
+          e.preventDefault();
+          wbTabs[dest].focus();
+          wbTabs[dest].click();
+        });
+      });
+      function showSample() {
+        if (sheet.classList.contains("expanded")) sheet.querySelector("[data-return]").click();
+        activate("review");
+      }
+      function showDemo() {
+        var linked = document.getElementById(location.hash.slice(1));
+        if (linked && linked.matches("details")) linked.open = true;
+        if (location.hash === "#demo-laws") {
+          expandDemo(true);
+          activate("laws");
+          document.getElementById("workbench").scrollIntoView({behavior:"instant"});
+        } else if (location.hash === "#workbench") showSample();
+      }
+      activate("review");
+      window.addEventListener("hashchange", showDemo);
+      document.querySelectorAll('a[href="#workbench"]').forEach(function (a) {
+        a.addEventListener("click", showSample);
       });
 
       // ---- Tab 2：写文书逐段改写交互 ----
@@ -1339,6 +1569,7 @@ footer{border-top:1px solid var(--line);margin-top:44px}
         }
         modeBtns.forEach(function (btn) {
           btn.addEventListener("click", function () {
+            track("draft");
             mode = btn.dataset.draftMode;
             applied = false;
             statusNode.textContent = "";
@@ -1347,11 +1578,13 @@ footer{border-top:1px solid var(--line);margin-top:44px}
           });
         });
         applyBtn.addEventListener("click", function () {
+          track("apply");
           applied = true;
           statusNode.textContent = "已落稿到第 2 段；随时可撤销恢复原稿。";
           sync();
         });
         undoBtn.addEventListener("click", function () {
+          track("undo");
           applied = false;
           statusNode.textContent = "已撤销，恢复原稿。";
           sync();
@@ -1391,6 +1624,7 @@ footer{border-top:1px solid var(--line);margin-top:44px}
         var btns = panel.querySelectorAll("[data-law-id]");
         btns.forEach(function (btn) {
           btn.addEventListener("click", function () {
+            track("laws");
             var item = DATA[btn.dataset.lawId];
             if (!item) { return; }
             btns.forEach(function (b) { b.setAttribute("aria-pressed", String(b === btn)); });
@@ -1419,6 +1653,7 @@ footer{border-top:1px solid var(--line);margin-top:44px}
       document.querySelectorAll(".license-option").forEach(function (option) {
         var input = option.querySelector("input");
         input.addEventListener("change", function () {
+          track("pricing", "pricing");
           document.querySelectorAll(".license-option").forEach(function (o) { o.classList.toggle("selected", o === option); });
           document.querySelector("[data-plan-name]").textContent = option.dataset.planLabel;
           document.querySelector("[data-plan-detail]").textContent = option.dataset.planNote;
@@ -1436,16 +1671,18 @@ footer{border-top:1px solid var(--line);margin-top:44px}
         return (crc ^ 0xffffffff) >>> 0;
       }
       function xmlEscape(s) {
-        return String(s).replace(/[&<>"']/g, function (c) {
+        return String(s).replace(/\r\n?/g, "\n")
+          .replace(/[^\t\n\u0020-\ud7ff\ue000-\ufffd\u{10000}-\u{10ffff}]/gu, "\ufffd")
+          .replace(/[&<>"']/g, function (c) {
           return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&apos;" }[c];
         });
       }
-      function makeSampleDocx(title, paragraphs) {
+      function makeSampleDocx(title, paragraphs, customXml) {
         var files = {
           "[Content_Types].xml": '<?xml version="1.0" encoding="UTF-8"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>',
           "_rels/.rels": '<?xml version="1.0" encoding="UTF-8"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>',
-          "word/document.xml": '<?xml version="1.0" encoding="UTF-8"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body>' + [title, "虚构材料，仅用于法脉官网演示。"].concat(paragraphs).map(function (p, i) {
-            return '<w:p><w:pPr><w:spacing w:after="180"/>' + (i === 0 ? '<w:jc w:val="center"/>' : "") + '</w:pPr><w:r><w:rPr><w:rFonts w:ascii="Calibri" w:eastAsia="宋体"/><w:sz w:val="' + (i === 0 ? "32" : "24") + '"/>' + (i === 0 ? "<w:b/>" : "") + '</w:rPr><w:t xml:space="preserve">' + xmlEscape(p) + "</w:t></w:r></w:p>";
+          "word/document.xml": customXml || '<?xml version="1.0" encoding="UTF-8"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body>' + [title, "虚构材料，仅用于法脉官网演示。"].concat(paragraphs).map(function (p, i) {
+            return '<w:p><w:pPr><w:spacing w:after="180"/>' + (i === 0 ? '<w:jc w:val="center"/>' : "") + '</w:pPr><w:r><w:rPr><w:rFonts w:ascii="Calibri" w:eastAsia="宋体"/><w:sz w:val="' + (i === 0 ? "32" : "24") + '"/>' + (i === 0 ? "<w:b/>" : "") + '</w:rPr><w:t xml:space="preserve">' + xmlEscape(p).replace(/\n/g, '</w:t><w:br/><w:t xml:space="preserve">').replace(/\t/g, '</w:t><w:tab/><w:t xml:space="preserve">') + "</w:t></w:r></w:p>";
           }).join("") + '<w:sectPr><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1440" w:right="1440" w:bottom="1440" w:left="1440"/></w:sectPr></w:body></w:document>',
         };
         var chunks = [], central = [], offset = 0;
@@ -1469,8 +1706,8 @@ footer{border-top:1px solid var(--line);margin-top:44px}
         chunks.concat(central, [end]).forEach(function (part) { out.set(part, at); at += part.length; });
         return out;
       }
-      function saveSample(filename, paragraphs, word, title) {
-        var data = word ? makeSampleDocx(title, paragraphs) : [title, "虚构材料，仅用于法脉官网演示。"].concat(paragraphs).join("\n\n");
+      function saveSample(filename, paragraphs, word, title, customXml) {
+        var data = word ? makeSampleDocx(title, paragraphs, customXml) : [title, "虚构材料，仅用于法脉官网演示。"].concat(paragraphs).join("\n\n");
         var blob = new Blob([data], { type: word ? "application/vnd.openxmlformats-officedocument.wordprocessingml.document" : "text/plain;charset=utf-8" });
         var url = URL.createObjectURL(blob);
         var a = document.createElement("a");
@@ -1486,10 +1723,10 @@ footer{border-top:1px solid var(--line);margin-top:44px}
         var LAW620 = { name: "民法典 · 第六百二十条", text: "买受人收到标的物时应当在约定的检验期限内检验。没有约定检验期限的，应当及时检验。", url: "laws/civil-code.html#620" };
         var EXAMPLES = [
           {
-            id: "sale", name: "购销合同", side: "买方",
+            id: "sale", name: "设备购销合同", side: "买方",
             background: "甲公司向乙公司采购设备，签收后发现质量问题。合同包含验收、违约责任和通知条款。",
             risks: [
-              { id: "acceptance", name: "签收与验收", level: "需修改", original: "买方签收货物，即视为对数量、规格及质量全部验收合格。", reason: "收货确认与质量检验混在一起，隐蔽问题的处理也没有单独约定。", suggestion: "将签收与检验分别约定，写明检验期限、异议方式及隐蔽质量问题的处理。", revision: "签收仅确认收到货物，不作为质量验收合格的依据。买方应在【待填：检验期限】内按【待填：检验标准】检验并书面提出异议；隐蔽质量问题按【待填：质保约定】处理。", missing: "待确认：货物性质、检验期限、质保约定。", law: LAW620 },
+              { id: "acceptance", name: "签收与验收", level: "需修改", original: "买方签收设备，即视为验收合格。", reason: "收货确认与质量检验混在一起，隐蔽问题的处理也没有单独约定。", suggestion: "将签收与检验分别约定，写明检验期限、异议方式及隐蔽质量问题的处理。", revision: "买方签收设备，仅确认收货。双方约定，买方在收货后七个工作日内完成检验。", missing: "请核对约定的检验期限是否够用，以及检验标准和质保条款是否明确。", law: LAW620 },
               { id: "breach", name: "违约责任", level: "需补充", original: "违约方赔偿全部损失，并支付相应违约金。", reason: "没有给出违约金的金额或计算方式，还需要明确不同责任的适用情形。", suggestion: "结合交易情况写明违约金的计算基数、标准及适用情形，复核与损失赔偿的关系。", revision: "发生【待填：违约类型】时，违约方按【待填：计算基数及标准】支付违约金。损失赔偿范围及其与违约金的关系为【待填：补充约定】。", missing: "待确认：违约类型、损失范围、计算标准。", law: LAW585 },
               { id: "notice", name: "重要通知", level: "需确认", original: "双方通过适当方式通知合同履行事项。", reason: "通知方式与联系信息不够明确，重要通知发生争议时需要回查送达记录。", suggestion: "列明指定联系人、邮箱及地址，区分日常沟通和重要通知，并约定联系信息变更程序。", revision: "双方以合同列明的联系人、邮箱及地址接收通知。解除、索赔等重要通知采用【待填：通知方式】发送，送达认定规则为【待填：送达规则】；联系信息变更应提前【待填：通知期限】书面通知对方。", missing: "待确认：指定邮箱、地址及双方实际沟通方式。", law: null },
             ],
@@ -1504,10 +1741,123 @@ footer{border-top:1px solid var(--line);margin-top:44px}
             ],
           },
         ];
-        var STEPS = ["合同材料", "审查意见", "引用核对", "研究笔记", "导出报告"];
+        var STEPS = ["合同材料", "审查意见", "引用核对", "研究笔记", "报告与导出"];
+        var conversion = root.querySelector("[data-conversion]");
+        var choices = {};
         var state = { ex: "sale", step: 1, risk: 0, notes: {}, drafts: {}, revisions: {}, revDrafts: {}, editing: false, status: "" };
         function example() { return EXAMPLES.filter(function (x) { return x.id === state.ex; })[0]; }
         function risk() { return example().risks[state.risk]; }
+        // 首页只演示购销合同的第一条。编辑、核对和导出与完整试用共用同一份条款。
+        var sample = EXAMPLES[0], clause = sample.risks[0];
+        var sampleKey = sample.id + ":" + clause.id;
+        var paper = sheet.querySelector(".paper-text");
+        var quickForm = sheet.querySelector("[data-quick-form]");
+        var quickEdit = sheet.querySelector("#quick-edit");
+        var editButton = sheet.querySelector("[data-edit]");
+        var undoButton = sheet.querySelector("[data-undo]");
+        var lastEdit, origin;
+        sheet.addEventListener("click",e=>{const btn=e.target.closest("[data-cite],[data-report],[data-explore]");if(btn)origin=btn},true);
+        function quickText() { return state.revisions[sampleKey] ?? clause.revision; }
+        function paintPaper() {
+
+          const to = quickText();
+          const [start,removed,added,end] = window.lawpulseChangeParts(clause.original,to);
+          paper.replaceChildren(start);
+          if(removed)paper.append(el('del','',removed));
+          if(added)paper.append(el('ins','',added));
+          paper.append(end);
+          sheet.querySelector(".measure").replaceChildren(...Array.from(paper.childNodes,n=>n.cloneNode(true)));
+          sheet.querySelector(".measure").querySelectorAll("ins,del").forEach(e=>e.replaceWith(el("i",e.tagName.toLowerCase(),e.textContent)));
+          sheet.querySelector("#revision-note p").textContent=to===clause.revision
+            ? "设备到货时未必能马上试机。把验收单列，给买方留出调试时间。"
+            : "原文把收货视为验收合格。请再核对修改后的检验期限，确认是否留够了试机时间。"
+          undoButton.hidden = lastEdit === undefined || lastEdit === to;
+        }
+        quickEdit.addEventListener("keydown", function (event) {
+          if (event.key === "Escape" && !event.isComposing) {
+            event.preventDefault();
+            sheet.querySelector("[data-cancel]").click();
+          }
+        });
+        function setEditing(editing) {
+          quickForm.hidden = !editing;
+          const startButton=document.getElementById("start-edit");
+          startButton.disabled=editing;
+          startButton.firstChild.textContent=editing?"正在编辑条款 ":"试改示例条款 ";
+          document.querySelector(".file-state").hidden = true;
+          paper.parentElement.hidden = editing;
+          if (editing) undoButton.hidden=true;
+          sheet.querySelector(".file-actions").hidden = editing;
+          modes.forEach(function (btn) { btn.disabled = editing; });
+          sheet.querySelector("[data-explore]").hidden = editing;
+          sheet.querySelector("#revision-note").hidden = editing;
+          if (editing) {
+            quickEdit.value = state.revDrafts[sampleKey] ?? quickText();
+            quickEdit.setCustomValidity("");
+            quickEdit.focus({preventScroll:true});
+          } else {
+            paintPaper();
+            editButton.focus({preventScroll:true});
+          }
+        }
+        editButton.addEventListener("click", function () { track("edit"); setEditing(true); if(quickEdit.getBoundingClientRect().bottom>innerHeight-100 || quickEdit.getBoundingClientRect().top<120) sheet.scrollIntoView({block:"start",behavior:"instant"}); });
+        quickEdit.addEventListener("input", function () {
+          quickEdit.setCustomValidity("");
+          state.revDrafts[sampleKey] = quickEdit.value;
+        });
+        quickForm.addEventListener("submit", function (event) {
+          event.preventDefault();
+          if (!quickEdit.value.trim()) {
+            quickEdit.setCustomValidity("条款不能为空，请填写内容或取消修改。");
+            quickEdit.reportValidity();
+            return;
+          }
+          lastEdit = quickText();
+          state.revisions[sampleKey] = quickEdit.value;
+          delete state.revDrafts[sampleKey];
+          track("save");
+          setEditing(false);
+        });
+        sheet.querySelector("[data-cancel]").addEventListener("click", function () {
+          delete state.revDrafts[sampleKey];
+          setEditing(false);
+        });
+        undoButton.addEventListener("click", function () {
+          if (lastEdit === undefined) return;
+          state.revisions[sampleKey] = lastEdit;
+          lastEdit = undefined;
+          delete state.revDrafts[sampleKey];
+          paintPaper();
+          track("undo");
+          editButton.focus({preventScroll:true});
+        });
+        function openSampleStep(step) {
+          state.ex = sample.id;
+          state.risk = 0;
+          expandDemo(true, true);
+          activate("review");
+          move(step);
+        }
+        sheet.querySelector("[data-report]").addEventListener("click", function () { openSampleStep(4); });
+        sheet.querySelector("[data-cite]").addEventListener("click", function () { openSampleStep(2); });
+        sheet.querySelector("[data-explore]").addEventListener("click", function () {
+          if (state.step === 4) state.step = 1;
+          expandDemo(true);
+          if (!root.hidden) {
+            state.status = "";
+            render();
+          }
+          sheet.querySelector('[data-wb-tab][aria-selected="true"]').focus({preventScroll:true});
+          sheet.scrollIntoView({block:"start",behavior:"instant"});
+          track(sheet.querySelector('[data-wb-tab][aria-selected="true"]').dataset.wbTab);
+        });
+        sheet.querySelector("[data-return]").addEventListener("click", function () {
+          expandDemo(false);
+          paintPaper();
+          (quickForm.hidden ? origin || editButton : quickEdit).focus({preventScroll:true});
+          sheet.closest(".introduction").scrollIntoView({block:"start",behavior:"instant"});
+        });
+        paintPaper();
         function key() { return state.ex + ":" + risk().id; }
         function savedNotes() {
           var out = {};
@@ -1533,7 +1883,27 @@ footer{border-top:1px solid var(--line);margin-top:44px}
             else { target.appendChild(document.createTextNode(part)); }
           });
         }
-        function move(step) { state.step = step; state.status = ""; state.editing = false; render(); }
+        function move(step) {
+          var direct = sheet.classList.contains("direct");
+          if (direct && step === 1) {
+            sheet.querySelector("[data-return]").click();
+            return;
+          }
+          state.step = step;
+          state.status = "";
+          state.editing = false;
+          render();
+          var action = ["material", "review", "cite", null, "preview"][step];
+          if (action) track(action, step === 4 ? "report" : "demo");
+          if (direct) {
+            sheet.querySelector("[data-return]").focus({preventScroll:true});
+            sheet.scrollIntoView({block:"start", behavior:"instant"});
+            return;
+          }
+          var tabs = root.querySelector("[data-work-tabs]");
+          tabs.querySelector('[aria-pressed="true"]').focus({preventScroll:true});
+          root.scrollIntoView({block:"start", behavior:"instant"});
+        }
         function startNote() {
           var k = key();
           if (!state.notes[k] && state.drafts[k] === undefined) { state.drafts[k] = risk().missing; }
@@ -1551,22 +1921,53 @@ footer{border-top:1px solid var(--line);margin-top:44px}
           out.push("以上示例仅用于展示报告结构，不构成对具体合同的法律意见。");
           return out;
         }
-        function downloadReport(word) {
-          saveSample(example().name + "-审查报告-示例." + (word ? "docx" : "txt"), reportParagraphs(), word, example().name + " · 审查报告");
-          state.status = "示例报告已生成，包含已保存的条款修改与笔记。";
-          render();
+        function exportFile(kind, output, quick) {
+          var ex = quick ? sample : example(), title = {tracked:"修订稿", clean:"净稿", word:"审查报告", txt:"审查报告"}[kind];
+          try {
+            var file = ex.name + "-" + title + "-示例." + (kind === "txt" ? "txt" : "docx");
+            if (kind === "tracked" || kind === "clean") {
+              var clauses = ex.risks.map(function (r) {
+                return {name:r.name, original:r.original, revision:state.revisions[ex.id + ":" + r.id] ?? r.revision,
+                  selected:choices[ex.id + ":" + r.id] !== false};
+              });
+              if (!clauses.some(c=>c.selected)) { output.textContent="还没有勾选修改。请先在报告中选择要采用的条款。";return; }
+              saveSample(file, [], true, ex.name, window.lawpulseContractXml(ex.name, clauses, kind === "tracked"));
+            } else {
+              saveSample(file, reportParagraphs(), kind === "word", ex.name + " · 审查报告");
+            }
+          } catch {
+            output.textContent = "文件未生成。修改仍在本页，请先复制要保留的内容，再刷新重试。";
+            return;
+          }
+          track(kind, quick ? "demo" : "report");
+          output.textContent = "已生成示例" + title + "，请查看浏览器下载列表。";
+          if (quick) { showToast(output.textContent); output.hidden = true; return; }
+          conversion.classList.add("ready");
+          conversion.scrollIntoView({block:"nearest", behavior:"instant"});
         }
+
+        document.querySelectorAll("[data-file]").forEach(btn=>btn.addEventListener("click",()=>{
+          const status=document.querySelector(".file-state");
+          status.hidden=false;
+          if (!quickForm.hidden || state.revDrafts[sampleKey] !== undefined) {
+            status.textContent="条款还在编辑中。请先保存或取消修改，再下载。";
+            if(quickForm.hidden)setEditing(true);
+            quickEdit.focus();
+            return;
+          }
+          exportFile(btn.dataset.file,status,true);
+        }));
         function renderToolbar() {
           var box = root.querySelector("[data-work-examples]");
           box.textContent = "";
           EXAMPLES.forEach(function (x) {
-            var b = el("button", "", x.name);
+            var b = el("button", "", x.name + " · " + x.side);
             b.type = "button";
             b.setAttribute("aria-pressed", String(x.id === state.ex));
-            b.addEventListener("click", function () { state.ex = x.id; state.risk = 0; state.editing = false; state.status = ""; render(); });
+            b.addEventListener("click", function () { if (state.ex !== x.id) track("switch"); state.ex = x.id; state.risk = 0; state.editing = false; state.status = ""; render(); });
             box.appendChild(b);
           });
-          root.querySelector("[data-work-side]").textContent = example().side + "立场 · " + example().risks.length + " 项意见 · 固定示例";
+          root.querySelector("[data-work-side]").textContent = example().side + "立场";
         }
         function renderTabs() {
           var box = root.querySelector("[data-work-tabs]");
@@ -1576,8 +1977,10 @@ footer{border-top:1px solid var(--line);margin-top:44px}
             var b = el("button");
             b.type = "button";
             b.setAttribute("aria-pressed", String(state.step === i));
-            b.appendChild(el("span", "", "0" + (i + 1)));
-            b.appendChild(document.createTextNode(name));
+            if (i === 4) b.setAttribute("data-fast-report", "");
+            b.setAttribute("aria-label", name);
+            b.appendChild(el("b", "compact", ["材料","意见","核对","笔记","导出"][i]));
+            b.appendChild(el("b", "wide", name));
             if (i === 3 && savedCount > 0) { b.appendChild(el("small", "", String(savedCount))); }
             b.addEventListener("click", function () { move(i); });
             box.appendChild(b);
@@ -1596,7 +1999,7 @@ footer{border-top:1px solid var(--line);margin-top:44px}
             wrap.appendChild(el("strong", "", r.name));
             wrap.appendChild(el("small", "", r.level + (state.notes[state.ex + ":" + r.id] ? " · 已记笔记" : "")));
             b.appendChild(wrap);
-            b.addEventListener("click", function () { state.risk = i; state.editing = false; state.status = ""; render(); });
+            b.addEventListener("click", function () { track("review"); state.risk = i; state.editing = false; state.status = ""; render(); });
             aside.appendChild(b);
           });
           parent.appendChild(aside);
@@ -1646,27 +2049,49 @@ footer{border-top:1px solid var(--line);margin-top:44px}
             var exportView = el("div", "work-export");
             var left4 = el("div");
             var notes = savedNotes(), savedCount = Object.keys(notes).length;
-            left4.appendChild(el("p", "work-label", "交付物"));
-            left4.appendChild(el("h3", "", "导出审查报告"));
-            left4.appendChild(el("p", "", "包含 " + ex.risks.length + " 项条款对照、关注点、建议修改稿与依据说明。" + (savedCount > 0 ? "附 " + savedCount + " 条已保存笔记。" : "尚未保存研究笔记。")));
-            var word = el("button", "primary", "下载示例报告 · Word ↓");
-            word.type = "button";
-            word.addEventListener("click", function () { downloadReport(true); });
-            left4.appendChild(word);
-            var txt = el("button", "text-btn", "下载同版 TXT ↓");
-            txt.type = "button";
-            txt.addEventListener("click", function () { downloadReport(false); });
-            left4.appendChild(txt);
-            var status4 = el("p", "work-status", state.status);
+
+            left4.appendChild(el("h3", "", "勾选要采用的修改"));
+            left4.appendChild(el("p", "", "未选的条款保留原文。修订稿可在 Word 中逐条确认。"));
+            var picks = el("div", "clause-picks");
+            var status4 = el("p", "work-status");
             status4.setAttribute("role", "status");
+            var files = actionRow([
+              {cls:"primary", text:"下载修订稿", onClick:function () { exportFile("tracked", status4); }},
+              {cls:"secondary", text:"下载净稿", onClick:function () { exportFile("clean", status4); }},
+            ]);
+            function checkSelection() {
+              var empty = !picks.querySelector("input:checked");
+              files.querySelectorAll("button").forEach(function (btn) { btn.disabled = empty; });
+              status4.textContent = empty ? "勾选至少一条修改，即可下载两种合同示例。" : "";
+              conversion.classList.remove("ready");
+            }
+            ex.risks.forEach(function (r) {
+              var label = el("label");
+              var input = el("input"), id = ex.id + ":" + r.id;
+              input.type = "checkbox";
+              input.checked = choices[id] !== false;
+              input.addEventListener("change", function () { choices[id] = input.checked; checkSelection(); track("select", "report"); });
+              label.appendChild(input);
+              label.appendChild(document.createTextNode(r.name));
+              picks.appendChild(label);
+            });
+            checkSelection();
+            left4.appendChild(picks);
+            left4.appendChild(files);
+            left4.appendChild(el("small", "", "报告包含全部意见和已保存的笔记。"));
+            left4.appendChild(actionRow([
+              {cls:"text-btn", text:"审查报告 Word ↓", onClick:function () { exportFile("word", status4); }},
+              {cls:"text-btn", text:"纯文本 TXT ↓", onClick:function () { exportFile("txt", status4); }},
+            ]));
             left4.appendChild(status4);
-            left4.appendChild(el("small", "", "网页编辑仅保留在本次演示，刷新后重置。"));
+            conversion.hidden = false;
+
             exportView.appendChild(left4);
             var report = el("article", "work-report-paper");
             var header = el("header");
-            header.appendChild(el("span", "", "审查报告 / 虚构示例"));
+            header.appendChild(el("span", "", "审查报告 · 示例"));
             header.appendChild(el("h3", "", ex.name));
-            header.appendChild(el("p", "", ex.side + "立场 · " + ex.risks.length + " 项意见 · " + savedCount + " 条笔记"));
+            header.appendChild(el("p", "", ex.side + "立场 · " + ex.risks.length + " 项意见" + (savedCount ? " · " + savedCount + " 条笔记" : "")));
             report.appendChild(header);
             var revisions = savedRevisions();
             ex.risks.forEach(function (r, i) {
@@ -1683,6 +2108,7 @@ footer{border-top:1px solid var(--line);margin-top:44px}
               report.appendChild(sec);
             });
             exportView.appendChild(report);
+            exportView.appendChild(conversion);
             box.appendChild(exportView);
           } else {
             var review = el("div", "work-review");
@@ -1706,49 +2132,54 @@ footer{border-top:1px solid var(--line);margin-top:44px}
               var revisionBox = el("section", "work-revision");
               var revisionHead = el("div", "work-revision-head");
               revisionHead.appendChild(el("strong", "", "建议修改稿"));
-              var editBtn = el("button", "text-btn", state.editing ? "收起编辑" : "编辑条款");
+              var editBtn = el("button", "text-btn edit-entry", state.editing ? "收起编辑" : "编辑条款");
               editBtn.type = "button";
-              editBtn.addEventListener("click", function () { state.editing = !state.editing; render(); });
+              editBtn.addEventListener("click", function () { state.editing = !state.editing; render();
+                if (state.editing) { track("edit"); root.querySelector("#work-revision-input").focus(); } });
               revisionHead.appendChild(editBtn);
               revisionBox.appendChild(revisionHead);
               var savedRevision = state.revisions[k] !== undefined ? state.revisions[k] : r.revision;
               var draftRevision = state.revDrafts[k] !== undefined ? state.revDrafts[k] : savedRevision;
               if (state.editing) {
-                var label = el("label", "", "在示例里补齐待填项，或直接改写。请勿填写真实案情。");
+                var label = el("label", "", "修改示例条款，请勿填写真实案情。");
                 label.setAttribute("for", "work-revision-input");
                 revisionBox.appendChild(label);
                 var area = el("textarea");
                 area.id = "work-revision-input";
                 area.rows = 4; area.maxLength = 1600; area.value = draftRevision;
-                area.addEventListener("input", function () { state.revDrafts[k] = area.value; });
+                area.addEventListener("input", function () { area.setCustomValidity(""); state.revDrafts[k] = area.value; });
                 revisionBox.appendChild(area);
                 revisionBox.appendChild(actionRow([
-                  { cls: "small-button", text: "取消", onClick: function () { state.revDrafts[k] = savedRevision; state.editing = false; render(); } },
-                  { cls: "primary", text: "保存修改", onClick: function () { var v = (state.revDrafts[k] || "").trim(); if (!v) { return; } state.revisions[k] = v; state.editing = false; state.status = "条款已保存，将随报告导出。"; render(); } },
+                  { cls: "small-button", text: "取消", onClick: function () { delete state.revDrafts[k]; state.editing = false; render(); } },
+                  { cls: "primary", text: "保存修改", onClick: function () { var v = area.value;
+                    if (!v.trim()) { area.setCustomValidity("条款不能为空，请填写内容或取消修改。"); area.reportValidity(); return; }
+                    if (k === sampleKey) lastEdit = quickText();
+                    delete state.revDrafts[k]; state.revisions[k] = v; track("save"); state.editing = false; state.status = "条款已保存，将随报告导出。"; render(); } },
                 ]));
               } else {
                 var rp = el("p");
                 markText(rp, savedRevision);
                 revisionBox.appendChild(rp);
               }
-              revisionBox.appendChild(el("small", "", "待填项需结合具体交易确认。"));
+
               detail.appendChild(revisionBox);
               var status1 = el("p", "work-status", state.status);
               status1.setAttribute("role", "status");
               detail.appendChild(status1);
               detail.appendChild(actionRow([
                 { cls: "small-button", text: r.law ? "核对引用 →" : "查看建议依据 →", onClick: function () { move(2); } },
-                { cls: "primary", text: "记入研究笔记 →", onClick: startNote },
+                { cls: "small-button", text: "记入研究笔记", onClick: startNote },
+                { cls: "text-btn", text: "看报告与导出 →", onClick: function () { move(4); } },
               ]));
             } else if (state.step === 2) {
-              detail.appendChild(el("p", "work-label", "引用核对 / 固定示例"));
+              detail.appendChild(el("p", "work-label", "引用核对 · 示例"));
               detail.appendChild(el("h3", "", r.law ? r.law.name : "合同约定建议"));
               if (r.law) {
                 var quote = el("div", "work-source-quote");
                 quote.appendChild(el("span", "", "对应条文节选"));
                 quote.appendChild(el("p", "", r.law.text));
                 var open = el("a", "", "打开来源原文 ↗");
-                open.href = r.law.url;
+                open.href = r.law.url; open.target = "_blank"; open.rel = "noopener noreferrer";
                 quote.appendChild(open);
                 detail.appendChild(quote);
                 detail.appendChild(el("p", "work-limit", "条文匹配不代表法律判断正确，请结合合同约定与事实复核。"));
@@ -1789,7 +2220,7 @@ footer{border-top:1px solid var(--line);margin-top:44px}
               detail.appendChild(help);
               detail.appendChild(actionRow([
                 { cls: "small-button", text: "恢复已保存内容", onClick: function () { state.drafts[k] = savedNote; state.status = "已恢复上次保存内容。"; render(); } },
-                { cls: "primary", text: "保存笔记", onClick: function () { var v = (state.drafts[k] !== undefined ? state.drafts[k] : savedNote).trim(); state.notes[k] = v; state.drafts[k] = v; state.status = "笔记已保存，可随报告导出。"; render(); } },
+                { cls: "primary", text: "保存笔记", onClick: function () { var v = (state.drafts[k] !== undefined ? state.drafts[k] : savedNote).trim(); state.notes[k] = v; state.drafts[k] = v; if (v) track("note"); state.status = "笔记已保存，可随报告导出。"; render(); } },
               ]));
               var status3 = el("p", "work-status", state.status);
               status3.setAttribute("role", "status");
@@ -1804,16 +2235,52 @@ footer{border-top:1px solid var(--line);margin-top:44px}
           }
         }
         function renderFoot() {
-          root.querySelector("[data-work-foot]").textContent =
-            state.step === 4 ? "输出：Word 报告与 TXT 文件"
-            : state.step === 3 ? "笔记跟着这条意见保存，切换条款时保留草稿"
-            : "网页编辑仅保留在本次演示，刷新后重置";
-          root.querySelector("[data-work-to-report]").hidden = state.step === 4;
+          root.querySelector("[data-work-foot]").textContent = state.step === 4
+            ? "仅导出已保存的示例内容。" : state.step === 3 ? "切换条款时保留草稿。" : "";
         }
-        root.querySelector("[data-work-to-report]").addEventListener("click", function () { move(4); });
         function render() { renderToolbar(); renderTabs(); renderBody(); renderFoot(); }
         render();
+        showDemo();
       })();
+    })();
+  </script>
+
+  <script>
+    (function () {
+      const sheet = document.querySelector("[data-sheet]");
+      const editor = document.getElementById("quick-edit");
+      const start = document.getElementById("start-edit");
+      start.addEventListener("click", function () {
+        if (sheet.classList.contains("expanded")) sheet.querySelector("[data-return]").click();
+        if (sheet.querySelector("[data-quick-form]").hidden) sheet.querySelector("[data-edit]").click();
+        editor.focus({ preventScroll: true });
+      });
+      document.querySelectorAll('a[href="#workbench"]').forEach(function (link) {
+        link.addEventListener("click", function (event) {
+          event.preventDefault();
+          if (window.lawpulseFlow) window.lawpulseFlow("demo", link.closest("[data-slot]").dataset.slot);
+          sheet.scrollIntoView({ behavior: "instant", block: "start" });
+          const target = sheet.querySelector("[data-quick-form]").hidden
+            ? sheet.querySelector('[data-paper-mode][aria-pressed="true"]') : editor;
+          target.focus({ preventScroll: true });
+        });
+      });
+      sheet.querySelector("[data-quick-form]").addEventListener("submit", function () {
+        sheet.scrollIntoView({ behavior: "instant", block: "nearest" });
+      });
+      document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape" && !event.isComposing && sheet.classList.contains("expanded")
+          && !event.target.matches("textarea,input") && !document.querySelector("nav.open"))
+          sheet.querySelector("[data-return]").click();
+      });
+      if (window.visualViewport) window.visualViewport.addEventListener("resize", function () {
+        const viewport = window.visualViewport;
+        if (document.activeElement !== editor || innerWidth > 760 || viewport.height >= innerHeight - 130) return;
+        const rect = editor.getBoundingClientRect();
+        const bottom = viewport.height + viewport.offsetTop;
+        if (rect.bottom > bottom - 55)
+          window.scrollBy({ top: Math.max(0, Math.min(rect.bottom - bottom + 60, rect.top - 76)), behavior: "instant" });
+      });
     })();
   </script>
 </body>

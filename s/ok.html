@@ -5,26 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <title>收到了，谢谢 · 法脉</title>
-<style>
-  :root { color-scheme: light; }
-  * { box-sizing: border-box; }
-  body { margin: 0; font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
-    color: #1c2130; background: #f6f7fb; line-height: 1.75; font-size: 15px; }
-  .wrap { max-width: 640px; margin: 0 auto; padding: 48px 20px 72px; }
-  h1 { font-size: 22px; margin: 0 0 12px; }
-  p { margin: 0 0 14px; color: #334155; }
-  a { color: #3b5bdb; }
-  .card { border: 1px solid #dbe1f4; background: #eef1fb; border-radius: 10px;
-    padding: 16px 20px; margin: 20px 0; font-size: 14px; }
-  .dim { color: #9aa1af; font-size: 13px; }
-  code { background: #fff; border: 1px solid #e3e6ef; border-radius: 4px; padding: 1px 6px; }
-</style>
+<link rel="icon" href="../assets/icon.png?v=5">
+<link rel="stylesheet" href="../assets/brand.css">
+<link rel="stylesheet" href="../assets/survey.css">
 </head>
 <body>
 <div class="wrap">
+<div class="brand"><img class="brand-mark" src="../assets/logo.svg" alt="法脉" width="86" height="30"></div>
 <h1>收到了，谢谢</h1>
-<p>答案已经收到，不用再做什么。它挂在刚才那张 1×1 像素小图的网址参数里，
-我们从对象存储的访问日志里读它——没有后台、没有账号、没有 cookie。</p>
+<p>问卷已提交，答案通过图片请求写入对象存储的访问日志。问卷无需账号，也不写入 Cookie。</p>
 
 <div class="card">
   <p style="margin:0 0 10px"><b>刚才勾了「愿意聊 20 分钟」？</b>
@@ -35,12 +24,9 @@
   <span class="dim">（这个档位还在评估，没有时间表——勾选是在帮我们判断要不要做。）</span></p>
 </div>
 
-<div class="card" style="border-color:#cfe3d4;background:#eef7f0">
-  <p style="margin:0 0 10px"><b>顺便说一件你可能不知道的事。</b>
-  很多人卡在「要先去充钱」这一步——其实有一条路不用充钱、也不用实名：
-  阿里云百炼首次开通会自动发放新人免费额度（按官方说明，每个模型通常 100 万 Token、
-  90 天内有效），法脉默认用的就是它的北京接入点。</p>
-  <p style="margin:0 0 10px"><a href="ai-setup.html">→ 十步开通指南（含需要注意的三件事）</a></p>
+<div class="card tip">
+  <p><b>准备在桌面端自配模型？</b><br>如果你选用通义千问，请先在百炼控制台查看账号是否有免费额度、适用模型和有效期。</p>
+  <p><a href="ai-setup.html">查看通义千问配置指南 →</a></p>
   <p style="margin:0">想让人陪着弄的，发邮件到
   <a href="mailto:tlchats@leisuremaking.org?subject=%E5%BC%80%E9%80%9A">tlchats@leisuremaking.org</a>，
   标题写「开通」，约十分钟，不收费也不推销。

@@ -1,0 +1,141 @@
+/* 协议、隐私、更新与安装页。标题与分节共享正文起点。 */
+html{scroll-padding-top:92px}
+body{background:var(--surface)}
+.wrap,.reader{max-width:1240px;margin:auto;padding-inline:clamp(32px,5.4vw,72px)}
+.site-header .wrap,.site-nav,.nav-cta,footer .wrap{display:flex;align-items:center;gap:24px}
+.site-header .wrap{height:100%}
+.site-nav{margin-left:auto;font-size:14px;color:var(--ink-soft)}
+.site-nav a,.more summary{display:flex;align-items:center;min-height:44px;color:inherit;white-space:nowrap}
+.site-nav a:hover,.site-nav .current,.more summary:hover{color:var(--link)}
+.more{position:relative}
+.more summary{list-style:none;gap:8px}
+.more summary::-webkit-details-marker,.chapters summary::-webkit-details-marker{display:none}
+.more summary:after{content:"";width:6px;height:6px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:translateY(-2px) rotate(45deg)}
+.more[open] summary:after{transform:translateY(2px) rotate(225deg)}
+.more div{position:absolute;top:100%;right:0;background:var(--surface);padding:8px;border:1px solid var(--line);border-radius:var(--radius-md);width:172px;box-shadow:var(--shadow-md)}
+.more a{padding-inline:12px;border-radius:var(--radius-sm)}
+.more a:hover,.more a.current{background:var(--accent-soft)}
+.nav-cta,.btn,.on-phone button{border:1px solid var(--line);border-radius:var(--radius-sm);justify-content:center;white-space:nowrap;padding:0 16px;color:var(--ink);min-height:42px;font-size:14px;font-weight:500;background:var(--surface)}
+.nav-cta:hover,.btn.secondary:hover,.on-phone button:hover{color:var(--link);border-color:var(--accent-border);background:var(--surface-tint)}
+.reader{display:grid;grid-template-columns:minmax(180px,226px) minmax(0,740px);gap:clamp(36px,6vw,92px);align-items:start;padding-block:60px 92px}
+.reader:not(:has(.chapters)){display:block}
+.reader:not(:has(.chapters)) .doc{max-width:740px;margin:auto}
+.chapters{position:sticky;top:108px;max-height:calc(100vh - 126px);overflow:auto;overscroll-behavior:contain}
+.chapters summary{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:14px;font-weight:550;padding:8px 12px;list-style:none}
+.chapters summary:after{content:"+"}
+.chapters[open] summary:after{content:"−"}
+.chapters nav{display:grid;gap:2px}
+.chapters a{padding:9px 12px;font-size:14px;color:var(--muted);border-radius:var(--radius-sm);line-height:1.55}
+.chapters a:hover{color:var(--link);background:var(--surface-tint)}
+.chapters [aria-current]{color:var(--link);font-weight:550;background:var(--accent-soft)}
+.doc{min-width:0;overflow-wrap:anywhere;line-height:1.9}
+.doc h1,.doc h2,.doc h3{letter-spacing:-.015em;line-height:1.5;text-wrap:pretty}
+.doc h1{font-size:clamp(28px,3vw,39px);margin:0}
+.doc h2{margin:40px 0 14px;border-top:1px solid var(--line);padding-top:30px;font-size:22px}
+.doc h3{margin:26px 0 8px;font-size:18px}
+.doc .updated{font-size:14px;margin:9px 0 32px;color:var(--subtle)}
+.doc p,.doc ul,.doc ol{color:var(--ink-soft);margin:12px 0}
+.doc li{margin:8px 0}
+.doc ul,.doc ol{padding-left:1.3em}
+.doc li::marker{color:var(--accent)}
+.doc strong{color:var(--ink);font-weight:600}
+.doc a:not(.btn),footer a:hover{text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--accent-border)}
+.doc a:not(.btn):hover{text-decoration-color:currentColor}
+.doc code,.doc kbd,.checksum{font:14px/1.8 ui-monospace,monospace}
+.callout,.checksum{background:var(--surface-tint);padding:16px 20px;border-radius:var(--radius-md)}
+.callout p{margin:0}
+.history h2{font-size:20px}
+.history h2:first-of-type{border:0;padding-top:0}
+.history .lede{background:var(--accent-soft);padding:16px 20px;border-radius:var(--radius-md)}
+.install{margin-top:24px;border:1px solid var(--accent-border);padding:24px;background:var(--surface-tint);border-radius:var(--radius-lg)}
+.install h2{font-size:20px;margin:0;padding:0;border:0}
+.install p{font-size:15px}
+.install .size,.preview .size{font-size:14px;color:var(--muted);margin:10px 0 0}
+.btn-row,.on-phone{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:20px 0 4px}
+.btn{display:inline-flex;align-items:center;min-height:46px}
+.btn:not(.secondary){color:white;background:var(--action-fill);border-color:transparent}
+.btn:not(.secondary):hover{filter:brightness(.94)}
+.preview{margin:16px 0 32px;border:1px solid var(--line);border-radius:var(--radius-md);padding:0 22px}
+.preview summary{font-size:16px;font-weight:550;padding:15px 0}
+.preview[open]{padding-bottom:20px}
+.preview p{font-size:15px}
+.doc .on-phone{display:none}
+.incompatible [data-download-win],.mobile-device [data-download-win]{display:none}
+.doc [data-compatibility]{color:var(--warn)}
+.mobile-device .doc .on-phone{display:flex}
+footer{border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+footer .wrap{min-height:84px;justify-content:space-between;flex-wrap:wrap;padding-block:22px}
+footer nav a{color:var(--muted)}
+@media(min-width:961px){.more .compact-link{display:none}}
+@media(max-width:960px){
+  .reader{display:block;padding-block:26px 60px}
+  .doc,.chapters{max-width:740px;margin:auto}
+  .chapters{position:static;max-height:none;margin-bottom:19px;border-bottom:1px solid var(--line)}
+  .chapters summary{display:flex;justify-content:space-between;align-items:center;padding:8px 0;min-height:44px}
+  .chapters summary:after{content:"+";font-size:18px}
+  .chapters[open] summary:after{content:"−"}
+  .chapters nav{padding-bottom:16px}
+  .chapters a{padding-block:12px}
+  .site-nav>a{display:none}
+  .site-nav{gap:0}
+}
+@media(max-width:760px),(pointer:coarse){
+  .doc .on-phone{display:flex}
+  [data-download-win]{display:none}
+  .btn-row:not(:has(a:not([data-download-win]))){display:none}
+}
+@media(max-width:760px){
+  .wrap,.reader{padding-inline:clamp(16px,5.3vw,32px)}
+  .site-header .wrap{gap:16px}
+  .nav-cta{padding-inline:12px;font-size:13px}
+  .doc{font-size:15.5px}
+  .doc h2{margin-top:26px;padding-top:23px;font-size:19px}
+  .doc .install h2{margin:0;padding:0}
+  .doc .preview summary{text-wrap:balance}
+  .doc .on-phone [data-copy-status]:empty{display:none}
+  .doc .updated{margin-bottom:22px}
+  .preview,.install{padding-inline:16px}
+  .btn{width:100%;white-space:normal;text-align:center}
+  .doc .on-phone{gap:8px 12px;font-size:14px}
+  .on-phone button{padding-inline:10px}
+  footer .wrap{gap:10px}
+}
+@media print{.site-header,.chapters,footer{display:none}.reader{display:block;padding:0}}
+
+@media(max-width:760px),(pointer:coarse){
+ .install .btn.secondary{background:var(--action-fill);border-color:transparent;color:white}
+ .reader:has([data-windows-guide]) .chapters{display:none}
+}
+
+/* One compact bar across installation, privacy, terms and release notes. */
+.site-header .wrap{max-width:1440px;padding-inline:var(--page-edge)}
+.site-nav{margin-left:clamp(10px,3.1vw,46px);font-size:15px;gap:clamp(16px,2.6vw,40px)}
+.site-header .nav-cta{margin-left:auto;font-size:15px}
+.doc h1{letter-spacing:-.035em;line-height:1.32}
+.doc p,.doc li{text-wrap:pretty}
+.doc .updated{color:var(--muted)}
+.doc .preview summary,.chapters summary{cursor:pointer}
+.doc .install{background:linear-gradient(120deg,#f7faff,#f0f5ff);border:1px solid #dce5f6}
+.install .btn,.preview .btn{font-size:15px}
+.doc .on-phone [data-copy-link]{background:var(--action-fill);border:none;color:#fff;min-height:44px}
+.more a,.chapters nav a{transition:background-color .15s ease,color .15s ease}
+.chapters nav a{min-height:40px}
+.more div{max-height:calc(100dvh - 90px);overflow:auto;overscroll-behavior:contain}
+@media(max-width:960px){
+  .site-header .wrap{padding-inline:clamp(16px,5vw,32px);gap:18px}
+  .site-header .site-nav{margin-left:auto}
+  .site-header .nav-cta{margin-left:0;font-size:14px;min-height:40px;padding-inline:13px}
+  .chapters nav a,.more a{min-height:44px;display:flex;align-items:center}
+  .doc h1{font-size:clamp(25px,6vw,32px)}
+  .chapters{max-height:56dvh;overflow:auto;overscroll-behavior:contain}
+}
+@media(max-width:460px){
+  .site-header .wrap{gap:14px}
+  .doc .on-phone{display:flex;align-items:center;justify-content:space-between;font-size:13px;gap:4px}
+  .doc .on-phone button{font-size:13px;padding:0 12px}
+  .doc .on-phone a{display:flex;min-height:44px;align-items:center}
+  .doc .on-phone [data-copy-status]{width:100%;text-align:center}
+  .install,.preview{margin-top:16px}
+  .doc .install{padding:18px 16px}
+  .doc kbd{font-size:13px;word-break:break-all}
+}

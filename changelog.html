@@ -13,108 +13,39 @@
   <meta property="og:title" content="更新日志 — 法脉" />
   <meta property="og:description" content="法脉（LawPulse）每个版本新增了什么、修了什么，用普通话写给每一位用户。" />
   <meta property="og:image" content="https://lawpulse.leisuremaking.cn/assets/og.png" />
-  <link rel="icon" href="assets/icon.png" />
+  <link rel="icon" href="assets/icon.png?v=5" />
   <meta name="robots" content="index, follow" />
-  <meta name="theme-color" content="#fbfbfa" />
+  <meta name="theme-color" content="#ffffff" />
 
-  <style>
-    /* 设计令牌与 index.html（原型风）同源：暖白底、宋体大标题、藏蓝链接、胶囊按钮。
-       纯浅色，与首页一致；改刻度先改首页，再同步到各子页。 */
-    :root { --bg: #fbfbfa; --surface: #fff; --line: #e3e6ea; --ink: #2b384b; --muted: #5f6d80; --blue: #44608f; }
-
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      background: var(--bg); color: var(--ink);
-      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", "Microsoft YaHei", system-ui, sans-serif;
-      line-height: 1.9; -webkit-font-smoothing: antialiased;
-    }
-    h1 { font-family: "Songti SC", "STSong", "Noto Serif CJK SC", serif; font-weight: 500; letter-spacing: -.025em; }
-    h2 { font-weight: 600; letter-spacing: -.02em; }
-    #agent-update { scroll-margin-top: 10rem; }
-    a { color: var(--blue); text-decoration: none; }
-    main a:hover { text-decoration: underline; text-underline-offset: 4px; }
-    :focus-visible { outline: 2px solid #6a83a5; outline-offset: 3px; border-radius: 4px; }
-
-    .wrap { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 40px; }
-    .doc { max-width: 760px; margin: 0 auto; padding: 48px 24px 72px; }
-
-    .site-header {
-      position: sticky; top: 0; z-index: 30; min-height: 72px;
-      background: #fbfbfaf2;
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      border-bottom: 1px solid #eaebed;
-    }
-    .site-header .wrap { min-height: inherit; display: flex; align-items: center; gap: 26px; }
-    .brand { font-family: "Songti SC", "STSong", serif; display: flex; align-items: baseline; gap: 10px; color: var(--ink); font-size: 25px; font-weight: 700; letter-spacing: -1px; white-space: nowrap; }
-    .brand-mark { align-self: center; width: 30px; height: 30px; border-radius: 9px; flex-shrink: 0; }
-    .brand span { font-family: -apple-system, "PingFang SC", sans-serif; font-size: 11px; font-weight: 400; letter-spacing: .01em; color: var(--muted); }
-    .site-nav { display: flex; flex-wrap: wrap; gap: 24px; margin-left: auto; }
-    .site-nav a { font-size: 12px; color: #656a72; }
-    .site-nav a:hover, .site-nav a.current { color: var(--blue); }
-    .nav-cta {
-      display: inline-flex; align-items: center; justify-content: center;
-      min-height: 36px; padding: 0 17px; border-radius: 24px;
-      font-size: 11px; font-weight: 500; white-space: nowrap;
-      background: #35455e; color: #fff; transition: background .15s;
-    }
-    .nav-cta:hover { background: #293a54; }
-
-    h1 { font-size: clamp(28px, 4vw, 36px); margin: 0 0 10px; line-height: 1.5; }
-    .updated { color: var(--muted); font-size: 13px; margin: 0 0 32px; }
-    h2 { font-size: 19px; margin: 40px 0 12px; padding-top: 24px; border-top: 1px solid var(--line); line-height: 1.5; }
-    h2:first-of-type { border-top: 0; padding-top: 0; }
-    p, li { color: var(--ink); }
-    ul, ol { padding-left: 22px; }
-    li { margin: 8px 0; }
-    li strong { font-weight: 600; }
-    .lede { color: var(--muted); }
-    code, kbd { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; }
-    .callout {
-      background: var(--surface); border: 1px solid var(--line);
-      border-radius: 12px; padding: 18px 22px; margin: 24px 0 0;
-    }
-    .callout p { margin: 0; }
-
-    footer { border-top: 1px solid var(--line); }
-    footer .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 22px; min-height: 90px; padding-top: 22px; padding-bottom: 22px; }
-    footer span, footer nav a { font-size: 12px; color: var(--muted); }
-    footer nav a:hover { color: var(--blue); }
-
-    @media (max-width: 820px) {
-      .wrap { padding: 0 24px; }
-      .brand span { display: none; }
-      .site-nav { gap: 0 14px; }
-      .site-nav a { display: inline-flex; align-items: center; min-height: 32px; white-space: nowrap; }
-      .doc { padding: 32px 20px 56px; }
-      .nav-cta { display: none; }
-    }
-    @media (max-width: 640px) {
-      #agent-update { scroll-margin-top: 6rem; }
-      .site-header { position: static; }
-      .site-header .wrap { flex-direction: column; align-items: flex-start; gap: 4px; padding: 8px 16px 12px; }
-      .site-nav { display: block; margin: 0; text-wrap: balance; }
-      .site-nav a { margin-right: 14px; }
-    }
-  </style>
+  <link rel="stylesheet" href="assets/brand.css" />
+  <link rel="stylesheet" href="assets/reading.css" />
+  <script defer src="assets/reading.js"></script>
+  <script defer src="assets/download-click-v1.js?v=4"></script>
 </head>
 
 
 <body>
-  <header class="site-header">
+  <header class="site-header" data-slot="nav">
     <div class="wrap">
-      <a class="brand" href="index.html"><img class="brand-mark" src="assets/icon.png" alt="法脉标志" width="30" height="30" />法脉<span>LawPulse</span></a>
-      <nav class="site-nav"><a href="index.html">首页</a><a href="laws/index.html">法规库</a><a href="cases/index.html">案例库</a><a href="blog/index.html">实务教程</a><a href="changelog.html" class="current">更新日志</a><a href="privacy.html">隐私政策</a><a href="terms.html">用户协议</a><a href="windows.html">Windows 安装</a></nav>
-      <a class="nav-cta" href="index.html">下载法脉</a>
+      <a class="brand" href="index.html"><img class="brand-mark" src="assets/logo.svg" alt="法脉" width="86" height="30"></a>
+      <nav class="site-nav" aria-label="官网导航">
+        <a href="index.html">首页</a><a href="laws/index.html">法规库</a><a href="cases/index.html">案例库</a>
+        <details class="more"><summary>更多</summary><div>
+          <a class="compact-link" href="index.html">首页</a><a class="compact-link" href="laws/index.html">法规库</a><a class="compact-link" href="cases/index.html">案例库</a>
+          <a href="gazette/index.html">公报案例</a><a href="blog/index.html">实务教程</a><a class="current" aria-current="page" href="changelog.html">更新日志</a>
+          <a href="privacy.html">隐私政策</a><a href="terms.html">用户协议</a><a href="windows.html">Windows 安装</a>
+        </div></details>
+      </nav>
+      <a class="nav-cta" href="index.html#get">开始使用</a>
     </div>
   </header>
 
-  <main class="doc">
+  <div class="reader">
+  <main class="doc history">
     <h1>更新日志</h1>
-    <p class="updated">最后更新：2026-12-28</p>
+    <p class="updated">最后更新：2026-12-29</p>
     <p class="lede">
-      升级前请先备份笔记和案件资料。Mac 可在「设置 → 更新」下载新版。Windows 用户请先<a href="windows.html">选择版本</a>。
+      升级前请先备份笔记和案件资料。0.13.4 及更早版本需先手动安装一次，之后可在「设置」检查更新。Windows 用户请先<a href="windows.html">选择版本</a>。
     </p>
 
     <h2>0.13.5（2026-12-29）· 应用内更新与审查示例</h2>
@@ -561,10 +492,11 @@
       <li>合同审查支持修改稿全文导出，审查立场自动识别合同当事人。</li>
     </ul>
   </main>
+  </div>
 
-  <footer>
+  <footer data-slot="footer">
     <div class="wrap">
-      <span>法脉 LawPulse · 为中国执业律师打造的桌面研究工具</span>
+      <span>法脉 LawPulse · Mac、Windows 与网页版</span>
       <nav><a href="index.html#faq">常见问题</a> · <a href="privacy.html">隐私政策</a> · <a href="terms.html">用户协议</a></nav>
     </div>
   </footer>

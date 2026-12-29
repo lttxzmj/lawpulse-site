@@ -1,0 +1,65 @@
+/* 官网、下载与阅读页沿用法脉工作台浅色主题。 */
+:root {
+  color-scheme: light;
+  --action-fill:linear-gradient(140deg,#416DDF,#445FD7);
+  --print:var(--serif);
+  --selection:#ebf1ff;
+  --page-edge:clamp(32px,6.3vw,110px);
+  --bg:#fbfbfa;
+  --surface:#fff;
+  --surface-tint:#f5f8fd;
+  --band:#f7f8fa;
+  --ink:#212631;
+  --ink-soft:#393f4c;
+  --muted:#5c6677;
+  --subtle:#626d7b;
+  --line:#e5e8ed;
+  --line-strong:#adb5c0;
+  --accent:#4166db;
+  --link:#355ec9;
+  --accent-hover:#2f52b3;
+  --accent-soft:#eef3ff;
+  --accent-border:#d6e0f6;
+  --ok:#216048;
+  --ok-bg:#e8f4ef;
+  --warn:#8a5616;
+  --warn-bg:#fdf4e5;
+  --risk:#9f323c;
+  --risk-bg:#fceef0;
+  --radius-sm:7px;
+  --radius-md:10px;
+  --radius-lg:14px;
+  --shadow-sm:0 2px 8px #25345106;
+  --shadow-md:0 2px 6px #18243809,0 16px 38px #1824380f;
+  --serif:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC",Georgia,"SimSun",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC","Microsoft YaHei",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--link);text-decoration:none}
+a:hover{color:var(--accent-hover)}
+button,input,textarea{font:inherit}
+button,summary{cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:var(--radius-sm)}
+.brand{color:var(--ink);display:inline-flex;align-items:center;gap:9px;line-height:1.2;white-space:nowrap;font-size:22px;font-weight:650;letter-spacing:-.03em}
+.brand-mark{width:32px;height:32px;flex:none;display:block}
+.brand span{font:500 14px/1.2 var(--sans);letter-spacing:-.03em;color:var(--muted)}
+.site-header{background:#fffffffa;backdrop-filter:blur(14px);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:40;height:76px}
+@media(max-width:760px){.brand{font-size:20px;gap:8px}.brand-mark{width:28px;height:28px}.brand span{display:none}.site-header{height:64px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+
+html.mobile-device .desktop{display:none!important}
+html.mobile-device .phone{display:inline-flex!important}
+
+::selection{background:var(--selection);color:var(--ink)}
+.brand .brand-mark{width:auto;height:31px;display:block;flex:none}
+@media(max-width:760px){.brand .brand-mark{height:27px}}
+@media(prefers-reduced-motion:no-preference){
+  a,button,summary{transition:color .15s ease,background-color .15s ease,border-color .15s ease,box-shadow .15s ease,filter .15s ease}
+  @keyframes reveal{from{opacity:.55;transform:translateY(3px)}to{opacity:1;transform:translateY(0)}}
+  details[open]>:not(summary),.work-report-paper,.work-source-quote,.work-revision,.nav nav.open{animation:reveal .16s ease-out}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
